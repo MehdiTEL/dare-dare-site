@@ -279,9 +279,16 @@
   <h1><span class="lt">Agence lancement</span><br><em>de produit à Paris.</em></h1>
   <p class="hero__lead">Un concept qui fait parler, un lieu que personne n'attendait, un fil rouge de l'invitation au lendemain. On parle de votre lancement, pas seulement on y vient.</p>
   <p class="hero__sig">You dare us, we did it.</p>
-  <div class="hero__cta"><a class="btn btn--fill" href="#defi" data-cur="Oser">Lancez-nous le défi</a><a class="btn" href="#contact">Demander un devis</a></div>
-  <p class="hero__promise">Réponse sous 24 h, proposition sous 72 h.</p>
+  <div class="hero__cta"><a class="btn btn--fill" href="#defi" data-cur="Oser">Lancez-nous le défi</a><a class="btn" href="#contact">Demander un devis</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Réserver 15 minutes</a></div>
+  <p class="hero__promise">Réponse sous 24 h.</p>
 </div></section>
+<section class="sec dark" id="preuves">
+  <div class="sur">Notre équipe a produit…</div>
+  
+  <p class="refs">Pour Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline et Paris Blockchain Week. Au Ritz Paris, à la Pyramide du Louvre, au Moulin Rouge et à la Fnac Live.</p>
+  <p class="proofline">Un lancement produit en concert devant 1 500 personnes pour Samsung, une expérience immersive pour Dior Parfums avec la presse et les influenceurs, une activation beauté dans une loge VIP pour Maybelline, un mapping au Palais Brongniart pour Moët &amp; Chandon.</p>
+  <div class="tri4"><figure><img src="photos/dior-2.webp" alt="Dior Parfums, expérience immersive pour un lancement parfum" loading="lazy" width="1200" height="1600"><p>Dior Parfums, Paris</p></figure><figure><img src="photos/samsung-showcase-theodort-2.webp" alt="Samsung × Theodort, lancement produit en concert au Forum des Halles" loading="lazy" width="1600" height="1200"><p>Samsung × Theodort, Forum des Halles</p></figure><figure><img src="photos/loge-accor-arena-maybelline-nyx.webp" alt="Maybelline, activation beauté dans une loge VIP de l&#x27;Accor Arena" loading="lazy" width="1200" height="1600"><p>Maybelline × Accor Arena</p></figure><figure><img src="photos/moet-chandon.webp" alt="Moët &amp; Chandon, projection mapping au Palais Brongniart" loading="lazy" width="900" height="1600"><p>Moët & Chandon, Palais Brongniart</p></figure></div>
+</section>
 <section class="sec ans" id="expertises">
   <div class="sur">La réponse courte</div>
   <h2>Que produit l'agence pour votre lancement ?</h2>
@@ -293,6 +300,56 @@
   </details>
   </div>
   
+</section>
+<section class="sec dark contact" id="contact">
+  <h2><span class="lt">Votre produit,</span><br><em>son lieu.</em></h2>
+  <div class="contact__head"><p class="intro">Un produit, une date, une envie de ne pas faire comme tout le monde ? Écrivez-nous. Réponse sous 24 h.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Projet%20lancement%20de%20produit%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
+  <form class="devis" id="devis-form" novalidate>
+          <div class="devis__grid"><label class="devis__field"><span>Type d'événement (facultatif)</span>
+              <select name="type" id="devis-type">
+                <option value="">Choisir…</option>
+                <option>Soirée d'entreprise</option>
+                <option>Événement influence</option>
+                <option>Voyage de presse</option>
+                <option selected>Lancement de produit</option>
+                <option>Séminaire</option>
+                <option>Mariage ou événement privé</option>
+                <option>Autre</option>
+              </select></label><label class="devis__field"><span>Date (même approximative)</span>
+              <input name="date" id="devis-date" type="text" placeholder="ex. mi-mars 2027"></label><label class="devis__field"><span>Nombre d'invités</span>
+              <select name="invites" id="devis-invites" required>
+                <option value="">Choisir…</option>
+                <option>- de 30</option><option>30 à 80</option><option>80 à 200</option><option>200 à 500</option><option>500 à 1 500</option><option>+ de 1 500</option>
+              </select></label><label class="devis__field"><span>Nom et prénom</span>
+              <input name="nom" id="devis-nom" type="text" autocomplete="name" required></label><label class="devis__field"><span>Téléphone</span>
+              <input name="tel" id="devis-tel" type="tel" autocomplete="tel" required></label><label class="devis__field"><span>Comment nous avez-vous connus ? (facultatif)</span>
+              <select name="source" id="devis-source">
+                <option value="">Choisir…</option>
+                <option>Google</option>
+                <option>Instagram</option>
+                <option>LinkedIn</option>
+                <option>TikTok</option>
+                <option>Bouche-à-oreille</option>
+                <option>Déjà client</option>
+                <option>Autre</option>
+              </select></label><label class="devis__field devis__field--full"><span>Votre idée en quelques mots (facultatif)</span>
+              <textarea name="message" id="devis-message" rows="3"></textarea></label></div><details class="devis__more"><summary>Dites-nous tout, on adore les défis (facultatif)</summary><div class="devis__grid"><label class="devis__field"><span>Budget indicatif (facultatif)</span>
+              <select name="budget" id="devis-budget">
+                <option value="">Choisir…</option>
+                <option>- de 10 000 €</option><option>10 000 à 30 000 €</option><option>30 000 à 80 000 €</option><option>+ de 80 000 €</option><option>Je ne sais pas encore</option>
+              </select></label><label class="devis__field"><span>Ville (facultatif)</span>
+              <select name="ville" id="devis-ville">
+                <option value="">Choisir…</option>
+                <option>Paris</option><option>Cannes / Côte d'Azur</option><option>Marrakech / Maroc</option><option>Ailleurs</option>
+              </select></label><label class="devis__field"><span>Société (facultatif)</span>
+              <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label></div></details><div class="devis__actions">
+            <button type="submit" value="formulaire" class="hero__cta-primary devis__submit">Envoyer ma demande</button>
+          </div>
+          <p class="devis__note">concept, lieu et devis détaillé poste par poste.</p>
+          <p class="devis__ok" hidden>Merci ! Votre message est prêt, il ne reste qu'à l'envoyer.</p>
+        </form>
+  <div class="contact__direct"><p class="contact__direct-t">Ou directement</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Appel</span><span class="contact__opt-v">Réserver 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Bonjour%2C%20j%27ai%20un%20lancement%20de%20produit%20en%20t%C3%AAte%2C%20on%20en%20parle%20%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Écrire maintenant</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
+  <p class="rse">Un événement peut aussi faire du bien : nous visons à reverser 1 à 2 % de nos bénéfices chaque année à l'Association Petits Princes. <a class="lnk" href="charte-rse-agence-dare-dare.pdf" download>Notre charte RSE</a></p>
 </section>
 <section class="sec" id="faire">
   <div class="sur">Ce que nous faisons</div>
@@ -323,13 +380,6 @@
     <div class="row"><b>Ce qui fait varier le budget</b><span>Le lieu et la saison, le nombre d'invités, le décor (loué ou fabriqué), la technique, le traiteur, la captation photo et vidéo, le gifting et la rémunération éventuelle des créateurs.</span><i>Postes</i></div>
     <div class="row"><b>Le bon ordre</b><span>Une enveloppe dès le brief, même large : elle oriente le choix du lieu dès la première semaine. Le calendrier complet est dans <a class="lnk" href="blog/retroplanning-lancement-produit.html">notre rétroplanning de lancement</a>.</span><i>Calendrier</i></div>
   </div>
-</section>
-<section class="sec dark" id="preuves">
-  <div class="sur">Notre équipe a produit…</div>
-  
-  <p class="refs">Pour Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline et Paris Blockchain Week. Au Ritz Paris, à la Pyramide du Louvre, au Moulin Rouge et à la Fnac Live.</p>
-  <p class="proofline">Un lancement produit en concert devant 1 500 personnes pour Samsung, une expérience immersive pour Dior Parfums avec la presse et les influenceurs, une activation beauté dans une loge VIP pour Maybelline, un mapping au Palais Brongniart pour Moët &amp; Chandon.</p>
-  <div class="tri4"><figure><img src="photos/dior-2.webp" alt="Dior Parfums, expérience immersive pour un lancement parfum" loading="lazy" width="1200" height="1600"><p>Dior Parfums, Paris</p></figure><figure><img src="photos/samsung-showcase-theodort-2.webp" alt="Samsung × Theodort, lancement produit en concert au Forum des Halles" loading="lazy" width="1600" height="1200"><p>Samsung × Theodort, Forum des Halles</p></figure><figure><img src="photos/loge-accor-arena-maybelline-nyx.webp" alt="Maybelline, activation beauté dans une loge VIP de l&#x27;Accor Arena" loading="lazy" width="1200" height="1600"><p>Maybelline × Accor Arena</p></figure><figure><img src="photos/moet-chandon.webp" alt="Moët &amp; Chandon, projection mapping au Palais Brongniart" loading="lazy" width="900" height="1600"><p>Moët & Chandon, Palais Brongniart</p></figure></div>
 </section>
 <section class="sec" id="idees">
   <div class="sur">Si nous étions une marque de…</div>
@@ -383,56 +433,6 @@
   <form class="dd-defi__row" autocomplete="off"><label class="sr-only" for="defi-in">Votre défi</label><input class="dd-defi__in" id="defi-in" name="defi" type="text" maxlength="160" placeholder="lancer un parfum dans une laverie"><button class="dd-defi__go" type="submit">Relever le défi</button></form>
   <div class="dd-defi__sugg" role="group" aria-label="Exemples de défis"><button type="button" data-type="Lancement de produit">lancer un parfum dans une laverie</button><button type="button" data-type="Lancement de produit">lancer une collection de bijoux dans une boulangerie</button><button type="button" data-type="Lancement de produit">lancer une gamme de soin dans un hammam</button></div>
   <p class="dd-defi__note">Un défi, une idée, un lieu : réponse sous 24 h, avec une première idée.</p>
-</section>
-<section class="sec dark contact" id="contact">
-  <h2><span class="lt">Votre produit,</span><br><em>son lieu.</em></h2>
-  <div class="contact__head"><p class="intro">Un produit, une date, une envie de ne pas faire comme tout le monde ? Écrivez-nous. Réponse sous 24 h.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Projet%20lancement%20de%20produit%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
-  <form class="devis" id="devis-form" novalidate>
-          <div class="devis__grid"><label class="devis__field"><span>Type d'événement (facultatif)</span>
-              <select name="type" id="devis-type">
-                <option value="">Choisir…</option>
-                <option>Soirée d'entreprise</option>
-                <option>Événement influence</option>
-                <option>Voyage de presse</option>
-                <option selected>Lancement de produit</option>
-                <option>Séminaire</option>
-                <option>Mariage ou événement privé</option>
-                <option>Autre</option>
-              </select></label><label class="devis__field"><span>Date (même approximative)</span>
-              <input name="date" id="devis-date" type="text" placeholder="ex. mi-mars 2027"></label><label class="devis__field"><span>Nombre d'invités</span>
-              <select name="invites" id="devis-invites" required>
-                <option value="">Choisir…</option>
-                <option>- de 30</option><option>30 à 80</option><option>80 à 200</option><option>200 à 500</option><option>500 à 1 500</option><option>+ de 1 500</option>
-              </select></label><label class="devis__field"><span>Nom et prénom</span>
-              <input name="nom" id="devis-nom" type="text" autocomplete="name" required></label><label class="devis__field"><span>Téléphone</span>
-              <input name="tel" id="devis-tel" type="tel" autocomplete="tel" required></label><label class="devis__field"><span>Comment nous avez-vous connus ? (facultatif)</span>
-              <select name="source" id="devis-source">
-                <option value="">Choisir…</option>
-                <option>Google</option>
-                <option>Instagram</option>
-                <option>LinkedIn</option>
-                <option>TikTok</option>
-                <option>Bouche-à-oreille</option>
-                <option>Déjà client</option>
-                <option>Autre</option>
-              </select></label><label class="devis__field devis__field--full"><span>Votre idée en quelques mots (facultatif)</span>
-              <textarea name="message" id="devis-message" rows="3"></textarea></label></div><details class="devis__more"><summary>Dites-nous tout, on adore les défis (facultatif)</summary><div class="devis__grid"><label class="devis__field"><span>Budget indicatif (facultatif)</span>
-              <select name="budget" id="devis-budget">
-                <option value="">Choisir…</option>
-                <option>- de 10 000 €</option><option>10 000 à 30 000 €</option><option>30 000 à 80 000 €</option><option>+ de 80 000 €</option><option>Je ne sais pas encore</option>
-              </select></label><label class="devis__field"><span>Ville (facultatif)</span>
-              <select name="ville" id="devis-ville">
-                <option value="">Choisir…</option>
-                <option>Paris</option><option>Cannes / Côte d'Azur</option><option>Marrakech / Maroc</option><option>Ailleurs</option>
-              </select></label><label class="devis__field"><span>Société (facultatif)</span>
-              <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label></div></details><div class="devis__actions">
-            <button type="submit" value="formulaire" class="hero__cta-primary devis__submit">Envoyer ma demande</button>
-          </div>
-          <p class="devis__note">concept, lieu et devis détaillé poste par poste.</p>
-          <p class="devis__ok" hidden>Merci ! Votre message est prêt, il ne reste qu'à l'envoyer.</p>
-        </form>
-  <div class="contact__direct"><p class="contact__direct-t">Ou directement</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Appel</span><span class="contact__opt-v">Réserver 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Bonjour%2C%20j%27ai%20un%20lancement%20de%20produit%20en%20t%C3%AAte%2C%20on%20en%20parle%20%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Écrire maintenant</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
-  <p class="rse">Un événement peut aussi faire du bien : nous visons à reverser 1 à 2 % de nos bénéfices chaque année à l'Association Petits Princes. <a class="lnk" href="charte-rse-agence-dare-dare.pdf" download>Notre charte RSE</a></p>
 </section>
 
 </main>

@@ -216,6 +216,7 @@
         <div class="hero__ctas">
           <a href="#contact" class="hero__cta-primary">Request a quote</a>
           <a href="#defi" class="hero__cta-secondary" data-cur="Dare">Dare us</a>
+          <a href="https://calendly.com/agence-dare-dare/30min" class="hero__cta-secondary" target="_blank" rel="noopener">Book 15 minutes</a>
         </div>
       </div>
       <div class="hero__locations" aria-hidden="true">
@@ -223,12 +224,84 @@
         <div class="hero__locations-cities">Paris <span>◆</span> Cannes <span>◆</span> Morocco</div>
       </div>
     </section>
+    <section class="svc-section sec dark" id="proof">
+      <div class="container">
+        <h2 class="section-title svc-section__title"><span class="lt">Launches</span><br><em>we have produced.</em></h2>
+        <p class="refs">For Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline and Paris Blockchain Week. At the Ritz Paris, the Louvre Pyramid, the Moulin Rouge and Fnac Live.</p><p class="proofline">A product launch as a concert in front of 1,500 people for Samsung, an immersive experience for Dior Parfums with press and influencers, a beauty activation in a VIP box for Maybelline, a mapping at Palais Brongniart for Moët &amp; Chandon.</p><div class="tri4"><figure><img src="../photos/dior-2.webp" alt="Dior Parfums, immersive experience for a fragrance launch" loading="lazy" width="1200" height="1600"><p>Dior Parfums, Paris</p></figure><figure><img src="../photos/samsung-showcase-theodort-2.webp" alt="Samsung × Theodort, product launch as a concert at the Forum des Halles" loading="lazy" width="1600" height="1200"><p>Samsung × Theodort, Forum des Halles</p></figure><figure><img src="../photos/loge-accor-arena-maybelline-nyx.webp" alt="Maybelline, beauty activation in a VIP box at the Accor Arena" loading="lazy" width="1200" height="1600"><p>Maybelline × Accor Arena</p></figure><figure><img src="../photos/moet-chandon.webp" alt="Moët &amp; Chandon, projection mapping at Palais Brongniart" loading="lazy" width="900" height="1600"><p>Moët &amp; Chandon, Palais Brongniart</p></figure></div>
+      </div>
+    </section>
 
     <section class="svc-intro">
       <div class="container">
         <p class="svc-intro__label">In short</p>
         <p class="svc-intro__text" id="reponse-courte">Agence Dare-Dare is an event management company that designs and produces <strong>product launch events</strong>: a <strong>concept people talk about</strong>, an <strong>unexpected venue</strong>, <strong>set design</strong>, a <strong>press and influencer</strong> welcome, and a setup built for social media. We have launched products for Dior, Samsung and Maybelline, in Paris and beyond.</p>
-        <dl class="dl2"><div><dt>What</dt><dd>Concept, venue, scenography, reveal, show running, filming, guest management.</dd></div><div><dt>Who for</dt><dd>Luxury, fashion, beauty, tech, food and spirits brands.</dd></div><div><dt>Where</dt><dd>Paris, Cannes, Marrakech and Morocco, elsewhere on request.</dd></div><div><dt>Reply</dt><dd>Within 24 hours.</dd></div><div><dt>Proposal</dt><dd>Within 72 hours.</dd></div></dl><details class="more"><summary>Price and guest count</summary><dl class="dl2"><div><dt>Price</dt><dd>On an itemised quote, line by line. We do not show standard prices: every project has its own. <br>Alcohol: for a champagne or a spirit, the Évin law regulates communication: we check it before the first invitation.</dd></div><div><dt>Guest count</dt><dd>From a dinner for 10 to a show for several thousand guests. The same care, whatever the size.</dd></div></dl></details>
+        <dl class="dl2"><div><dt>What</dt><dd>Concept, venue, scenography, reveal, show running, filming, guest management.</dd></div><div><dt>Who for</dt><dd>Luxury, fashion, beauty, tech, food and spirits brands.</dd></div><div><dt>Where</dt><dd>Paris, Cannes, Marrakech and Morocco, elsewhere on request.</dd></div><div><dt>Reply</dt><dd>Within 24 hours.</dd></div></dl><details class="more"><summary>Price and guest count</summary><dl class="dl2"><div><dt>Price</dt><dd>On an itemised quote, line by line. We do not show standard prices: every project has its own. <br>Alcohol: for a champagne or a spirit, the Évin law regulates communication: we check it before the first invitation.</dd></div><div><dt>Guest count</dt><dd>From a dinner for 10 to a show for several thousand guests. The same care, whatever the size.</dd></div></dl></details>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__header">
+          <h2 class="contact__title"><span class="lt">Planning</span><br><em>a launch?</em></h2>
+          <div class="contact__head"><p class="contact__subtitle" data-i18n="contact.subtitle" data-i18n-prive="contact.subtitle.prive">A project in mind? Drop us a line: we reply fast. Dare-dare.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Event%20project%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
+        </div>
+        <!-- Formulaire de devis (devis.js) -->
+        <form class="devis" id="devis-form" novalidate>
+          <div class="devis__grid">
+            <label class="devis__field"><span data-i18n="devis.type">Type of event (optional)</span>
+              <select name="type" id="devis-type">
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option data-i18n="devis.t2">Corporate party</option>
+                <option data-i18n="devis.t8">Influencer event</option>
+                <option data-i18n="devis.t5">Press trip</option>
+                <option selected data-i18n="devis.t1">Product launch</option>
+                <option data-i18n="devis.t3">Seminar</option>
+                <option data-i18n="devis.t6">Wedding or private event</option>
+                <option data-i18n="devis.t7">Other</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.date">Date (even rough)</span>
+              <input name="date" id="devis-date" type="text" placeholder="e.g. mid-March 2027" data-i18n="devis.date.ph" data-i18n-attr="placeholder"></label>
+            <label class="devis__field"><span data-i18n="devis.invites">Number of guests</span>
+              <select name="invites" id="devis-invites" required>
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option>Under 30</option><option>30 to 80</option><option>80 to 200</option><option>200 to 500</option><option>500 to 1,500</option><option>Over 1,500</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.budget">Indicative budget</span>
+              <select name="budget" id="devis-budget" required>
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option>Under €10,000</option><option>€10,000 to €30,000</option><option>€30,000 to €80,000</option><option>Over €80,000</option><option data-i18n="devis.unknown">Not sure yet</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.ville">City</span>
+              <select name="ville" id="devis-ville" required>
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option>Paris</option><option>Cannes / French Riviera</option><option>Marrakech / Morocco</option><option data-i18n="devis.other">Elsewhere</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.nom">Full name</span>
+              <input name="nom" id="devis-nom" type="text" autocomplete="name" required></label>
+            <label class="devis__field"><span data-i18n="devis.societe">Company (optional)</span>
+              <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label>
+            <label class="devis__field"><span data-i18n="devis.tel">Phone</span>
+              <input name="tel" id="devis-tel" type="tel" autocomplete="tel" required></label>
+            <label class="devis__field"><span data-i18n="devis.source">How did you hear about us? (optional)</span>
+              <select name="source" id="devis-source">
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option data-i18n="devis.s1">Google</option>
+                <option data-i18n="devis.s2">Instagram</option>
+                <option data-i18n="devis.s3">LinkedIn</option>
+                <option data-i18n="devis.s6">TikTok</option>
+                <option data-i18n="devis.s4">Word of mouth</option>
+                <option data-i18n="devis.s5">Existing client</option>
+                <option data-i18n="devis.s7">Other</option>
+              </select></label>
+            <label class="devis__field devis__field--full"><span data-i18n="devis.message">Your idea in a few words (optional)</span>
+              <textarea name="message" id="devis-message" rows="3"></textarea></label>
+          </div>
+          <div class="devis__actions">
+            <button type="submit" value="formulaire" class="hero__cta-primary devis__submit" data-i18n="devis.send">Send my request</button>
+          </div>
+          <p class="devis__note" data-i18n="devis.note">Concept, venue and an itemised quote.</p>
+          <p class="devis__ok" hidden data-i18n="devis.ok">Thank you! Your message is ready, just hit send.</p>
+        </form>
+        <div class="contact__direct"><p class="contact__direct-t">Or directly</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Call</span><span class="contact__opt-v">Book 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Hello%20Dare-Dare%2C%20I%20have%20an%20event%20project%2C%20shall%20we%20talk%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Chat now</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
       </div>
     </section>
 
@@ -253,13 +326,7 @@
       </div>
     </section>
 
-    <section class="svc-section sec dark" id="proof">
-      <div class="container">
-        <h2 class="section-title svc-section__title"><span class="lt">Launches</span><br><em>we have produced.</em></h2>
-        <p class="refs">For Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline and Paris Blockchain Week. At the Ritz Paris, the Louvre Pyramid, the Moulin Rouge and Fnac Live.</p><p class="proofline">A product launch as a concert in front of 1,500 people for Samsung, an immersive experience for Dior Parfums with press and influencers, a beauty activation in a VIP box for Maybelline, a mapping at Palais Brongniart for Moët &amp; Chandon.</p><div class="tri4"><figure><img src="../photos/dior-2.webp" alt="Dior Parfums, immersive experience for a fragrance launch" loading="lazy" width="1200" height="1600"><p>Dior Parfums, Paris</p></figure><figure><img src="../photos/samsung-showcase-theodort-2.webp" alt="Samsung × Theodort, product launch as a concert at the Forum des Halles" loading="lazy" width="1600" height="1200"><p>Samsung × Theodort, Forum des Halles</p></figure><figure><img src="../photos/loge-accor-arena-maybelline-nyx.webp" alt="Maybelline, beauty activation in a VIP box at the Accor Arena" loading="lazy" width="1200" height="1600"><p>Maybelline × Accor Arena</p></figure><figure><img src="../photos/moet-chandon.webp" alt="Moët &amp; Chandon, projection mapping at Palais Brongniart" loading="lazy" width="900" height="1600"><p>Moët &amp; Chandon, Palais Brongniart</p></figure></div>
-      </div>
-    </section>
-
+    
     <section class="svc-section svc-section--alt sec" id="ideas">
       <div class="container">
         <h2 class="section-title svc-section__title"><span class="lt">Three launches</span><br><em>we would love to produce.</em></h2>
@@ -350,73 +417,7 @@
   <p class="dd-defi__note">A challenge, an idea, a venue: reply within 24 hours, with a first idea.</p>
 </section>
 
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="contact__header">
-          <h2 class="contact__title"><span class="lt">Planning</span><br><em>a launch?</em></h2>
-          <div class="contact__head"><p class="contact__subtitle" data-i18n="contact.subtitle" data-i18n-prive="contact.subtitle.prive">A project in mind? Drop us a line: we reply fast. Dare-dare.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Event%20project%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
-        </div>
-        <!-- Formulaire de devis (devis.js) -->
-        <form class="devis" id="devis-form" novalidate>
-          <div class="devis__grid">
-            <label class="devis__field"><span data-i18n="devis.type">Type of event (optional)</span>
-              <select name="type" id="devis-type">
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option data-i18n="devis.t2">Corporate party</option>
-                <option data-i18n="devis.t8">Influencer event</option>
-                <option data-i18n="devis.t5">Press trip</option>
-                <option selected data-i18n="devis.t1">Product launch</option>
-                <option data-i18n="devis.t3">Seminar</option>
-                <option data-i18n="devis.t6">Wedding or private event</option>
-                <option data-i18n="devis.t7">Other</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.date">Date (even rough)</span>
-              <input name="date" id="devis-date" type="text" placeholder="e.g. mid-March 2027" data-i18n="devis.date.ph" data-i18n-attr="placeholder"></label>
-            <label class="devis__field"><span data-i18n="devis.invites">Number of guests</span>
-              <select name="invites" id="devis-invites" required>
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option>Under 30</option><option>30 to 80</option><option>80 to 200</option><option>200 to 500</option><option>500 to 1,500</option><option>Over 1,500</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.budget">Indicative budget</span>
-              <select name="budget" id="devis-budget" required>
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option>Under €10,000</option><option>€10,000 to €30,000</option><option>€30,000 to €80,000</option><option>Over €80,000</option><option data-i18n="devis.unknown">Not sure yet</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.ville">City</span>
-              <select name="ville" id="devis-ville" required>
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option>Paris</option><option>Cannes / French Riviera</option><option>Marrakech / Morocco</option><option data-i18n="devis.other">Elsewhere</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.nom">Full name</span>
-              <input name="nom" id="devis-nom" type="text" autocomplete="name" required></label>
-            <label class="devis__field"><span data-i18n="devis.societe">Company (optional)</span>
-              <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label>
-            <label class="devis__field"><span data-i18n="devis.tel">Phone</span>
-              <input name="tel" id="devis-tel" type="tel" autocomplete="tel" required></label>
-            <label class="devis__field"><span data-i18n="devis.source">How did you hear about us? (optional)</span>
-              <select name="source" id="devis-source">
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option data-i18n="devis.s1">Google</option>
-                <option data-i18n="devis.s2">Instagram</option>
-                <option data-i18n="devis.s3">LinkedIn</option>
-                <option data-i18n="devis.s6">TikTok</option>
-                <option data-i18n="devis.s4">Word of mouth</option>
-                <option data-i18n="devis.s5">Existing client</option>
-                <option data-i18n="devis.s7">Other</option>
-              </select></label>
-            <label class="devis__field devis__field--full"><span data-i18n="devis.message">Your idea in a few words (optional)</span>
-              <textarea name="message" id="devis-message" rows="3"></textarea></label>
-          </div>
-          <div class="devis__actions">
-            <button type="submit" value="formulaire" class="hero__cta-primary devis__submit" data-i18n="devis.send">Send my request</button>
-          </div>
-          <p class="devis__note" data-i18n="devis.note">Concept, venue and an itemised quote.</p>
-          <p class="devis__ok" hidden data-i18n="devis.ok">Thank you! Your message is ready, just hit send.</p>
-        </form>
-        <div class="contact__direct"><p class="contact__direct-t">Or directly</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Call</span><span class="contact__opt-v">Book 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Hello%20Dare-Dare%2C%20I%20have%20an%20event%20project%2C%20shall%20we%20talk%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Chat now</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
-      </div>
-    </section>
-
+    
     <section class="svc-more">
       <div class="container">
         <p class="svc-more__label">Our other services</p>
