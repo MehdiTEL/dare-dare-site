@@ -737,7 +737,7 @@ ul, ol { list-style: none; }
   margin-bottom: 48px;
 }
 .portfolio__filter {
-  padding: 10px 24px; border: 1px solid #D0D0D0; border-radius: 100px;
+  padding: 10px 24px; border: 1px solid #D0D0D0; border-radius:0;
   background: transparent; color: var(--ink);
   font-family: var(--font-body); font-weight: 500; font-size: 13px;
   letter-spacing: 0.02em; cursor: pointer;
@@ -834,7 +834,7 @@ ul, ol { list-style: none; }
 }
 .portfolio__tag {
   display: inline-block; align-self: flex-start;
-  padding: 4px 14px; border: 1px solid rgba(255,255,255,0.4); border-radius: 100px;
+  padding: 4px 14px; border: 1px solid rgba(255,255,255,0.4); border-radius:0;
   font-family: var(--font-body); font-weight: 400; font-size: 11px;
   color: rgba(255,255,255,0.85); text-transform: uppercase; letter-spacing: 0.1em;
 }
@@ -2255,7 +2255,7 @@ ul, ol { list-style: none; }
 .contact__badge{
   display:inline-flex; align-items:center; gap:8px;
   font-size:13px; font-weight:600; letter-spacing:0.02em; color:#fff;
-  padding:8px 16px; border:1px solid rgba(255,255,255,0.25); border-radius:999px;
+  padding:8px 16px; border:1px solid rgba(255,255,255,0.25); border-radius:0;
 }
 .contact__badge svg{ width:15px; height:15px; }
 .contact__plaquette-link{
