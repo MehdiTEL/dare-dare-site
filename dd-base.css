@@ -66,7 +66,7 @@ details[open].more>summary::after{transform:rotate(45deg)}
 .proofline{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(22px,2.2vw,32px);line-height:1.2;margin:18px 0 34px;max-width:900px}
 .tri4,.tri3d,.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .tri4 figure,.tri3d figure,.tri figure{margin:0}
-.tri4 img,.tri3d img,.tri img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.tri4 img,.tri3d img,.tri img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .tri4 figure:hover img,.tri3d figure:hover img{transform:scale(1.04)}
 .tri4 p,.tri3d p,.tri p{font-size:14px;margin-top:10px;opacity:.85}
 .cap{font-size:11px;opacity:.6;margin-top:6px}

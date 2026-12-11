@@ -262,7 +262,7 @@ p{max-width:34em}
 @media(max-width:1000px){.vig{grid-template-columns:minmax(0,1fr)}.tri4{grid-template-columns:repeat(2,minmax(0,1fr))}.terr3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.tri4{grid-template-columns:minmax(0,1fr)}}
 /* Lancement détourné : 3 photos à la même dimension */
-.tri figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.tri figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
 
 /* Lexique Dare-Dare */
 .lex__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,56px);margin-top:56px}
@@ -295,7 +295,7 @@ p{max-width:34em}
 .rea-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,24px);margin-top:32px}
 .rea[hidden]{display:none}
 .rea{position:relative;overflow:hidden;background:#111}
-.rea img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.rea img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .rea__t{padding:16px 0 0}
 .rea h3{font-size:18px}
 .rea p{font-size:14px;max-width:none;margin-top:6px}
@@ -398,4 +398,4 @@ body.pg{--sec:clamp(64px,8.5vw,128px)}
 }
 
 /* Photos : même ratio et même largeur dans chaque grille, comme l'accueil (4/5, object-fit cover) */
-.tri3d img,.mood img,.ideas figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.tri3d img,.mood img,.ideas figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}

@@ -32,7 +32,7 @@
 .svc-card__text{font-size:15px;opacity:.85}
 .svc-projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
 .svc-project{margin:0}
-.svc-project img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.svc-project img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .svc-project figcaption{font-size:14px;margin-top:10px;opacity:.85}
 
 .methode{background:var(--ink);color:var(--paper)}
