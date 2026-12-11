@@ -478,3 +478,5 @@ details.svc:hover{padding-left:0}
 /* ===== Typographie unifiée (accueil et pages) ===== */
 h1 em,h2 em,h3 em{font-style:normal}
 .sur,.eyebrow{letter-spacing:.16em}
+/* Mobile : panneaux photo moins hauts, le texte reste lisible */
+@media (max-width:900px){.dest__p{height:40svh;min-height:260px}.porte{min-height:50svh}}
