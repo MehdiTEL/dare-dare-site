@@ -255,13 +255,14 @@
   ]
 }
   </script>
+<style>.lp-inline{display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid currentColor}.lp-inline p{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.6vw,36px);line-height:1.1;max-width:30ch;margin:0}.lp-inline div{display:flex;gap:12px;flex-wrap:wrap}</style>
 </head>
 <body class="pg">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
 <header class="nav" id="nav" role="banner">
  <a href="/" class="nav__logo" aria-label="Agence Dare-Dare, accueil"><img src="photos/dare-dare-logo-blanc.svg" alt="Agence Dare-Dare" width="132" height="25"></a>
  <nav class="nav__links" aria-label="Navigation principale"><a href="/#expertises">Services</a><a href="/#preuves">Réalisations</a><a href="/nos-idees.html">Nos idées</a><a href="/#territoires">Destinations</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/agence-dare-dare-en-bref.html">L'agence en bref</a><a href="/blog/">Le Journal</a><a href="/#contact">Contact</a></nav>
- <div class="nav__right"><span class="lang nav__lang"><b>FR</b> · <a href="/en/event-agency-marrakech.html" hreflang="en" lang="en">EN</a></span><a class="btn" href="/#contact" data-cur="Écrire">Demander un devis</a>
+ <div class="nav__right"><span class="lang nav__lang"><b>FR</b> · <a href="/en/event-agency-marrakech.html" hreflang="en" lang="en">EN</a></span><a class="btn" href="#contact" data-cur="Écrire">Demander un devis</a>
  <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button></div>
 </header>
 <div class="mmenu" aria-hidden="true" inert>
@@ -269,7 +270,7 @@
  <small><a href="/en/event-agency-marrakech.html" hreflang="en" lang="en">English</a></small>
 </div>
 <main id="main">
-<section class="pghero" id="hero"><div class="pghero__in">
+<section class="pghero has-img" id="hero"><img src="photos/maroc-palais-bahia.webp" srcset="photos/w800/maroc-palais-bahia.webp 800w, photos/maroc-palais-bahia.webp 1280w" sizes="100vw" alt="Cour intérieure du palais Bahia à Marrakech" width="1280" height="1923" decoding="async" fetchpriority="high"><div class="pghero__in">
   <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / Agence événementielle à Marrakech</nav>
   <div class="sur">Marrakech · Casablanca · Taghazout · Agafay · Rabat · Tanger · Essaouira</div>
   <h1><span class="lt">Agence événementielle</span><br><em>au Maroc.</em></h1>
@@ -306,6 +307,7 @@
   <p class="refs">Pour Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline et Paris Blockchain Week. Au Ritz Paris, à la Pyramide du Louvre, au Moulin Rouge et à la Fnac Live.</p>
   <p class="proofline">Séminaires et incentives hors de Paris : trois jours à Venise pour Bottega Veneta, plus de 200 participants dans une maison de champagne pour BNP. Au Maroc, la même exigence, avec des prestataires locaux que nous connaissons en direct.</p>
   <div class="tri3d"><figure><img src="photos/bottega-veneta-venise.jpg" alt="Séminaire Bottega Veneta à Venise" loading="lazy" width="800" height="1200"><p>Bottega Veneta, Venise : trois jours, format ultra-privé</p></figure><figure><img src="photos/bnp-reims-champagne-1.webp" alt="Incentive BNP dans une maison de champagne à Reims" loading="lazy" width="1200" height="1600"><p>BNP, Reims : un incentive pour plus de 200 participants</p></figure><figure><img src="photos/paris-blockchain-week-ritz-1.webp" alt="Paris Blockchain Week au Ritz Paris" loading="lazy" width="1200" height="1600"><p>Paris Blockchain Week, Ritz Paris</p></figure></div>
+<div class="lp-inline"><p>Un projet au Maroc ? Dites-nous la date et le nombre d'invités. Réponse sous 24 h.</p><div><a class="btn btn--fill" href="#contact">Demander un devis</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Réserver 15 minutes</a></div></div>
 </section>
 <section class="sec" id="idees">
   <div class="sur">Si nous étions une marque de…</div>
@@ -432,7 +434,8 @@ function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria
 b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
-<script src="devis.js?v=2026110406" defer></script>
+<script src="devis.js?v=20261211" defer></script>
+<script src="/track.js?v=20261211" defer></script>
   <script src="defi.js?v=20261028" defer></script>
 <script src="cookie-consent.js?v=2026102701" defer></script>
 <script>(function(){var n=document.getElementById('nav');if(!n)return;function u(){n.classList.toggle('solid',scrollY>60)}addEventListener('scroll',u,{passive:true});u();

@@ -197,7 +197,7 @@
   <header class="nav" id="nav" role="banner">
  <a href="./" class="nav__logo" aria-label="Agence Dare-Dare, home"><img src="../photos/dare-dare-logo-blanc.svg" alt="Agence Dare-Dare" width="132" height="25"></a>
  <nav class="nav__links" aria-label="Main navigation"><a href="./#expertises">Services</a><a href="./#preuves">Work</a><a href="ideas.html">Our ideas</a><a href="./#territoires">Destinations</a><a href="how-we-produce.html">How we produce</a><a href="commitments.html">Commitments</a><a href="../blog/en/">The Journal</a><a href="./#contact">Contact</a></nav>
- <div class="nav__right"><span class="lang nav__lang"><a href="../agence-scenographie-evenementielle-paris.html" hreflang="fr" lang="fr">FR</a> · <b>EN</b></span><a class="btn" href="./#contact" data-cur="Écrire">Request a quote</a>
+ <div class="nav__right"><span class="lang nav__lang"><a href="../agence-scenographie-evenementielle-paris.html" hreflang="fr" lang="fr">FR</a> · <b>EN</b></span><a class="btn" href="#contact" data-cur="Écrire">Request a quote</a>
  <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div>
 </header>
 <div class="mmenu" aria-hidden="true" inert>
@@ -436,7 +436,8 @@
 var b=document.querySelector('.nav__burger');if(b){var t=function(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}};b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})}
 var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.querySelector('.svc-hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
   <script src="../cookie-consent.js?v=2026102701" defer></script>
-  <script src="../devis.js?v=2026110406" defer></script>
+  <script src="../devis.js?v=20261211" defer></script>
+<script src="/track.js?v=20261211" defer></script>
   <script src="../defi.js?v=20261028" defer></script>
 </body>
 </html>

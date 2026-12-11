@@ -961,7 +961,7 @@ h1 em,h2 em,h3 em{font-style:normal}
 <!-- End Google Tag Manager (noscript) -->
 <div class="ddintro" id="ddintro" aria-hidden="true"><i class="ddintro__p ddintro__p--t"></i><i class="ddintro__p ddintro__p--b"></i><div class="ddintro__w"><span class="ddintro__a">DARE</span><span class="ddintro__b">DARE</span></div></div>
 <script>(function(){var el=document.getElementById('ddintro');if(!el)return;var skip=false;try{skip=!!sessionStorage.getItem('ddIntro');sessionStorage.setItem('ddIntro','1')}catch(e){}
-if(skip||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return}
+if(skip||/[?&](gclid|gbraid|wbraid|utm_[a-z]+)=/.test(location.search)||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return}
 document.documentElement.classList.add('intro-on');function done(){if(!el.parentNode)return;el.classList.add('done');document.documentElement.classList.remove('intro-on');setTimeout(function(){el.remove()},900)}
 el.addEventListener('click',done);setTimeout(done,1700)})();</script>
 <a href="#main" class="skip-link">Skip to main content</a>
@@ -1180,7 +1180,8 @@ function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria
 b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
-<script src="../devis.js?v=2026110406" defer></script>
+<script src="../devis.js?v=20261211" defer></script>
+<script src="/track.js?v=20261211" defer></script>
 <script src="../cookie-consent.js?v=2026102701" defer></script>
 <script>
 

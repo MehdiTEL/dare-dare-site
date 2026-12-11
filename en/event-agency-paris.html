@@ -195,6 +195,7 @@
   }
 }
   </script>
+<style>.lp-inline{display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid currentColor}.lp-inline p{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.6vw,36px);line-height:1.1;max-width:30ch;margin:0}.lp-inline div{display:flex;gap:12px;flex-wrap:wrap}</style>
 </head>
 <body class="svc-page">
 <a href="#main" class="skip-link">Skip to main content</a>
@@ -203,7 +204,7 @@
   <header class="nav" id="nav" role="banner">
  <a href="./" class="nav__logo" aria-label="Agence Dare-Dare, home"><img src="../photos/dare-dare-logo-blanc.svg" alt="Agence Dare-Dare" width="132" height="25"></a>
  <nav class="nav__links" aria-label="Main navigation"><a href="./#expertises">Services</a><a href="./#preuves">Work</a><a href="ideas.html">Our ideas</a><a href="./#territoires">Destinations</a><a href="how-we-produce.html">How we produce</a><a href="commitments.html">Commitments</a><a href="../blog/en/">The Journal</a><a href="./#contact">Contact</a></nav>
- <div class="nav__right"><span class="lang nav__lang"><a href="../agence-evenementielle-paris.html" hreflang="fr" lang="fr">FR</a> · <b>EN</b></span><a class="btn" href="./#contact" data-cur="Écrire">Request a quote</a>
+ <div class="nav__right"><span class="lang nav__lang"><a href="../agence-evenementielle-paris.html" hreflang="fr" lang="fr">FR</a> · <b>EN</b></span><a class="btn" href="#contact" data-cur="Écrire">Request a quote</a>
  <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button></div>
 </header>
 <div class="mmenu" aria-hidden="true" inert>
@@ -249,7 +250,8 @@
         <h2 class="section-title svc-section__title"><span class="lt">Paris,</span><br><em>venue by venue.</em></h2>
         <p class="refs">For Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline and Paris Blockchain Week. At the Ritz Paris, the Louvre Pyramid, the Moulin Rouge and Fnac Live.</p><p class="proofline">In Paris, our team produced for Paris Blockchain Week a dinner for 600 guests under the Louvre Pyramid, an evening for 600 guests at the Moulin Rouge and a breakfast for 120 decision-makers at the Ritz Paris. For Moët &amp; Chandon, an activation at Palais Brongniart. For Balenciaga, a three-day seminar with teams from all over the world.</p><div class="tri4"><figure><img src="../photos/paris-blockchain-week-louvre-1.webp" alt="Dinner under the Louvre Pyramid" loading="lazy" width="1200" height="1600"><p>Louvre Pyramid</p></figure><figure><img src="../photos/paris-blockchain-week-ritz-1.webp" alt="Paris Blockchain Week at the Ritz Paris" loading="lazy" width="1200" height="1600"><p>Ritz Paris</p></figure><figure><img src="../photos/paris-blockchain-week-moulin-rouge.webp" alt="Paris Blockchain Week at the Moulin Rouge" loading="lazy" width="1200" height="1600"><p>Moulin Rouge</p></figure><figure><img src="../photos/moet-chandon.webp" alt="Moët &amp; Chandon, projection mapping at Palais Brongniart" loading="lazy" width="900" height="1600"><p>Palais Brongniart</p></figure></div>
       </div>
-    </section>
+    <div class="lp-inline"><p>An event in Paris in mind? Tell us the date and guest count. Reply within 24 hours.</p><div><a class="btn btn--fill" href="#contact">Request a quote</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Book 15 minutes</a></div></div>
+</section>
 
     <section class="svc-section svc-section--alt sec" id="ideas">
       <div class="container">
@@ -458,7 +460,8 @@
 var b=document.querySelector('.nav__burger');if(b){var t=function(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}};b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})}
 var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.querySelector('.svc-hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
   <script src="../cookie-consent.js?v=2026102701" defer></script>
-  <script src="../devis.js?v=2026110406" defer></script>
+  <script src="../devis.js?v=20261211" defer></script>
+<script src="/track.js?v=20261211" defer></script>
   <script src="../defi.js?v=20261028" defer></script>
 </body>
 </html>

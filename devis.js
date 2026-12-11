@@ -98,6 +98,28 @@
     }
 
     /* Information RGPD au moment de la collecte (art. 13) */
+    /* Moins de champs visibles : type, date et source passent dans le repli « Dites-nous tout »
+       (facultatifs). Le type d'événement est prérempli d'après la page. */
+    (function () {
+      var more = form.querySelector('.devis__more .devis__grid');
+      if (!more) return;
+      ['type', 'date', 'source'].forEach(function (n) {
+        var el = form.elements[n], lb = el && el.closest && el.closest('label');
+        if (lb && !more.contains(lb)) more.appendChild(lb);
+      });
+      var t = form.elements.type;
+      if (t && !t.value) {
+        var P = location.pathname, i = 0;
+        if (/soiree-entreprise|corporate-party/.test(P)) i = 1;
+        else if (/influence|influencer/.test(P)) i = 2;
+        else if (/voyage-de-presse|press-trip/.test(P)) i = 3;
+        else if (/lancement-produit|product-launch/.test(P)) i = 4;
+        else if (/seminaire|corporate-retreat/.test(P)) i = 5;
+        else if (/mariage|wedding/.test(P)) i = 6;
+        if (i && t.options[i]) t.selectedIndex = i;
+      }
+    })();
+
     var info = document.createElement('p');
     info.className = 'devis__info';
     info.style.cssText = 'font-size:12px;line-height:1.5;margin:14px 0 0;max-width:640px';
