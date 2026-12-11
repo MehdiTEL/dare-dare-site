@@ -468,11 +468,11 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 
 /* ===================== Dare-Dare 2026 : le Journal dans le design du site ===================== */
-:root{--dd-ink:#0A0A0A;--dd-paper:#F6F2EE;--dd-rose:#F6F2EE;--dd-rose-text:#0A0A0A;--dd-mute:#6B645F;--dd-serif:"Instrument Serif",Georgia,serif}
+:root{--dd-ink:#0A0A0A;--dd-paper:#FFFFFF;--dd-rose:#FFFFFF;--dd-rose-text:#0A0A0A;--dd-mute:#6B645F;--dd-serif:"Instrument Serif",Georgia,serif}
 body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .blog-nav{background:var(--dd-ink);color:var(--dd-paper);border:0}
 .blog-nav__logo,.blog-nav__logo-svg{color:var(--dd-paper)}
-.blog-nav__link{color:rgba(246,242,238,.85);opacity:1}
+.blog-nav__link{color:rgba(255,255,255,.85);opacity:1}
 .blog-nav__link:hover,.blog-nav__link[aria-current="page"]{color:var(--dd-paper)}
 .blog-nav__cta{clip-path:none;background:transparent;color:var(--dd-paper);border:1px solid var(--dd-paper);border-radius:0;padding:11px 22px;font-weight:500;letter-spacing:.14em;transition:background .4s,color .4s}
 .blog-nav__cta:hover{background:var(--dd-paper);color:var(--dd-ink);opacity:1}
@@ -493,7 +493,7 @@ body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .article__img-wrap img{filter:none}
 .article__cta{background:var(--dd-ink);color:var(--dd-paper);border-radius:4px}
 .article__cta-title{color:var(--dd-paper);font-size:clamp(30px,3.4vw,44px)}
-.article__cta-text{color:rgba(246,242,238,.8)}
+.article__cta-text{color:rgba(255,255,255,.8)}
 .article__cta-btn{background:var(--dd-paper);color:var(--dd-ink);border-radius:0;clip-path:none;font-weight:500;letter-spacing:.14em}
 .article__cta-btn:hover{background:var(--dd-rose);opacity:1}
 .article__cta-wa,.article__cta-more{color:var(--dd-paper)}
@@ -501,7 +501,7 @@ body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .blog-hero{background:var(--dd-ink);color:var(--dd-paper);padding-bottom:70px}
 .blog-hero__title{font-family:var(--dd-serif);font-weight:400;font-size:clamp(56px,9vw,130px);letter-spacing:-.01em;color:var(--dd-paper)}
 .blog-hero__title .lt{font-family:Inter,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:.78em}
-.blog-hero__subtitle{color:rgba(246,242,238,.8)}
+.blog-hero__subtitle{color:rgba(255,255,255,.8)}
 .blog-card{border-color:rgba(10,10,10,.12)}
 .blog-card__title{font-family:var(--dd-serif);font-weight:400;font-size:clamp(24px,2.4vw,32px);line-height:1.1}
 .blog-card:hover .blog-card__title{font-style:italic}
@@ -511,7 +511,7 @@ body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .blog-footer{background:var(--dd-ink);color:var(--dd-paper)}
 .blog-footer__logo,.blog-footer__logo-svg{color:var(--dd-paper)}
 .blog-footer__tagline{font-family:var(--dd-serif);font-style:italic;font-size:24px}
-.blog-footer__link,.blog-footer__copy{color:rgba(246,242,238,.75)}
+.blog-footer__link,.blog-footer__copy{color:rgba(255,255,255,.75)}
 .article__evin{color:var(--dd-mute);opacity:1}
 @media (max-width:900px){.article__img-wrap{margin:32px 0}.article__img-wrap--full{margin-left:0;margin-right:0}}
 /* pages légales */
@@ -522,22 +522,22 @@ body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* Défi sur la page (defi.js) : même geste que l'accueil, adapté aux pages services */
-.dd-defi{--paper:#F6F2EE;--rose:#F6F2EE;--line:rgba(255,255,255,.14);background:var(--ink);color:var(--paper);padding:clamp(80px,12vh,140px) clamp(20px,5vw,72px);border-top:1px solid var(--line)}
+.dd-defi{--paper:#FFFFFF;--rose:#FFFFFF;--line:rgba(255,255,255,.14);background:var(--ink);color:var(--paper);padding:clamp(80px,12vh,140px) clamp(20px,5vw,72px);border-top:1px solid var(--line)}
 .dd-defi .sur{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);margin-bottom:18px}
 .dd-defi__q{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(44px,7vw,112px);line-height:.92;letter-spacing:-.01em;margin:0}
 .dd-defi__q .lt{font-size:.8em}
 .dd-defi__q em{font-style:italic}
-.dd-defi__row{display:flex;gap:16px;align-items:center;margin-top:34px;border-bottom:1px solid rgba(246,242,238,.45);padding-bottom:10px;max-width:1100px}
+.dd-defi__row{display:flex;gap:16px;align-items:center;margin-top:34px;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:10px;max-width:1100px}
 .dd-defi__row:focus-within{border-bottom-color:var(--rose)}
 .dd-defi__in{flex:1;min-width:0;background:transparent;border:0;color:var(--paper);font:400 clamp(20px,2.4vw,34px)/1.2 "Instrument Serif",serif;font-style:italic;padding:8px 0}
-.dd-defi__in::placeholder{color:rgba(246,242,238,.5)}
+.dd-defi__in::placeholder{color:rgba(255,255,255,.5)}
 .dd-defi__in:focus{outline:none}
 .dd-defi__go{flex:none;background:var(--paper);color:var(--ink);border:1px solid var(--paper);padding:14px 26px;font:700 12px/1 Inter,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
 .dd-defi__go:hover,.dd-defi__go:focus-visible{background:transparent;color:var(--paper)}
 .dd-defi__sugg{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.dd-defi__sugg button{background:transparent;border:1px solid var(--line);color:rgba(246,242,238,.85);border-radius:0;padding:10px 16px;font:400 13px/1.3 Inter,Helvetica,Arial,sans-serif;text-align:left;cursor:pointer;transition:border-color .3s,color .3s}
+.dd-defi__sugg button{background:transparent;border:1px solid var(--line);color:rgba(255,255,255,.85);border-radius:0;padding:10px 16px;font:400 13px/1.3 Inter,Helvetica,Arial,sans-serif;text-align:left;cursor:pointer;transition:border-color .3s,color .3s}
 .dd-defi__sugg button:hover,.dd-defi__sugg button:focus-visible{border-color:var(--paper);color:var(--paper)}
-.dd-defi__note{margin-top:22px;font-size:13px;color:rgba(246,242,238,.65);max-width:60ch}
+.dd-defi__note{margin-top:22px;font-size:13px;color:rgba(255,255,255,.65);max-width:60ch}
 .dd-defi .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:900px){.dd-defi__row{flex-direction:column;align-items:stretch;gap:12px}.dd-defi__go{width:100%}}
 @media (max-width:600px){.dd-defi__in{font-size:18px}}
@@ -551,7 +551,7 @@ body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .blog-footer__links li{min-width:0}
 
 /* Accessibilité : lien d'évitement et focus visible au clavier */
-.skip-link{position:absolute;left:-999px;top:8px;background:#F6F2EE;color:#0A0A0A;padding:10px 16px;z-index:200}
+.skip-link{position:absolute;left:-999px;top:8px;background:#FFFFFF;color:#0A0A0A;padding:10px 16px;z-index:200}
 .skip-link:focus{left:16px}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px}
 
