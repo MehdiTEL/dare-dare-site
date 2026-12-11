@@ -126,7 +126,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://www.agence-dare-dare.fr/agence-lancement-produit.html#webpage",
+  "@id": "https://www.agence-dare-dare.fr/agence-lancement-produit.html#webpage", "dateModified": "2026-12-11",
   "url": "https://www.agence-dare-dare.fr/agence-lancement-produit.html",
   "name": "Agence lancement de produit à Paris | Agence Dare-Dare",
   "inLanguage": "fr-FR",
@@ -258,18 +258,43 @@
   ]
 }
   </script>
-<style>.pin-embed{display:flex;justify-content:center;margin:0 0 10px;min-height:200px}</style>
+<style>.pin-embed{display:flex;justify-content:center;margin:0 0 10px;min-height:200px}
+/* ===== Lancement produit : lisibilité, rythme noir / papier, retention ===== */
+.lp-stats{display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);color:var(--ink);border-bottom:1px solid rgba(10,10,10,.14)}
+.lp-stats div{padding:clamp(24px,4vw,44px) clamp(20px,3vw,48px);border-right:1px solid rgba(10,10,10,.14)}
+.lp-stats div:last-child{border-right:0}
+.lp-stats b{display:block;font:400 clamp(40px,5vw,72px)/1 "Instrument Serif",serif;letter-spacing:-.01em}
+.lp-stats span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;color:#4a443f}
+.lp-chips{display:flex;gap:10px;flex-wrap:wrap;padding:22px clamp(20px,5vw,72px);background:var(--ink);border-bottom:1px solid var(--line)}
+.lp-chips span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(246,242,238,.65);align-self:center;margin-right:6px}
+.lp-chips a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(246,242,238,.4);padding:10px 16px;color:var(--paper);transition:background .3s,color .3s}
+.lp-chips a:hover{background:var(--paper);color:var(--ink)}
+.sec:not(.dark) .btn--fill{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sec:not(.dark) .btn--fill:hover{background:transparent;color:var(--ink)}
+.sec:not(.dark) .btn:not(.btn--fill):hover{background:var(--ink);color:var(--paper)}
+.lp-inline{display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid currentColor}
+.lp-inline p{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.6vw,36px);line-height:1.1;max-width:30ch;margin:0}
+.lp-inline div{display:flex;gap:12px;flex-wrap:wrap}
+#secteurs .rows,#budget .rows{border-top:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#secteurs .row,#budget .row{display:flex;flex-direction:column;gap:14px;align-items:flex-start;padding:30px;border:1px solid var(--line)}
+#secteurs .row i,#budget .row i{order:-1;text-align:left}
+#budget .rows{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sec.faq.lp-light{background:var(--paper);color:var(--ink)}
+.sec.faq.lp-light .sur{color:#6B645F}
+.sec.faq.lp-light details{border-color:rgba(10,10,10,.18)}
+@media(max-width:800px){.lp-stats{grid-template-columns:1fr}.lp-stats div{border-right:0;border-bottom:1px solid rgba(10,10,10,.14)}#secteurs .rows,#budget .rows{grid-template-columns:1fr}.lp-chips{flex-wrap:nowrap;overflow-x:auto}.lp-chips a{white-space:nowrap}.lp-chips span{display:none}}
+</style>
 </head>
 <body class="pg">
 <a href="#main" class="skip-link">Aller au contenu principal</a>
 <header class="nav" id="nav" role="banner">
  <a href="/" class="nav__logo" aria-label="Agence Dare-Dare, accueil"><img src="photos/dare-dare-logo-blanc.svg" alt="Agence Dare-Dare" width="132" height="25"></a>
- <nav class="nav__links" aria-label="Navigation principale"><a href="/#expertises">Services</a><a href="/#preuves">Réalisations</a><a href="/nos-idees.html">Nos idées</a><a href="/#territoires">Destinations</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/blog/">Le Journal</a><a href="/#contact">Contact</a></nav>
+ <nav class="nav__links" aria-label="Navigation principale"><a href="/#expertises">Services</a><a href="/#preuves">Réalisations</a><a href="/nos-idees.html">Nos idées</a><a href="/#territoires">Destinations</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/agence-dare-dare-en-bref.html">L'agence en bref</a><a href="/blog/">Le Journal</a><a href="/#contact">Contact</a></nav>
  <div class="nav__right"><span class="lang nav__lang"><b>FR</b> · <a href="/en/product-launch-agency.html" hreflang="en" lang="en">EN</a></span><a class="btn" href="/#contact" data-cur="Écrire">Demander un devis</a>
  <button class="nav__burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button></div>
 </header>
 <div class="mmenu" aria-hidden="true" inert>
- <a href="/#expertises">Services</a><a href="/#preuves">Réalisations</a><a href="/nos-idees.html">Nos idées</a><a href="/#territoires">Destinations</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/blog/">Le Journal</a><a href="/#contact">Contact</a>
+ <a href="/#expertises">Services</a><a href="/#preuves">Réalisations</a><a href="/nos-idees.html">Nos idées</a><a href="/#territoires">Destinations</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/agence-dare-dare-en-bref.html">L'agence en bref</a><a href="/blog/">Le Journal</a><a href="/#contact">Contact</a>
  <small><a href="/en/product-launch-agency.html" hreflang="en" lang="en">English</a></small>
 </div>
 <main id="main">
@@ -282,6 +307,8 @@
   <div class="hero__cta"><a class="btn btn--fill" href="#contact">Demander un devis</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Réserver 15 minutes</a></div>
   <p class="hero__promise">Réponse sous 24 h.</p>
 </div></section>
+<div class="lp-stats"><div><b>1 500</b><span>invités au lancement Samsung en concert, Forum des Halles</span></div><div><b>10 à 1 000+</b><span>invités : du dîner de presse au show</span></div><div><b>24 h</b><span>pour recevoir notre réponse à votre demande</span></div></div>
+<nav class="lp-chips" aria-label="Sur cette page"><span>Sur cette page</span><a href="#preuves">Réalisations</a><a href="#faire">Ce que nous faisons</a><a href="#secteurs">Par secteur</a><a href="#idees">Nos idées</a><a href="#budget">Budget</a><a href="#faq">Questions</a></nav>
 <section class="sec dark" id="preuves">
   <div class="sur">Notre équipe a produit…</div>
   
@@ -361,7 +388,7 @@
     <div class="lx"><div><h3>Avant</h3><ul class="lst"><li>Brief : produit, cible, message, date de mise en vente, embargos</li><li>Concept, deux ou trois lieux, budget poste par poste</li><li>Invitations à J-45 ; surbooking des invitations de 20 à 30 % ; relances RSVP à J-15</li></ul></div><div><h3>Le jour J</h3><ul class="lst"><li>Montage la veille, brief des équipes à J-2</li><li>Accueil, bar, reveal, contenus, guest management</li><li>Un seul groupe WhatsApp pour toutes les équipes</li></ul></div><div><h3>Après</h3><ul class="lst"><li>Démontage, inventaire, remise en état du lieu</li><li>Bilan chiffré : participation, satisfaction, retombées presse et réseaux</li><li>Photos et vidéos livrées</li></ul></div><div><h3>Cadre légal</h3><ul class="lst"><li>Musique : déclaration SACEM</li><li>Alcool : loi Évin, communication encadrée</li><li>Tournage dans la rue : autorisation de la Ville</li><li>Droit à l'image : accord avant de montrer un invité reconnaissable</li></ul></div><div><h3>Rétroplanning type</h3><p>Pour 150 à 500 personnes.</p><ul class="lst"><li><b>J-90</b> : lieu optionné</li><li><b>J-75</b> : concept validé, devis signé, acompte</li><li><b>J-60</b> : prestataires principaux (traiteur, technique, scénographie)</li><li><b>J-45</b> : invitations envoyées</li><li><b>J-30</b> : visite technique, plan de salle</li><li><b>J-15</b> : relances RSVP, conducteur</li><li><b>J-7</b> : chiffres définitifs au traiteur</li><li><b>J-2</b> : brief des équipes, <b>J-1</b> : montage</li></ul></div></div>
   </details>
 </section>
-<section class="sec" id="secteurs">
+<section class="sec dark" id="secteurs">
   <div class="sur">Par secteur</div>
   <h2><span class="lt">Un lancement,</span><br><em>cinq métiers différents.</em></h2>
   <div class="rows rows--pg">
@@ -371,8 +398,9 @@
     <div class="row"><b>Tech</b><span>La démonstration devient un spectacle. Notre équipe a produit pour Samsung un lancement en concert devant 1 500 personnes au Forum des Halles, une journée créateurs à la piscine Molitor et Samsung × Fnac Live devant l'Hôtel de Ville.</span><i>Tech</i></div>
     <div class="row"><b>Food et boissons</b><span>On goûte avant de parler. Nos idées : <a class="lnk" href="blog/lancement-food-kiosque-a-journaux.html">un kiosque à journaux</a> ; pour un champagne, <a class="lnk" href="blog/lancement-champagne-epicerie-de-nuit.html">une épicerie de nuit</a>, loi Évin vérifiée avant toute invitation.</span><i>Food</i></div>
   </div>
+<div class="lp-inline"><p>Votre secteur est là ? Parlons de votre lancement.</p><div><a class="btn btn--fill" href="#contact">Demander un devis</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Réserver 15 minutes</a></div></div>
 </section>
-<section class="sec" id="budget">
+<section class="sec dark" id="budget">
   <div class="sur">Combien ça coûte</div>
   <h2><span class="lt">Un budget</span><br><em>poste par poste.</em></h2>
   <div class="rows rows--pg">
@@ -380,6 +408,7 @@
     <div class="row"><b>Ce qui fait varier le budget</b><span>Le lieu et la saison, le nombre d'invités, le décor (loué ou fabriqué), la technique, le traiteur, la captation photo et vidéo, le gifting et la rémunération éventuelle des créateurs.</span><i>Postes</i></div>
     <div class="row"><b>Le bon ordre</b><span>Une enveloppe dès le brief, même large : elle oriente le choix du lieu dès la première semaine. Le calendrier complet est dans <a class="lnk" href="blog/retroplanning-lancement-produit.html">notre rétroplanning de lancement</a>.</span><i>Calendrier</i></div>
   </div>
+<div class="lp-inline"><p>Un budget en tête ? Dites-le-nous, même large.</p><div><a class="btn btn--fill" href="#contact">Demander un devis</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Réserver 15 minutes</a></div></div>
 </section>
 <section class="sec" id="idees">
   <div class="sur">Si nous étions une marque de…</div>
@@ -387,6 +416,7 @@
   <p class="sub">Un produit, un lieu que personne n'attendait. Sur devis. Chaque idée a son article, ses images et sa logique.</p>
   <div class="ideas"><article><div class="num">01</div><h3>… de mode, nous lancerions notre collection dans une laverie automatique.</h3><p>Tête dans le sèche-linge, bigoudis dans un chariot à linge, DJ sur les machines : chaque détail du lieu devient un contenu.</p><figure><span class="pin-embed"><a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/887138826599752117/">Mannequin photographiée depuis l&#x27;intérieur d&#x27;un sèche-linge, dans une laverie</a></span><div class="cap">Image : Pinterest.</div></figure><a class="lnk" href="blog/lancement-mode-laverie.html">Lire l'idée</a></article><article><div class="num">02</div><h3>… de joaillerie, nous lancerions notre collection dans une boulangerie.</h3><p>Des bagues glissées entre les tranches d'une baguette, des mains dans la farine : le précieux dans le quotidien.</p><figure><span class="pin-embed"><a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/807903620689847770/">Bagues glissées entre les tranches d&#x27;une baguette</a></span><div class="cap">Image : iyk Studio, via Pinterest.</div></figure><a class="lnk" href="blog/lancement-joaillerie-boulangerie.html">Lire l'idée</a></article><article><div class="num">03</div><h3>… de champagne, nous lancerions notre cuvée dans une épicerie de nuit.</h3><p>Une robe de satin appuyée sur un caddie rempli de bouteilles : un décor qu'on filme sans qu'on nous le demande.</p><figure><span class="pin-embed"><a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/436497388876115063/">Robe de satin appuyée sur un caddie rempli de bouteilles</a></span><div class="cap">Image : @kuz___alexa, via Pinterest.</div></figure><a class="lnk" href="blog/lancement-champagne-epicerie-de-nuit.html">Lire l'idée</a></article></div>
   <p class="below"><a class="lnk" href="nos-idees.html">Voir toutes nos idées</a> · <a class="lnk" href="agence-evenementielle-fashion-week-paris.html">Événements Fashion Week Paris</a></p>
+<div class="lp-inline"><p>Une de ces idées vous parle ? On la chiffre.</p><div><a class="btn btn--fill" href="#contact">Demander un devis</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Réserver 15 minutes</a></div></div>
 </section>
 <section class="sec" id="lieux">
   <div class="sur">Où nous le produisons</div>
@@ -407,7 +437,7 @@
     </div>
   </details>
 </section>
-<section class="sec faq" id="faq">
+<section class="sec faq lp-light" id="faq">
   <div class="sur">Questions fréquentes</div>
   <h2 style="margin-bottom:56px"><span class="lt">Questions fréquentes</span><br><em>sur l'agence de lancement de produit</em></h2>
 <details><summary>Qu'est-ce qu'une agence de lancement de produit ?</summary><p>C'est une agence qui conçoit et produit l'événement qui présente un nouveau produit à la presse, aux créateurs de contenu, aux clients ou aux équipes : concept, lieu, scénographie, reveal, invitations, captation et bilan. L'Agence Dare-Dare, agence de production événementielle à Paris, Cannes et au Maroc, s'en charge de A à Z.</p></details>
@@ -421,18 +451,18 @@
 <details><summary>Peut-on lancer un champagne ou un spiritueux ?</summary><p>Oui. La loi Évin encadre la communication d'une marque d'alcool : nous la vérifions pour l'invitation, les contenus et les prises de parole, et nous prévoyons toujours une carte sans alcool.</p></details>
 <details><summary>Quelle taille d'événement, et gérez-vous la captation ?</summary><p>Du dîner de 10 personnes au show de plusieurs milliers. Photos, vidéos et contenus sont prévus au devis, avec l'accord des invités reconnaissables.</p></details>
 </section>
-<section class="sec" id="liens">
-  <div class="sur">Pour aller plus loin</div>
-  <h2>Lancements, idées et lieux.</h2>
-  <ul class="vig"><li><a href="blog/retroplanning-lancement-produit.html">Rétroplanning d'un lancement de produit, semaine par semaine</a></li><li><a href="blog/organiser-evenement-influence-paris.html">Organiser un événement influence à Paris</a></li><li><a href="blog/petit-dejeuner-presse-paris.html">Petit-déjeuner presse à Paris</a></li><li><a href="blog/mesurer-retombees-evenement-presse-influence.html">Mesurer les retombées presse et influence</a></li><li><a href="blog/organiser-voyage-presse.html">Organiser un voyage de presse</a></li><li><a href="blog/lancement-wellness-pas-zen-club.html">Le Pas Zen Club, un lancement wellness</a></li><li><a href="index.html">Accueil : agence événementielle Paris, Cannes, Maroc</a></li><li><a href="nos-idees.html">Nos idées : si nous étions une marque de…</a></li><li><a href="agence-evenement-influence.html">Agence événement influence</a></li><li><a href="agence-soiree-entreprise.html">Agence soirée d'entreprise</a></li><li><a href="agence-voyage-de-presse.html">Agence voyage de presse</a></li><li><a href="agence-evenementielle-paris.html">Agence événementielle à Paris</a></li><li><a href="agence-evenementielle-cannes.html">Agence événementielle à Cannes</a></li><li><a href="agence-evenementielle-marrakech.html">Agence événementielle à Marrakech</a></li><li><a href="blog/lancement-mode-laverie.html">Lancer une collection de mode dans une laverie</a></li><li><a href="blog/lancement-champagne-epicerie-de-nuit.html">Lancer un champagne dans une épicerie de nuit</a></li><li><a href="blog/lancement-skincare-hammam.html">Lancer une gamme de skincare dans un hammam</a></li><li><a href="blog/tendances-evenementielles-2026.html">Tendances événementielles 2026</a></li><li><a href="agence-evenementielle-fashion-week-paris.html">Événements Fashion Week Paris</a></li><li><a href="agence-relations-presse-evenementielle.html">Agence relations presse événementielle</a></li></ul>
-  <p class="below">Un lancement en tête ? <a class="lnk" href="#contact">Écrivez-nous</a> : réponse sous 24 h.</p>
-</section>
 <section class="dd-defi" id="defi" data-lang="fr" aria-labelledby="defi-q">
   <div class="sur">Le défi</div>
   <h2 class="dd-defi__q" id="defi-q"><span class="lt">Je vous mets</span><br><em>au défi de…</em></h2>
   <form class="dd-defi__row" autocomplete="off"><label class="sr-only" for="defi-in">Votre défi</label><input class="dd-defi__in" id="defi-in" name="defi" type="text" maxlength="160" placeholder="lancer un parfum dans une laverie"><button class="dd-defi__go" type="submit">Relever le défi</button></form>
   <div class="dd-defi__sugg" role="group" aria-label="Exemples de défis"><button type="button" data-type="Lancement de produit">lancer un parfum dans une laverie</button><button type="button" data-type="Lancement de produit">lancer une collection de bijoux dans une boulangerie</button><button type="button" data-type="Lancement de produit">lancer une gamme de soin dans un hammam</button></div>
   <p class="dd-defi__note">Un défi, une idée, un lieu : réponse sous 24 h, avec une première idée.</p>
+</section>
+<section class="sec" id="liens">
+  <div class="sur">Pour aller plus loin</div>
+  <h2>Lancements, idées et lieux.</h2>
+  <ul class="vig"><li><a href="blog/retroplanning-lancement-produit.html">Rétroplanning d'un lancement de produit, semaine par semaine</a></li><li><a href="blog/organiser-evenement-influence-paris.html">Organiser un événement influence à Paris</a></li><li><a href="blog/petit-dejeuner-presse-paris.html">Petit-déjeuner presse à Paris</a></li><li><a href="blog/mesurer-retombees-evenement-presse-influence.html">Mesurer les retombées presse et influence</a></li><li><a href="blog/organiser-voyage-presse.html">Organiser un voyage de presse</a></li><li><a href="blog/lancement-wellness-pas-zen-club.html">Le Pas Zen Club, un lancement wellness</a></li><li><a href="index.html">Accueil : agence événementielle Paris, Cannes, Maroc</a></li><li><a href="nos-idees.html">Nos idées : si nous étions une marque de…</a></li><li><a href="agence-evenement-influence.html">Agence événement influence</a></li><li><a href="agence-soiree-entreprise.html">Agence soirée d'entreprise</a></li><li><a href="agence-voyage-de-presse.html">Agence voyage de presse</a></li><li><a href="agence-evenementielle-paris.html">Agence événementielle à Paris</a></li><li><a href="agence-evenementielle-cannes.html">Agence événementielle à Cannes</a></li><li><a href="agence-evenementielle-marrakech.html">Agence événementielle à Marrakech</a></li><li><a href="blog/lancement-mode-laverie.html">Lancer une collection de mode dans une laverie</a></li><li><a href="blog/lancement-champagne-epicerie-de-nuit.html">Lancer un champagne dans une épicerie de nuit</a></li><li><a href="blog/lancement-skincare-hammam.html">Lancer une gamme de skincare dans un hammam</a></li><li><a href="blog/tendances-evenementielles-2026.html">Tendances événementielles 2026</a></li><li><a href="agence-evenementielle-fashion-week-paris.html">Événements Fashion Week Paris</a></li><li><a href="agence-relations-presse-evenementielle.html">Agence relations presse événementielle</a></li></ul>
+  <p class="below">Un lancement en tête ? <a class="lnk" href="#contact">Écrivez-nous</a> : réponse sous 24 h.</p>
 </section>
 
 </main>
@@ -441,7 +471,7 @@
   <div class="footer__top">
     <div><img class="footer__logo" src="photos/dare-dare-logo-blanc.svg" alt="Agence Dare-Dare" width="150" height="28"><p class="footer__sig">You dare us, we did it.</p></div>
     <nav class="footer__links" aria-label="Pied de page">
-      <a href="/#expertises">Services</a><a href="/#territoires">Destinations</a><a href="/nos-idees.html">Nos idées</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/blog/">Le Journal</a><a href="#contact">Contact</a>
+      <a href="/#expertises">Services</a><a href="/#territoires">Destinations</a><a href="/nos-idees.html">Nos idées</a><a href="/comment-nous-produisons.html">Comment nous produisons</a><a href="/engagements.html">Engagements</a><a href="/agence-dare-dare-en-bref.html">L'agence en bref</a><a href="/blog/">Le Journal</a><a href="#contact">Contact</a>
       <a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/company/agence-dare-dare" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
   </div>

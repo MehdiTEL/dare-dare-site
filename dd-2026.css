@@ -474,3 +474,7 @@ details.svc:hover{padding-left:0}
 }
 @media (hover:none){.float,.cur,.cur__l{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 .ln>span,.hero__row,.rv,.mask>span{transform:none;opacity:1}.manifesto .w{opacity:1}}
+
+/* ===== Typographie unifiée (accueil et pages) ===== */
+h1 em,h2 em,h3 em{font-style:normal}
+.sur,.eyebrow{letter-spacing:.16em}
