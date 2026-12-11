@@ -942,6 +942,18 @@ details.svc:hover{padding-left:0}
 }
 @media (hover:none){.float,.cur,.cur__l{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 .ln>span,.hero__row,.rv,.mask>span{transform:none;opacity:1}.manifesto .w{opacity:1}}
+
+/* ===== Sections mieux délimitées + confort téléphone ===== */
+.manifesto,.services,.defi,.detourne,#territoires,.lex,.faq,.contact{border-top:1px solid var(--line);padding-top:clamp(56px,9vw,110px);padding-bottom:clamp(40px,7vw,90px)}
+.contact{background:#111}
+@media (max-width:768px){
+  .manifesto,.services,.defi,.detourne,#territoires,.lex,.faq,.contact{padding-top:56px;padding-bottom:48px}
+  .btn,.hero__cta-primary,.hero__cta-secondary,.fab{min-height:48px;justify-content:center}
+  .nav__burger{min-width:48px;min-height:48px}
+  footer a,.mmenu a,.faq__i summary,.faq__more>summary{display:inline-block;min-height:44px;line-height:44px}
+  .hero__cta-primary,.hero__cta-secondary{width:100%;box-sizing:border-box}
+  .devis input,.devis select,.devis textarea{font-size:16px;min-height:44px}
+}
 </style>
 </head>
 <body>
