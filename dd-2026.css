@@ -487,3 +487,5 @@ h1,h2,h3,.serif,.lt,.it,.lp-stats b,.lp-inline p,.proofline,.hero__sig,.footer__
 h1,.pghero h1,.hero h1{font-weight:800}
 .lt{font-weight:500}
 .article__body h2,.article__body h3{font-weight:700;letter-spacing:-.025em}
+
+button,input,select,textarea{font-family:inherit}
