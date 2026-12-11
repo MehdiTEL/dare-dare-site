@@ -51,13 +51,13 @@ details[open].more>summary::after{transform:rotate(45deg)}
 .sec.dark .row{border-bottom-color:var(--line)}
 .row b{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(24px,2.4vw,36px);line-height:1.05}
 .row span{font-size:15px;opacity:.85}
-.row i{font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#A3122A;text-align:right}
+.row i{font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#0A0A0A;text-align:right}
 .sec.dark .row i{color:var(--rose)}
 .lx{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:26px}
 .lst{list-style:none;padding:0;margin:0}
 .lst li{padding:8px 0 8px 18px;position:relative;font-size:15px;border-bottom:1px solid rgba(10,10,10,.08)}
 .sec.dark .lst li{border-bottom-color:var(--line)}
-.lst li::before{content:"";position:absolute;left:0;top:1.05em;width:8px;height:1px;background:#A3122A}
+.lst li::before{content:"";position:absolute;left:0;top:1.05em;width:8px;height:1px;background:#0A0A0A}
 .sec.dark .lst li::before{background:var(--rose)}
 
 /* preuves */
@@ -75,7 +75,7 @@ details[open].more>summary::after{transform:rotate(45deg)}
 .ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .ideas article{padding:26px;border:1px solid rgba(10,10,10,.14);border-radius:4px;display:flex;flex-direction:column;gap:10px}
 .sec.dark .ideas article{border-color:var(--line)}
-.ideas .num,.cols4 .num{font:800 13px Inter,sans-serif;letter-spacing:.06em;color:#A3122A}
+.ideas .num,.cols4 .num{font:800 13px Inter,sans-serif;letter-spacing:.06em;color:#0A0A0A}
 .sec.dark .ideas .num,.sec.dark .cols4 .num{color:var(--rose)}
 .ideas h3{font-size:clamp(22px,2vw,28px)}
 .ideas p{font-size:15px;opacity:.85}
@@ -112,7 +112,7 @@ details[open].more>summary::after{transform:rotate(45deg)}
 .vig{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 30px;border-top:1px solid rgba(10,10,10,.14)}
 .vig li{border-bottom:1px solid rgba(10,10,10,.14)}
 .vig a{display:block;padding:16px 0;font-size:15px}
-.vig a:hover{color:#A3122A}
+.vig a:hover{color:#0A0A0A}
 
 /* page Nos idées */
 .idees-head{padding:150px clamp(20px,5vw,72px) 60px}
@@ -170,7 +170,7 @@ details[open].more>summary::after{transform:rotate(45deg)}
 /* textes de dd-2026.css pensés pour l'encre : lisibles sur les sections papier */
 .sec:not(.dark):not(.contact):not(.faq) .below,.sec:not(.dark):not(.contact):not(.faq) .steps{color:var(--ink)}
 /* rouge foncé sur papier : contraste AA (7:1) */
-.sec:not(.dark):not(.contact):not(.faq) .steps b{color:#A3122A}
+.sec:not(.dark):not(.contact):not(.faq) .steps b{color:#0A0A0A}
 .sec:not(.dark):not(.contact):not(.faq) .below a{color:var(--ink)}
 
 /* Réassurance avant le formulaire (une ligne sobre) */
@@ -198,3 +198,11 @@ h1 em,h2 em,h3 em,.dd-defi__q em,.pghero h1 em{font-style:normal}
 .sec h2{letter-spacing:-.015em;line-height:1}
 .proofline,.hero__sig,.ans em,.sec em{font-style:normal}
 .it,.lex__ex,.lex__sig,.footer__sig,.logos span:nth-child(even),.svc:hover .svc__t,.pghero .hero__sig,.proofline,.dd-defi__q em{font-style:normal}
+/* FAQ en fond papier : texte encre lisible */
+.lp-light p,.lp-light li,.lp-light dd,.lp-light details p{color:rgba(10,10,10,.82)!important}
+.lp-light a,.lp-light .lnk{color:#0A0A0A!important}
+.lp-light summary{color:#0A0A0A}
+/* Titres de cartes et de listes : Inter, plus sobre que le serif */
+.row b,.sec h3,.lex__word,.card__t,.defi__card h3{font-family:Inter,"Helvetica Neue",Arial,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.row b{font-size:clamp(19px,1.7vw,24px)}
+.sec h3{font-size:clamp(18px,1.6vw,22px)}
