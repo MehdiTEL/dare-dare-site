@@ -480,3 +480,4 @@ h1 em,h2 em,h3 em{font-style:normal}
 .sur,.eyebrow{letter-spacing:.16em}
 /* Mobile : panneaux photo moins hauts, le texte reste lisible */
 @media (max-width:900px){.dest__p{height:40svh;min-height:260px}.porte{min-height:50svh}}
+.it,.lex__ex,.lex__sig,.footer__sig,.logos span:nth-child(even),.svc:hover .svc__t,.pghero .hero__sig,.proofline,.dd-defi__q em{font-style:normal}

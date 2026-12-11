@@ -197,3 +197,4 @@ h1 em,h2 em,h3 em,.dd-defi__q em,.pghero h1 em{font-style:normal}
 .sec p,.sec li,.sec dd,.sec summary{font-family:Inter,sans-serif;font-weight:400}
 .sec h2{letter-spacing:-.015em;line-height:1}
 .proofline,.hero__sig,.ans em,.sec em{font-style:normal}
+.it,.lex__ex,.lex__sig,.footer__sig,.logos span:nth-child(even),.svc:hover .svc__t,.pghero .hero__sig,.proofline,.dd-defi__q em{font-style:normal}
