@@ -34,28 +34,68 @@
   <link rel="stylesheet" href="../blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Premium event agency in Paris, with a presence in Cannes and in Morocco (DMC): corporate parties, seminars, product launches, influencer events, press trips.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Morocco"}],"knowsAbout":["Event production","Corporate seminars","Influencer events","Press trips","Product launches","Scenography","Morocco DMC"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"quote request","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +104,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The press trip kit: free templates (invitation, programme, coverage tracker)",
+  "headline": "Press trip kit: 6 free templates to fill in",
   "description": "The free kit to organise a press trip: editorial angle framework, journalist invitation, day-by-day programme, media kit, coverage tracker. As a PDF.",
   "image": "https://www.agence-dare-dare.fr/photos/drink-more-water-pernod-ricard-1.webp",
   "url": "https://www.agence-dare-dare.fr/blog/en/press-trip-kit.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-14",
   "inLanguage": "en-GB",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +149,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "The press trip kit: free templates (invitation, programme, coverage tracker)",
+      "name": "Press trip kit: 6 free templates to fill in",
       "item": "https://www.agence-dare-dare.fr/blog/en/press-trip-kit.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the kit really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is it for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Communications and PR teams at brands, and agencies organising their first press trip or looking for a firmer framework."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I fill it in in order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Preferably, yes. The angle shapes the invitation, the programme and the media kit. The coverage tracker then measures what the angle delivered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is it different from your press trip guide?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The guide explains the method and the timeline. The kit gives you the documents to fill in to apply it."
+      }
     }
   ]
 }
@@ -149,7 +229,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">The Press Trip Kit</span>
+    <span aria-current="page">Press trip kit</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="../kit-voyage-de-presse.html" hreflang="fr" lang="fr">Version française</a>
   </div>
@@ -157,8 +237,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Free tool · Kit</span>
-      <h1 class="article__title">The press trip kit: free templates (invitation, programme, coverage tracker)</h1>
-      <p class="article__meta">Agence Dare-Dare · October 2026 · Free PDF tool</p>
+      <h1 class="article__title">Press trip kit: 6 free templates to fill in</h1>
+      <p class="article__meta">Agence Dare-Dare · Free tool · 8-page PDF · Updated December 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -166,41 +246,23 @@
     </div>
 
     <div class="article__answer">
-      <span class="article__answer-label">In short</span>
-      Six ready-to-fill templates: <strong>the editorial angle framework</strong>, the journalist invitation, the day-by-day programme, the media kit contents, the <strong>coverage tracker</strong> and a logistics checklist. Free, as a PDF. <a href="#download">Download the free PDF</a>
-    </div>
+<span class="article__answer-label">In short</span>
+The kit gathers, in a free 8-page PDF, the 6 documents you need for a press trip: <strong>the editorial angle, the journalist invitation, the programme, the media kit, the logistics and the coverage tracker</strong>. Each template is ready to fill in, in the order of the project.
+<br><a href="#download" class="kit-hero-cta">Download the free kit</a>
+<ul class="kit-facts"><li>6 ready-to-fill templates</li><li>8-page PDF</li><li>Free</li><li>Print it or copy it</li></ul>
+</div>
 
-    <div class="article__intro">
-      <p>Six ready-to-fill documents to prepare, invite, programme and measure a press trip. By Agence Dare-Dare. You dare us, we did it.</p>
-<p>This kit extends our press trip checklist (the 7 steps and the points to tick). Here we move from list to action: each part is a template to copy, fill in and keep at hand.</p>
-<p>How to use it: fill in the parts in order. Each document feeds the next. The angle (1) drives the invitation (2), the programme (3) and the media kit (4). The coverage tracker (5) measures what the angle produced. Logistics (6) is checked in parallel, from day one to the last.</p>
-<hr>
-    </div>
+<div class="article__body">
+<h2>What's in the kit</h2>
+<p>One document per stage. Fill in the first one and it gives you what you need for the next.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">TEMPLATE 1</span><h3 class="kit-card__title">The angle worksheet</h3><p class="kit-card__text">The story you want told, in one sentence, with 3 key messages and the on-site proof for each.</p><span class="kit-card__when">3 months before</span></li><li class="kit-card"><span class="kit-card__num">TEMPLATE 2</span><h3 class="kit-card__title">The journalist invitation</h3><p class="kit-card__text">A 120 to 160 word email template, 3 subject line styles, the follow-up and the confirmation.</p><span class="kit-card__when">8 to 10 weeks before</span></li><li class="kit-card"><span class="kit-card__num">TEMPLATE 3</span><h3 class="kit-card__title">The day-by-day programme</h3><p class="kit-card__text">Three template days to complete, and 5 rules to give them room to breathe.</p><span class="kit-card__when">3 weeks before</span></li><li class="kit-card"><span class="kit-card__num">TEMPLATE 4</span><h3 class="kit-card__title">The media kit list</h3><p class="kit-card__text">Texts, photos, logos, videos and contacts to hand to journalists, box by box.</p><span class="kit-card__when">Ready before departure</span></li><li class="kit-card"><span class="kit-card__num">TEMPLATE 5</span><h3 class="kit-card__title">The coverage tracker</h3><p class="kit-card__text">A table to log every piece of coverage and 4 totals for the wrap-up report.</p><span class="kit-card__when">From return to 3 months after</span></li><li class="kit-card"><span class="kit-card__num">TEMPLATE 6</span><h3 class="kit-card__title">The logistics checklist</h3><p class="kit-card__text">One page to keep on you: accommodation, suppliers, permits, rooming list, plan B, stage by stage.</p><span class="kit-card__when">From D-60 to the return</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>What's inside</strong><ol><li>1. The editorial angle worksheet</li><li>2. The journalist invitation template</li><li>3. The day-by-day programme template</li><li>4. The media kit list</li><li>5. The coverage tracker</li><li>6. The short logistics checklist</li><li>Going further</li></ol></div>
-      <h2>A preview</h2>
-      <h3>1. The editorial angle worksheet</h3>
-<p>A press trip starts with the story you want to see told, not with the venue. Fill in this one-page worksheet, get it signed off internally, then stop changing it: it is the compass of the project.</p>
-<p><strong>The angle in one sentence</strong> Formula: "This trip shows that [brand] [does / defends / invents] [what], and proves it through [central experience]." Your sentence: ...................................................</p>
-<p><strong>The angle test (3 questions: three yeses, or start again)</strong></p>
-<ul><li>Can a journalist sum it up as an article headline without naming the brand?</li><li>Is it new for their readers, or already seen a hundred times?</li><li>Can it be proven on site, with people, places and gestures, and not only with a speech?</li></ul>
-<p><strong>The 3 key messages</strong> (what you want to see repeated, in the journalist's words)</p>
-<ol><li>...................................................</li><li>...................................................</li><li>...................................................</li></ol>
-<p><strong>The proof points to show on site</strong> (one per message)</p>
-<ol><li>...................................................</li><li>...................................................</li><li>...................................................</li></ol>
-<p><strong>Tone</strong> Tick one, not three: understated luxury / enthusiastic and technical / relaxed lifestyle / committed / other: ........</p>
-<p><strong>The 5 photographable moments</strong> (what you already know is visually strong)</p>
-<ol><li>...... 2. ...... 3. ...... 4. ...... 5. ......</li></ol>
-<p><strong>Possible article angles</strong> (give 3 to 5: a trip that gives a journalist three possible stories is a trip that gets covered)</p>
-<div class="tw"><table><thead><tr><th>Angle</th><th>Target outlet or section</th><th>Proof on site</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table></div>
-<p><strong>What we will not say</strong> (sensitive topics, embargoed information, questions the brand will not answer): ...................................................</p>
-<p><strong>The common thread</strong> A working title for the trip, a word or an image that returns from the first day to the last: ...................................................</p>
-<p>Control rule: any programme idea, gift or set design that does not follow from this worksheet is removed.</p>
-<hr>
-      <section class="dl" id="download" aria-label="Download the tool">
-<h2>Get the tool for free</h2>
-<p>Leave your details and the PDF opens straight away.</p>
+<h2>How to use it</h2>
+<ol class="kit-steps"><li><strong>Start with the angle</strong>Until the angle worksheet is signed off internally, do not write the invitation. Everything else follows from it.</li><li><strong>Invite, then build the programme</strong>The invitation promises an experience, the programme delivers it. Keep the same words from one document to the next.</li><li><strong>Prepare the media kit before departure</strong>Journalists publish faster when photos, names and quotes are already ready.</li><li><strong>Tick off logistics alongside</strong>The checklist follows the project from D-60 to the return: tick as you go.</li><li><strong>Measure on your return</strong>The coverage tracker compares what was published with the 3 key messages of your angle.</li></ol>
+
+<section class="dl" id="download" aria-label="Get the kit for free">
+<h2>Get the kit for free</h2>
+<p>Leave your details: the PDF opens straight away, no waiting for an email.</p>
 <form class="dl-form" data-outil="press-trip-kit" data-pdf="../../ressources/en/press-trip-kit.pdf" data-lang="en" novalidate>
 <label>Full name<input type="text" name="nom" autocomplete="name" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
@@ -213,9 +275,25 @@
 <button type="submit">Download the PDF</button>
 <div class="ok" role="status">Thank you! Your tool is ready: <a href="../../ressources/en/press-trip-kit.pdf" target="_blank" rel="noopener">open the PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>A preview of three templates</h2>
+<p>This is what the kit's pages look like. The full version, with all six templates, is in the PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Template 1</span><span>The angle worksheet</span></div><div class="kit-doc__body"><p><strong>The angle in one sentence</strong></p><p class="kit-formula">“This trip shows that <em>[brand]</em> <em>[makes / stands for / invents]</em> <em>[what]</em>, and proves it through <em>[the central experience]</em>.”</p><p>Your sentence:</p><span class="kit-field"></span><p><strong>The test: three yeses, or start again</strong></p><ul class="kit-check"><li>Can a journalist turn it into a headline without naming the brand?</li><li>Is it new for their readers?</li><li>Can it be proven on site, with people, places and gestures?</li></ul></div></div>
+<div class="kit-doc"><div class="kit-doc__head"><span>Template 2</span><span>The journalist invitation</span></div><div class="kit-doc__body"><div class="kit-mail"><p class="kit-mail__subject"><strong>Subject:</strong> <mark>[First name]</mark>, what if we showed you <mark>[topic]</mark> from the inside?</p><p>Dear <mark>[First name]</mark>,</p><p>I read your piece on <mark>[topic of their recent article]</mark>, especially <mark>[a precise detail]</mark>. It is exactly the spirit of what we are preparing.</p><p>From <mark>[date]</mark> to <mark>[date]</mark>, <mark>[brand]</mark> is opening <mark>[what they will experience, in one concrete sentence]</mark> to a small group of journalists. There will be <mark>[number]</mark> guests, no more.</p><p>Everything is covered: travel, accommodation and meals. You remain free to choose your angle, and nothing depends on publication.</p><p>Could you let me know by <mark>[deadline]</mark> whether these dates work for you?</p></div></div></div>
+<p class="kit-tip">In the kit: two more subject line styles, the follow-up email, the confirmation email and the 4 checks before sending.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Template 5</span><span>The coverage tracker</span></div><div class="kit-doc__body">
+<div class="article__table-wrap"><table class="article__table"><thead><tr><th>Outlet</th><th>Journalist</th><th>Date</th><th>Format</th><th>Link</th><th>Audience</th></tr></thead><tbody><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table></div>
+<p><strong>The 4 totals for the report</strong></p><ul class="kit-check"><li>Number of pieces and number of guests who published</li><li>Cumulative audience, with its sources</li><li>Tone: positive, neutral, informative</li><li>Share of the 3 key messages actually picked up</li></ul></div></div>
+<p><a href="#download">Download the free kit</a></p>
+
+<h2>Frequently asked questions</h2>
+<div class="kit-faq"><details><summary>Is the kit really free?</summary><p>Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional.</p></details><details><summary>Who is it for?</summary><p>Communications and PR teams at brands, and agencies organising their first press trip or looking for a firmer framework.</p></details><details><summary>Should I fill it in in order?</summary><p>Preferably, yes. The angle shapes the invitation, the programme and the media kit. The coverage tracker then measures what the angle delivered.</p></details><details><summary>How is it different from your press trip guide?</summary><p>The guide explains the method and the timeline. The kit gives you the documents to fill in to apply it.</p></details></div>
+
+<h2>Further reading</h2>
+<ul><li><a href="organise-press-trip.html">How to organise a press trip: method and timeline</a></li><li><a href="measure-event-press-influencer-results.html">Measuring the results of a press or influencer event</a></li><li><a href="influencer-trip-marrakech.html">Organising an influencer trip to Marrakech</a></li><li><a href="../../en/press-trip-agency.html">Our press trip agency</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Need to move faster?</h2>
       <p class="article__cta-text">Send us your brief: reply within 24 hours, and a dedicated project lead from start to finish.</p>
       <a href="../../en/#contact" class="article__cta-btn">Request a quote</a>
