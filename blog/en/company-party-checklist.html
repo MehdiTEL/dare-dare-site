@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="../blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Premium event agency in Paris, with a presence in Cannes and in Morocco (DMC): corporate parties, seminars, product launches, influencer events, press trips.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Morocco"}],"knowsAbout":["Event production","Corporate seminars","Influencer events","Press trips","Product launches","Scenography","Morocco DMC"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"quote request","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +105,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Planning your company party: the free checklist (58 points)",
+  "headline": "Company party checklist: 58 points to tick off",
   "description": "The free checklist to plan a company party: guest numbers, venue, running order, alcohol-free, dietary needs, accessibility, the day itself. 58 points as a PDF.",
   "image": "https://www.agence-dare-dare.fr/photos/allianz-soiree-de-noel.webp",
   "url": "https://www.agence-dare-dare.fr/blog/en/company-party-checklist.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "en-GB",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +150,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Planning your company party: the free checklist (58 points)",
+      "name": "Company party checklist: 58 points to tick off",
       "item": "https://www.agence-dare-dare.fr/blog/en/company-party-checklist.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the checklist really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kind of party is it for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Year-end parties, company anniversaries, internal launch or back-to-work parties: any evening that brings your employees together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far ahead should I start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As early as possible: the date and the venue are locked first. To place each step in time, our free planning timeline runs from D-90 to D+7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an agency?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, the checklist is made so you can organise it yourself. If you would rather hand it over, we can take the project on at any step."
+      }
     }
   ]
 }
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">Planning Your Company Party: The Checklist</span>
+    <span aria-current="page">Company party checklist</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="../checklist-soiree-entreprise.html" hreflang="fr" lang="fr">Version française</a>
   </div>
@@ -157,8 +238,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Free tool · Checklist</span>
-      <h1 class="article__title">Planning your company party: the free checklist (58 points)</h1>
-      <p class="article__meta">Agence Dare-Dare · October 2026 · Free PDF tool</p>
+      <h1 class="article__title">Company party checklist: 58 points to tick off</h1>
+      <p class="article__meta">Agence Dare-Dare · Free tool · 5-page PDF · Updated December 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -166,22 +247,23 @@
     </div>
 
     <div class="article__answer">
-      <span class="article__answer-label">In short</span>
-      A <strong>58-point checklist in 12 steps</strong>, from the goal of the evening to the morning after: guest numbers, date, venue, running order, food and alcohol-free options, dietary needs, accessibility, technical, invitations, the day itself. Free, as a PDF, to tick off with your team. <a href="#download">Download the free PDF</a>
-    </div>
+<span class="article__answer-label">In short</span>
+A <strong>58-point checklist in 12 steps</strong>, from the goal of the evening to the morning after: guest numbers, date, venue, running order, food and alcohol-free options, dietary needs, accessibility, technical, invitations, the day itself. To tick off with your team.
+<br><a href="#download" class="kit-hero-cta">Download the free checklist</a>
+<ul class="kit-facts"><li>58 points</li><li>12 steps</li><li>5-page PDF</li><li>Free</li></ul>
+</div>
 
-    <div class="article__intro">
-      <p>A party for your employees is won well before the day itself. These are the 58 points we check every time, in the order they come up: tick them off, share them with your team, adapt them to your evening.</p>
-    </div>
+<div class="article__body">
+<h2>What's in the checklist</h2>
+<p>The 12 steps are grouped into 5 stages, in the order they come up.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">STAGE 1</span><h3 class="kit-card__title">Frame it</h3><p class="kit-card__text">Goal and audience, guest numbers, date: what gets decided before anything else.</p><span class="kit-card__when">Steps 1 to 3</span></li><li class="kit-card"><span class="kit-card__num">STAGE 2</span><h3 class="kit-card__title">Choose the venue</h3><p class="kit-card__text">Capacity, hours, noise, insurance, set-up and plan B.</p><span class="kit-card__when">Step 4</span></li><li class="kit-card"><span class="kit-card__num">STAGE 3</span><h3 class="kit-card__title">Build the evening</h3><p class="kit-card__text">The running order, the highlight, the food and a real alcohol-free menu.</p><span class="kit-card__when">Steps 5 and 6</span></li><li class="kit-card"><span class="kit-card__num">STAGE 4</span><h3 class="kit-card__title">Think of every guest</h3><p class="kit-card__text">Dietary needs, allergies, accessibility, technical and invitations.</p><span class="kit-card__when">Steps 7 to 10</span></li><li class="kit-card"><span class="kit-card__num">STAGE 5</span><h3 class="kit-card__title">The day and after</h3><p class="kit-card__text">Run-sheet, welcome, getting home, thanks and debrief.</p><span class="kit-card__when">Steps 11 and 12</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>What's inside</strong><ol><li>1. Goal and audience</li><li>2. Guest numbers</li><li>3. Date</li><li>4. Venue</li><li>5. Running order</li><li>6. Food and alcohol-free options</li><li>7. Dietary needs and allergies</li><li>8. Accessibility for guests with reduced mobility</li><li>9. Technical</li><li>10. Invitations</li><li>11. The day itself</li><li>12. Afterwards</li></ol></div>
-      <h2>A preview</h2>
-      <h3>1. Goal and audience</h3>
-<ul><li class="cb">Write in one sentence what the evening must achieve: thank people, bring them together, celebrate the year or get everyone on board for the next one.</li><li class="cb">Choose the one message employees should take home, and put it in writing.</li><li class="cb">Sketch your guests: sites, teams, ages, seniority, remote workers, new joiners.</li><li class="cb">Decide whether partners or outside guests are invited.</li><li class="cb">Appoint a single decision-maker on the company side, who approves and arbitrates.</li></ul>
-      <section class="dl" id="download" aria-label="Download the tool">
-<h2>Get the tool for free</h2>
-<p>Leave your details and the PDF opens straight away.</p>
+<h2>How to use it</h2>
+<ol class="kit-steps"><li><strong>Print it or share it</strong>One person keeps it up to date, everyone can check it.</li><li><strong>Tick it off in order</strong>The first steps decide the next ones: a clear goal makes the venue and running order easier.</li><li><strong>Keep steps 7 and 8 in sight</strong>Dietary needs, allergies and accessibility are collected at registration, not the day before.</li><li><strong>Finish with the debrief</strong>Step 12 already prepares the next party.</li></ol>
+
+<section class="dl" id="download" aria-label="Get the checklist for free">
+<h2>Get the checklist for free</h2>
+<p>Leave your details: the PDF opens straight away, no waiting for an email.</p>
 <form class="dl-form" data-outil="company-party-checklist" data-pdf="../../ressources/en/company-party-checklist.pdf" data-lang="en" novalidate>
 <label>Full name<input type="text" name="nom" autocomplete="name" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
@@ -194,9 +276,20 @@
 <button type="submit">Download the PDF</button>
 <div class="ok" role="status">Thank you! Your tool is ready: <a href="../../ressources/en/company-party-checklist.pdf" target="_blank" rel="noopener">open the PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>A preview of two steps</h2>
+<p>This is what the checklist steps look like. All 12 are in the PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Step 4</span><span>Venue</span></div><div class="kit-doc__body"><ul class="kit-check"><li>List the must-haves: capacity, access, atmosphere, kitchen, storage, opening hours.</li><li>Visit the venue at the time of day of the event, ideally with several people.</li><li>Check the permitted finishing time, the neighbours and any noise restrictions.</li><li>Ask for the insurance certificate, the safety file and the maximum capacity.</li><li>Locate delivery access, set-up possibilities and breakdown hours.</li><li>If there is an outdoor area, plan for weather: shelter, heating, a fallback space.</li></ul></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Step 6</span><span>Food and alcohol-free options</span></div><div class="kit-doc__body"><ul class="kit-check"><li>Choose the meal format that fits the running order: seated dinner, buffet, cocktail dinner.</li><li>Taste or approve the menu before locking it.</li><li>Offer an alcohol-free menu as carefully made as the other: alcohol-free cocktails, pressed juices, hot drinks.</li><li>Offer alcohol-free drinks from the welcome, visibly, not only on request.</li><li>Serve water throughout, freely available.</li><li>Alcohol is never the star of the evening. Reminder to display (French law): L'abus d'alcool est dangereux pour la santé, à consommer avec modération (excessive drinking is harmful to health, drink in moderation).</li></ul></div></div>
+<p><a href="#download">Download the free checklist</a></p>
+
+<h2>Frequently asked questions</h2>
+<div class="kit-faq"><details><summary>Is the checklist really free?</summary><p>Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional.</p></details><details><summary>What kind of party is it for?</summary><p>Year-end parties, company anniversaries, internal launch or back-to-work parties: any evening that brings your employees together.</p></details><details><summary>How far ahead should I start?</summary><p>As early as possible: the date and the venue are locked first. To place each step in time, our free planning timeline runs from D-90 to D+7.</p></details><details><summary>Do I need an agency?</summary><p>No, the checklist is made so you can organise it yourself. If you would rather hand it over, we can take the project on at any step.</p></details></div>
+
+<h2>Further reading</h2>
+<ul><li><a href="event-planning-timeline.html">The free event planning timeline, from D-90 to D+7</a></li><li><a href="corporate-party-budget-paris.html">Corporate party budget in Paris</a></li><li><a href="year-end-corporate-party-paris.html">Year-end corporate party in Paris</a></li><li><a href="../../en/corporate-party-agency.html">Our corporate party agency</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Need to move faster?</h2>
       <p class="article__cta-text">Send us your brief: reply within 24 hours, and a dedicated project lead from start to finish.</p>
       <a href="../../en/#contact" class="article__cta-btn">Request a quote</a>

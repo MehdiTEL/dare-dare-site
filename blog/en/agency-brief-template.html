@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="../blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Premium event agency in Paris, with a presence in Cannes and in Morocco (DMC): corporate parties, seminars, product launches, influencer events, press trips.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Morocco"}],"knowsAbout":["Event production","Corporate seminars","Influencer events","Press trips","Product launches","Scenography","Morocco DMC"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"quote request","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +105,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The brief template: 10 questions to answer before calling an event agency",
+  "headline": "Event brief template: 10 questions to fill in",
   "description": "The free brief template: the 10 questions to answer before calling an event agency, with examples of good answers. A PDF to fill in.",
   "image": "https://www.agence-dare-dare.fr/photos/chanel-hotel-5-etoiles.webp",
   "url": "https://www.agence-dare-dare.fr/blog/en/agency-brief-template.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "en-GB",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +150,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "The brief template: 10 questions to answer before calling an event agency",
+      "name": "Event brief template: 10 questions to fill in",
       "item": "https://www.agence-dare-dare.fr/blog/en/agency-brief-template.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the template really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which events is it for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every format: product launch, brand event, company party, seminar, press trip, dinner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to give a budget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, if you can: a clear envelope lets us propose a realistic concept from the first conversation. No budget is too small to discuss."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I cannot answer a question?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Write \"not sure yet\" and send the brief anyway. We will turn it into a starting question."
+      }
     }
   ]
 }
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">The brief template: 10 questions to ask yourself before calling an events agency</span>
+    <span aria-current="page">Brief template</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="../modele-brief-agence.html" hreflang="fr" lang="fr">Version française</a>
   </div>
@@ -157,8 +238,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Free tool · Template</span>
-      <h1 class="article__title">The brief template: 10 questions to answer before calling an event agency</h1>
-      <p class="article__meta">Agence Dare-Dare · October 2026 · Free PDF tool</p>
+      <h1 class="article__title">Event brief template: 10 questions to fill in</h1>
+      <p class="article__meta">Agence Dare-Dare · Free tool · 8-page PDF · Updated December 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -166,32 +247,23 @@
     </div>
 
     <div class="article__answer">
-      <span class="article__answer-label">In short</span>
-      The <strong>10 questions</strong> behind a good brief: why, for whom, when, where, what budget, what guests should remember, the highlight, the constraints, who decides and how to measure success. With an example of a good answer for each. Free, as a PDF to fill in. <a href="#download">Download the free PDF</a>
-    </div>
+<span class="article__answer-label">In short</span>
+The <strong>10 questions</strong> behind a good brief: why, for whom, when, where, what budget, what guests should remember, the key moment, the constraints, who decides and how to measure success. With an example of a good answer for each. Take 20 minutes: the brief fits on one page.
+<br><a href="#download" class="kit-hero-cta">Download the free template</a>
+<ul class="kit-facts"><li>10 questions</li><li>One example per question</li><li>8-page PDF</li><li>Free</li></ul>
+</div>
 
-    <div class="article__intro">
-      <p>A good brief fits on one page. It saves three weeks of back-and-forth, and it forces you to clarify what you actually want before talking budget and venues. Take 20 minutes, answer every question even briefly, and write "not sure yet" when that is the case: it is a useful answer, and we will turn it into a starting question.</p>
-<p>This template works for every format: product launch, brand event, company party for your own employees, seminar, press trip, dinner.</p>
-<hr>
-    </div>
+<div class="article__body">
+<h2>What's in the template</h2>
+<p>The 10 questions are grouped into 5 stages. For each one: why it matters, an example of a good answer and room to write yours.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">STAGE 1</span><h3 class="kit-card__title">The why and the who</h3><p class="kit-card__text">The single objective of the event, and who your guests really are.</p><span class="kit-card__when">Questions 1 and 2</span></li><li class="kit-card"><span class="kit-card__num">STAGE 2</span><h3 class="kit-card__title">When and where</h3><p class="kit-card__text">The ideal date, how flexible you are, the city and the type of venue.</p><span class="kit-card__when">Questions 3 and 4</span></li><li class="kit-card"><span class="kit-card__num">STAGE 3</span><h3 class="kit-card__title">The budget</h3><p class="kit-card__text">The envelope, what it includes, before or after tax.</p><span class="kit-card__when">Question 5</span></li><li class="kit-card"><span class="kit-card__num">STAGE 4</span><h3 class="kit-card__title">The event itself</h3><p class="kit-card__text">What guests remember, the running order, the key moment and the constraints.</p><span class="kit-card__when">Questions 6 to 8</span></li><li class="kit-card"><span class="kit-card__num">STAGE 5</span><h3 class="kit-card__title">Decision and success</h3><p class="kit-card__text">Who signs off, how fast, and how you will know it worked.</p><span class="kit-card__when">Questions 9 and 10</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>What's inside</strong><ol><li>1. Why are you organizing this event?</li><li>2. Who is it for?</li><li>3. When, and how flexible are you?</li><li>4. Where?</li><li>5. What is the budget, and what does it include?</li><li>6. What should guests remember the next day?</li><li>7. What running order do you imagine, and what is the key moment?</li><li>8. Which constraints should we know from the start?</li><li>9. Who decides, and how fast?</li><li>10. How will you know it worked?</li><li>Send us your brief</li></ol></div>
-    <div class="article__pin">
-      <a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/778208010652617548/">Man in a burgundy tracksuit with a briefcase crossing a lawn</a>
-    </div>
-    <p class="article__img-caption">Photo: via Pinterest.</p>
+<h2>How to use it</h2>
+<ol class="kit-steps"><li><strong>Take 20 minutes</strong>Answer every question, even briefly.</li><li><strong>Write "not sure yet" when that is the case</strong>It is a useful answer: we will turn it into a starting question.</li><li><strong>Have it read by whoever decides</strong>Question 9 avoids redoing a proposal because a key person was not consulted.</li><li><strong>Send it as it is</strong>Even incomplete: we go through your answers together.</li></ol>
 
-      <h2>A preview</h2>
-      <h3>1. Why are you organizing this event?</h3>
-<p><strong>Why it matters.</strong> An event with no single objective becomes an event that pleases everyone and moves no one. The objective decides the venue, the format, the tone and what you will measure afterwards.</p>
-<p><strong>Example of a good answer.</strong> "Launch our new fragrance to 80 journalists and content creators, and get at least 30 posts within 7 days." Or: "Thank our 250 employees after a year of reorganization and make them want to start January together."</p>
-<p><strong>Your answer: ______________________________________________</strong></p>
-<hr>
-      <section class="dl" id="download" aria-label="Download the tool">
-<h2>Get the tool for free</h2>
-<p>Leave your details and the PDF opens straight away.</p>
+<section class="dl" id="download" aria-label="Get the template for free">
+<h2>Get the template for free</h2>
+<p>Leave your details: the PDF opens straight away, no waiting for an email.</p>
 <form class="dl-form" data-outil="agency-brief-template" data-pdf="../../ressources/en/agency-brief-template.pdf" data-lang="en" novalidate>
 <label>Full name<input type="text" name="nom" autocomplete="name" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
@@ -204,9 +276,24 @@
 <button type="submit">Download the PDF</button>
 <div class="ok" role="status">Thank you! Your tool is ready: <a href="../../ressources/en/agency-brief-template.pdf" target="_blank" rel="noopener">open the PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>A preview of two questions</h2>
+<p>This is what the template's questions look like. All 10 are in the PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Question 1</span><span>Why are you organizing this event?</span></div><div class="kit-doc__body"><p><strong>Why it matters.</strong> An event with no single objective becomes an event that pleases everyone and moves no one. The objective decides the venue, the format, the tone and what you will measure afterwards.</p>
+<p><strong>Example of a good answer.</strong> "Launch our new fragrance to 80 journalists and content creators, and get at least 30 posts within 7 days." Or: "Thank our 250 employees after a year of reorganization and make them want to start January together."</p>
+<p><strong>Your answer:</strong></p><span class="kit-field"></span></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Question 6</span><span>What should guests remember the next day?</span></div><div class="kit-doc__body"><p><strong>Why it matters.</strong> This is the red thread question. A successful event can be summed up in one sentence that guests repeat. If you cannot put it into words, the agency cannot build on it, and every idea in the programme goes its own way.</p>
+<p><strong>Example of a good answer.</strong> "That this brand is Parisian, funny and precise about detail. One sentence: 'it felt like walking into a late-night grocery store that exists only for us.'"</p>
+<p><strong>Your answer:</strong></p><span class="kit-field"></span></div></div>
+<p><a href="#download">Download the free template</a></p>
+
+<h2>Frequently asked questions</h2>
+<div class="kit-faq"><details><summary>Is the template really free?</summary><p>Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional.</p></details><details><summary>Which events is it for?</summary><p>Every format: product launch, brand event, company party, seminar, press trip, dinner.</p></details><details><summary>Do I need to give a budget?</summary><p>Yes, if you can: a clear envelope lets us propose a realistic concept from the first conversation. No budget is too small to discuss.</p></details><details><summary>What if I cannot answer a question?</summary><p>Write "not sure yet" and send the brief anyway. We will turn it into a starting question.</p></details></div>
+
+<h2>Further reading</h2>
+<ul><li><a href="company-party-checklist.html">The free company party checklist (58 points)</a></li><li><a href="event-planning-timeline.html">The free event planning timeline, from D-90 to D+7</a></li><li><a href="corporate-party-budget-paris.html">Corporate party budget in Paris</a></li><li><a href="../../en/event-agency-paris.html">Our event agency in Paris</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Need to move faster?</h2>
       <p class="article__cta-text">Send us your brief: reply within 24 hours, and a dedicated project lead from start to finish.</p>
       <a href="../../en/#contact" class="article__cta-btn">Request a quote</a>

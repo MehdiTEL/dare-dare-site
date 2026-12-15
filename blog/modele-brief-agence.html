@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Agence événementielle premium à Paris, avec une présence à Cannes et au Maroc (DMC) : soirées d'entreprise, séminaires, lancements, événements influence, voyages de presse.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Maroc"}],"knowsAbout":["Production événementielle","Séminaires d'entreprise","Événements influence","Voyages presse","Lancements produits","Scénographie","DMC Maroc"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"demande de devis","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +105,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Le modèle de brief : les 10 questions avant d'appeler une agence événementielle",
+  "headline": "Modèle de brief événementiel : 10 questions à remplir",
   "description": "Le modèle de brief gratuit : les 10 questions à se poser avant d'appeler une agence événementielle, avec exemples de bonnes réponses. En PDF à remplir.",
   "image": "https://www.agence-dare-dare.fr/photos/chanel-hotel-5-etoiles.webp",
   "url": "https://www.agence-dare-dare.fr/blog/modele-brief-agence.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "fr-FR",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +150,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Le modèle de brief : les 10 questions avant d'appeler une agence événementielle",
+      "name": "Modèle de brief événementiel : 10 questions à remplir",
       "item": "https://www.agence-dare-dare.fr/blog/modele-brief-agence.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Le modèle est-il vraiment gratuit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Vous laissez votre nom et votre e-mail, le PDF s'ouvre tout de suite. La case pour être recontacté par l'agence est facultative."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pour quels événements sert-il ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour tous les formats : lancement de produit, événement de marque, soirée d'entreprise, séminaire, voyage de presse, dîner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il donner un budget ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, si vous le pouvez : une enveloppe claire nous permet de proposer un concept réaliste dès le premier échange. Aucun budget n'est trop petit pour en parler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Et si je ne sais pas répondre à une question ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Écrivez « je ne sais pas encore » et envoyez le brief quand même. Nous en ferons une question de départ."
+      }
     }
   ]
 }
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">Le modèle de brief : les 10 questions à se poser avant d&#x27;appeler une agence événementielle</span>
+    <span aria-current="page">Modèle de brief</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="en/agency-brief-template.html" hreflang="en" lang="en">English version</a>
   </div>
@@ -157,8 +238,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Outil gratuit · Modèle</span>
-      <h1 class="article__title">Le modèle de brief : les 10 questions avant d&#x27;appeler une agence événementielle</h1>
-      <p class="article__meta">Agence Dare-Dare · Octobre 2026 · Outil gratuit en PDF</p>
+      <h1 class="article__title">Modèle de brief événementiel : 10 questions à remplir</h1>
+      <p class="article__meta">Agence Dare-Dare · Outil gratuit · PDF de 8 pages · Mis à jour en décembre 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -166,32 +247,23 @@
     </div>
 
     <div class="article__answer">
-      <span class="article__answer-label">La réponse courte</span>
-      Les <strong>10 questions</strong> qui font un bon brief : pourquoi, pour qui, quand, où, quel budget, ce que les invités doivent retenir, le moment fort, les contraintes, qui décide, et comment mesurer la réussite. Avec un exemple de bonne réponse pour chacune. Gratuit, en PDF à remplir. <a href="#telecharger">Télécharger le PDF gratuit</a>
-    </div>
+<span class="article__answer-label">La réponse courte</span>
+Les <strong>10 questions</strong> qui font un bon brief : pourquoi, pour qui, quand, où, quel budget, ce que les invités doivent retenir, le moment fort, les contraintes, qui décide et comment mesurer la réussite. Avec un exemple de bonne réponse pour chacune. Prenez 20 minutes, le brief tient sur une page.
+<br><a href="#telecharger" class="kit-hero-cta">Télécharger le modèle gratuit</a>
+<ul class="kit-facts"><li>10 questions</li><li>Un exemple par question</li><li>PDF de 8 pages</li><li>Gratuit</li></ul>
+</div>
 
-    <div class="article__intro">
-      <p>Un bon brief tient sur une page. Il évite trois semaines d'allers-retours, et il vous oblige à clarifier ce que vous voulez vraiment avant de parler budget et lieux. Prenez 20 minutes, répondez à chaque question même brièvement, et écrivez « je ne sais pas encore » quand c'est le cas : c'est une réponse utile, nous en ferons une question de départ.</p>
-<p>Ce modèle sert pour tous les formats : lancement de produit, événement de marque, soirée d'entreprise pour vos équipes, séminaire, voyage de presse, dîner.</p>
-<hr>
-    </div>
+<div class="article__body">
+<h2>Ce qu'il y a dans le modèle</h2>
+<p>Les 10 questions sont regroupées en 5 temps. Pour chacune : pourquoi elle compte, un exemple de bonne réponse et la place pour écrire la vôtre.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">TEMPS 1</span><h3 class="kit-card__title">Le pourquoi et le pour qui</h3><p class="kit-card__text">L'objectif unique de l'événement, et qui sont vraiment vos invités.</p><span class="kit-card__when">Questions 1 et 2</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 2</span><h3 class="kit-card__title">Quand et où</h3><p class="kit-card__text">La date idéale, la marge possible, la ville et le type de lieu.</p><span class="kit-card__when">Questions 3 et 4</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 3</span><h3 class="kit-card__title">Le budget</h3><p class="kit-card__text">L'enveloppe, ce qu'elle comprend, HT ou TTC.</p><span class="kit-card__when">Question 5</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 4</span><h3 class="kit-card__title">L'événement lui-même</h3><p class="kit-card__text">Ce que les invités retiennent, le déroulé, le moment fort et les contraintes.</p><span class="kit-card__when">Questions 6 à 8</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 5</span><h3 class="kit-card__title">La décision et la réussite</h3><p class="kit-card__text">Qui valide, dans quel délai, et comment vous saurez que c'est réussi.</p><span class="kit-card__when">Questions 9 et 10</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>Au sommaire</strong><ol><li>1. Pourquoi organisez-vous cet événement ?</li><li>2. Pour qui ?</li><li>3. Quand, et avec quelle marge ?</li><li>4. Où ?</li><li>5. Quel budget, et que comprend-il ?</li><li>6. Que doivent retenir les invités le lendemain ?</li><li>7. Quel déroulé imaginez-vous, et quel est le moment fort ?</li><li>8. Quelles contraintes devons-nous connaître dès le départ ?</li><li>9. Qui décide, et dans quel délai ?</li><li>10. Comment saurez-vous que c'est réussi ?</li><li>Envoyez-nous votre brief</li></ol></div>
-    <div class="article__pin">
-      <a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/778208010652617548/">Homme en survêtement bordeaux et mallette qui traverse une pelouse</a>
-    </div>
-    <p class="article__img-caption">Photo : via Pinterest.</p>
+<h2>Comment l'utiliser</h2>
+<ol class="kit-steps"><li><strong>Prenez 20 minutes</strong>Répondez à chaque question, même brièvement.</li><li><strong>Écrivez « je ne sais pas encore » si c'est le cas</strong>C'est une réponse utile : nous en ferons une question de départ.</li><li><strong>Faites-le relire par qui décide</strong>La question 9 évite de refaire une proposition parce qu'une personne clé n'a pas été consultée.</li><li><strong>Envoyez-le tel quel</strong>Même incomplet : nous passons vos réponses en revue ensemble.</li></ol>
 
-      <h2>Un extrait</h2>
-      <h3>1. Pourquoi organisez-vous cet événement ?</h3>
-<p><strong>Pourquoi elle compte.</strong> Un événement sans objectif unique devient un événement qui plaît à tout le monde et ne marque personne. L'objectif décide du lieu, du format, du ton et de ce que vous mesurerez après.</p>
-<p><strong>Exemple de bonne réponse.</strong> « Lancer notre nouveau parfum auprès de 80 journalistes et créatrices de contenu, et obtenir au moins 30 publications dans les 7 jours. » Ou : « Remercier nos 250 salariés après une année de réorganisation et leur donner envie de repartir ensemble en janvier. »</p>
-<p><strong>Votre réponse : ______________________________________________</strong></p>
-<hr>
-      <section class="dl" id="telecharger" aria-label="Télécharger l'outil">
-<h2>Recevez l'outil gratuitement</h2>
-<p>Laissez vos coordonnées, le PDF s'ouvre tout de suite.</p>
+<section class="dl" id="telecharger" aria-label="Recevez le modèle gratuitement">
+<h2>Recevez le modèle gratuitement</h2>
+<p>Laissez vos coordonnées : le PDF s'ouvre tout de suite, sans attendre de mail.</p>
 <form class="dl-form" data-outil="modele-brief-agence" data-pdf="../ressources/modele-brief-agence.pdf" data-lang="fr" novalidate>
 <label>Prénom et nom<input type="text" name="nom" autocomplete="name" required></label>
 <label>E-mail professionnel<input type="email" name="email" autocomplete="email" required></label>
@@ -204,9 +276,24 @@
 <button type="submit">Télécharger le PDF</button>
 <div class="ok" role="status">Merci ! Votre outil est prêt : <a href="../ressources/modele-brief-agence.pdf" target="_blank" rel="noopener">ouvrir le PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>Un aperçu de deux questions</h2>
+<p>Voici à quoi ressemblent les questions du modèle. Les 10 sont dans le PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Question 1</span><span>Pourquoi organisez-vous cet événement ?</span></div><div class="kit-doc__body"><p><strong>Pourquoi elle compte.</strong> Un événement sans objectif unique devient un événement qui plaît à tout le monde et ne marque personne. L'objectif décide du lieu, du format, du ton et de ce que vous mesurerez après.</p>
+<p><strong>Exemple de bonne réponse.</strong> « Lancer notre nouveau parfum auprès de 80 journalistes et créatrices de contenu, et obtenir au moins 30 publications dans les 7 jours. » Ou : « Remercier nos 250 salariés après une année de réorganisation et leur donner envie de repartir ensemble en janvier. »</p>
+<p><strong>Votre réponse :</strong></p><span class="kit-field"></span></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Question 6</span><span>Que doivent retenir les invités le lendemain ?</span></div><div class="kit-doc__body"><p><strong>Pourquoi elle compte.</strong> C'est la question du fil rouge. Un événement réussi se résume en une phrase que les invités répètent. Si vous ne pouvez pas la formuler, l'agence ne pourra pas construire dessus, et chaque idée du programme partira dans sa propre direction.</p>
+<p><strong>Exemple de bonne réponse.</strong> « Que cette marque est parisienne, drôle et très précise sur le détail. Une phrase : "c'était comme entrer dans une épicerie de nuit qui n'existe que pour nous". »</p>
+<p><strong>Votre réponse :</strong></p><span class="kit-field"></span></div></div>
+<p><a href="#telecharger">Télécharger le modèle gratuit</a></p>
+
+<h2>Questions fréquentes</h2>
+<div class="kit-faq"><details><summary>Le modèle est-il vraiment gratuit ?</summary><p>Oui. Vous laissez votre nom et votre e-mail, le PDF s'ouvre tout de suite. La case pour être recontacté par l'agence est facultative.</p></details><details><summary>Pour quels événements sert-il ?</summary><p>Pour tous les formats : lancement de produit, événement de marque, soirée d'entreprise, séminaire, voyage de presse, dîner.</p></details><details><summary>Faut-il donner un budget ?</summary><p>Oui, si vous le pouvez : une enveloppe claire nous permet de proposer un concept réaliste dès le premier échange. Aucun budget n'est trop petit pour en parler.</p></details><details><summary>Et si je ne sais pas répondre à une question ?</summary><p>Écrivez « je ne sais pas encore » et envoyez le brief quand même. Nous en ferons une question de départ.</p></details></div>
+
+<h2>Pour aller plus loin</h2>
+<ul><li><a href="checklist-soiree-entreprise.html">La checklist gratuite de la soirée d'entreprise (58 points)</a></li><li><a href="retroplanning-evenement.html">Le rétroplanning d'événement gratuit, de J-90 à J+7</a></li><li><a href="budget-soiree-entreprise-paris.html">Budget d'une soirée d'entreprise à Paris</a></li><li><a href="../agence-evenementielle-paris.html">Notre agence événementielle à Paris</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Besoin d'aller plus vite ?</h2>
       <p class="article__cta-text">Envoyez-nous votre brief : réponse sous 24 h, et un chef de projet dédié de A à Z.</p>
       <a href="../#contact" class="article__cta-btn">Demander un devis</a>

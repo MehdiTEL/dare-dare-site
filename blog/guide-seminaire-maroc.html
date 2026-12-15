@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Agence événementielle premium à Paris, avec une présence à Cannes et au Maroc (DMC) : soirées d'entreprise, séminaires, lancements, événements influence, voyages de presse.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Maroc"}],"knowsAbout":["Production événementielle","Séminaires d'entreprise","Événements influence","Voyages presse","Lancements produits","Scénographie","DMC Maroc"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"demande de devis","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +105,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Organiser un séminaire au Maroc : le guide gratuit 2027",
+  "headline": "Séminaire au Maroc : le guide gratuit 2027",
   "description": "Le guide gratuit pour organiser un séminaire au Maroc en 2027 : saisons, ramadan et fêtes, villes, riads, vols, formalités, alcool et usages, checklist. En PDF.",
   "image": "https://www.agence-dare-dare.fr/photos/maroc-dar-bacha.webp",
   "url": "https://www.agence-dare-dare.fr/blog/guide-seminaire-maroc.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "fr-FR",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +150,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Organiser un séminaire au Maroc : le guide gratuit 2027",
+      "name": "Séminaire au Maroc : le guide gratuit 2027",
       "item": "https://www.agence-dare-dare.fr/blog/guide-seminaire-maroc.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Le guide est-il vraiment gratuit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Vous laissez votre nom et votre e-mail, le PDF s'ouvre tout de suite. La case pour être recontacté par l'agence est facultative."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la meilleure période pour un séminaire au Maroc ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mars à mai est notre fenêtre préférée, septembre à novembre notre deuxième choix. En 2027, le Ramadan devrait commencer le 8 février et finir le 9 ou le 10 mars : ces dates sont des prévisions, confirmées au Maroc après l'observation du croissant."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que faut-il à un participant français pour entrer au Maroc ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un passeport valable pendant toute la durée du séjour : la carte d'identité seule ne suffit plus, y compris en groupe. Les règles d'entrée évoluent, vérifiez-les à la date du départ sur France Diplomatie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps à l'avance faut-il s'y prendre ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nous estimons 4 à 6 mois entre le brief et le départ. Moins est possible, mais les riads, les camps du désert et les hôtels en haute saison partent en premier."
+      }
     }
   ]
 }
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">Organiser un séminaire au Maroc : le guide</span>
+    <span aria-current="page">Guide séminaire au Maroc</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="en/morocco-seminar-guide.html" hreflang="en" lang="en">English version</a>
   </div>
@@ -157,8 +238,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Outil gratuit · Guide</span>
-      <h1 class="article__title">Organiser un séminaire au Maroc : le guide gratuit 2027</h1>
-      <p class="article__meta">Agence Dare-Dare · Octobre 2026 · Outil gratuit en PDF</p>
+      <h1 class="article__title">Séminaire au Maroc : le guide gratuit 2027</h1>
+      <p class="article__meta">Agence Dare-Dare · Outil gratuit · PDF de 10 pages · Mis à jour en décembre 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -167,24 +248,23 @@
     <p class="article__img-caption">Photo : <a href="https://commons.wikimedia.org/wiki/File:Dar_al_Bacha_Marrakesh_DSCF8510.jpg" target="_blank" rel="noopener">R Prazeres</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
 
     <div class="article__answer">
-      <span class="article__answer-label">La réponse courte</span>
-      Tout pour caler un séminaire au Maroc : <strong>quand partir</strong> (saisons, ramadan et fêtes 2027), <strong>quelle ville</strong> pour quel objectif, quels lieux, vols et transferts depuis Paris, formalités, alcool et usages, les postes du budget et une checklist finale. Gratuit, en PDF. <a href="#telecharger">Télécharger le PDF gratuit</a>
-    </div>
+<span class="article__answer-label">La réponse courte</span>
+Un guide en <strong>10 parties</strong> pour caler un séminaire au Maroc : <strong>quand partir</strong> (saisons, Ramadan et fêtes 2027), <strong>quelle ville</strong> pour quel objectif, quels lieux, vols et transferts depuis Paris, formalités, alcool et usages, les postes du budget et une checklist finale. Sans aucun prix.
+<br><a href="#telecharger" class="kit-hero-cta">Télécharger le guide gratuit</a>
+<ul class="kit-facts"><li>10 parties</li><li>Ramadan et fêtes 2027</li><li>PDF de 10 pages</li><li>Gratuit</li></ul>
+</div>
 
-    <div class="article__intro">
-      <hr>
-    </div>
+<div class="article__body">
+<h2>Ce qu'il y a dans le guide</h2>
+<p>Les 10 parties sont regroupées en 6 thèmes, dans l'ordre où les questions se posent.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">THÈME 1</span><h3 class="kit-card__title">Quand partir</h3><p class="kit-card__text">Les saisons, les nuits du désert, le Ramadan 2027 (début probable le 8 février) et les fêtes de l'année.</p><span class="kit-card__when">Partie 1</span></li><li class="kit-card"><span class="kit-card__num">THÈME 2</span><h3 class="kit-card__title">Où aller, dans quel lieu</h3><p class="kit-card__text">Sept destinations selon l'objectif, de Marrakech à l'Agafay, et cinq types de lieux.</p><span class="kit-card__when">Parties 2 et 3</span></li><li class="kit-card"><span class="kit-card__num">THÈME 3</span><h3 class="kit-card__title">Vols et formalités</h3><p class="kit-card__text">Vols directs depuis Paris, groupe et transferts, passeport, visas, santé, drones.</p><span class="kit-card__when">Parties 4 et 5</span></li><li class="kit-card"><span class="kit-card__num">THÈME 4</span><h3 class="kit-card__title">Alcool et usages</h3><p class="kit-card__text">Le cadre légal, le Ramadan et les usages à partager avec vos participants.</p><span class="kit-card__when">Partie 6</span></li><li class="kit-card"><span class="kit-card__num">THÈME 5</span><h3 class="kit-card__title">Budget et délais</h3><p class="kit-card__text">Les 14 postes d'un budget, sans les prix, et le temps à prévoir entre le brief et le départ.</p><span class="kit-card__when">Parties 7 et 8</span></li><li class="kit-card"><span class="kit-card__num">THÈME 6</span><h3 class="kit-card__title">Checklist et DMC</h3><p class="kit-card__text">La checklist finale, de six mois avant au retour, et ce qu'apporte une DMC sur place.</p><span class="kit-card__when">Parties 9 et 10</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>Au sommaire</strong><ol><li>Avant de commencer</li><li>1. Quand partir</li><li>2. Quelle ville pour quel objectif</li><li>3. Quel type de lieu</li><li>4. Vols et transferts depuis Paris</li><li>5. Formalités</li><li>6. Alcool et usages</li><li>7. Le budget : les postes, sans les prix</li><li>8. Combien de temps prévoir</li><li>9. Checklist finale</li><li>10. Pourquoi une DMC, et pourquoi nous</li></ol></div>
-      <h2>Un extrait</h2>
-      <h3>Avant de commencer</h3>
-<p>Un séminaire au Maroc se gagne ou se perd avant le départ : la saison, la ville, le lieu, le vol, les papiers. Ce guide rassemble ce que nous vérifions à chaque brief, dans l'ordre où les questions se posent. Il ne contient aucun prix : tout est sur mesure, sur devis, et un chiffre publié aujourd'hui serait faux demain. Il vous donne les <strong>postes</strong> de budget, pour ne rien oublier.</p>
-<p>Un mot sur qui écrit : <strong>au Maroc, Dare-Dare est sa propre DMC</strong> (Destination Management Company), avec un ancrage entre Paris et Casablanca. Concrètement, nous construisons et opérons le séminaire nous-mêmes, avec un chef de projet dédié, des prestataires locaux que nous connaissons et une équipe joignable en français. Nous couvrons Casablanca, Rabat, Marrakech, Tanger, Fès et Essaouira. Pour comparer plusieurs agences avant de choisir : <a href="meilleures-agences-seminaire-maroc.html">les meilleures agences pour un séminaire au Maroc en 2027</a>.</p>
-<hr>
-      <section class="dl" id="telecharger" aria-label="Télécharger l'outil">
-<h2>Recevez l'outil gratuitement</h2>
-<p>Laissez vos coordonnées, le PDF s'ouvre tout de suite.</p>
+<h2>Comment l'utiliser</h2>
+<ol class="kit-steps"><li><strong>Commencez par la date</strong>Vérifiez le Ramadan et les fêtes 2027 avant de choisir quoi que ce soit.</li><li><strong>Choisissez la ville, puis le lieu</strong>La ville dépend de l'objectif du séminaire, le type de lieu dépend du nombre de participants.</li><li><strong>Lancez les formalités tôt</strong>Les copies de passeport se demandent au moins six à huit semaines avant le départ.</li><li><strong>Construisez le budget poste par poste</strong>Les 14 postes de la partie 7 évitent les oublis et les surprises.</li><li><strong>Suivez la checklist finale</strong>Elle va de six mois avant le départ jusqu'au bilan.</li></ol>
+
+<section class="dl" id="telecharger" aria-label="Recevez le guide gratuitement">
+<h2>Recevez le guide gratuitement</h2>
+<p>Laissez vos coordonnées : le PDF s'ouvre tout de suite, sans attendre de mail.</p>
 <form class="dl-form" data-outil="guide-seminaire-maroc" data-pdf="../ressources/guide-seminaire-maroc.pdf" data-lang="fr" novalidate>
 <label>Prénom et nom<input type="text" name="nom" autocomplete="name" required></label>
 <label>E-mail professionnel<input type="email" name="email" autocomplete="email" required></label>
@@ -197,9 +277,21 @@
 <button type="submit">Télécharger le PDF</button>
 <div class="ok" role="status">Merci ! Votre outil est prêt : <a href="../ressources/guide-seminaire-maroc.pdf" target="_blank" rel="noopener">ouvrir le PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>Un aperçu de deux parties</h2>
+<p>Voici à quoi ressemblent les parties du guide. Les 10 sont dans le PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Partie 2</span><span>Quelle ville pour quel objectif</span></div><div class="kit-doc__body"><div class="article__table-wrap"><table class="article__table"><thead><tr><th>Ville</th><th>Pour quel objectif</th><th>Ce qu'il faut savoir</th></tr></thead><tbody><tr><td><strong>Marrakech</strong></td><td>Incentive, séminaire de cohésion, dîner signature. Du comité de direction de 20 personnes à la convention de plusieurs centaines</td><td>Le plus grand choix de palaces, riads et palais ; l'aéroport international est proche du centre ; le désert d'Agafay est à moins d'une heure</td></tr><tr><td><strong>Casablanca</strong></td><td>Réunions business, conventions, séminaire de direction, étape pour les participants qui enchaînent avec un rendez-vous local</td><td>La capitale économique ; hôtels d'affaires, grandes salles ; notre ancrage local. Moins « carte postale », plus efficace</td></tr><tr><td><strong>Rabat</strong></td><td>Séminaire institutionnel ou sobre, événement lié aux institutions, au patrimoine</td><td>Capitale administrative, ambiance calme ; bonne option pour un groupe qui veut travailler sans distraction</td></tr><tr><td><strong>Tanger</strong></td><td>Séminaire de caractère, dépaysement proche de l'Europe, groupe curieux d'architecture et de culture</td><td>Ville de passage entre deux mondes ; liaison ferroviaire à grande vitesse vers Casablanca (Al Boraq, horaires à vérifier sur ONCF)</td></tr><tr><td><strong>Fès</strong></td><td>Séminaire culturel et patrimonial, équipes sensibles à l'artisanat</td><td>La plus ancienne des villes impériales ; médina immense, logistique piétonne à anticiper</td></tr><tr><td><strong>Essaouira</strong></td><td>Respiration, séminaire créatif, petits groupes, formats décontractés</td><td>À environ deux heures et demie de route de Marrakech ; médina classée à l'UNESCO, vent marqué ; activités nautiques et soirées les pieds dans le sable</td></tr><tr><td><strong>Agafay</strong></td><td>Soirée ou nuit signature dans le désert de pierre</td><td>À moins d'une heure de Marrakech ; campements de luxe en tentes ; tout est à acheminer (eau, électricité, froid, sécurité)</td></tr></tbody></table></div>
+<p>Le plus souvent, nous combinons : deux jours de travail à Marrakech, une soirée dans l'Agafay, une journée à Essaouira.</p></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Partie 8</span><span>Combien de temps prévoir</span></div><div class="kit-doc__body"><p>Notre estimation indicative pour un séminaire à l'étranger : <strong>4 à 6 mois</strong> entre le brief et le départ. Moins est possible, mais les lieux les plus recherchés (riads, camps du désert, hôtels en haute saison) partent d'abord. Les périodes de forte demande, notamment mars à mai et septembre à novembre, se bloquent le plus tôt.</p></div></div>
+<p><a href="#telecharger">Télécharger le guide gratuit</a></p>
+
+<h2>Questions fréquentes</h2>
+<div class="kit-faq"><details><summary>Le guide est-il vraiment gratuit ?</summary><p>Oui. Vous laissez votre nom et votre e-mail, le PDF s'ouvre tout de suite. La case pour être recontacté par l'agence est facultative.</p></details><details><summary>Quelle est la meilleure période pour un séminaire au Maroc ?</summary><p>Mars à mai est notre fenêtre préférée, septembre à novembre notre deuxième choix. En 2027, le Ramadan devrait commencer le 8 février et finir le 9 ou le 10 mars : ces dates sont des prévisions, confirmées au Maroc après l'observation du croissant.</p></details><details><summary>Que faut-il à un participant français pour entrer au Maroc ?</summary><p>Un passeport valable pendant toute la durée du séjour : la carte d'identité seule ne suffit plus, y compris en groupe. Les règles d'entrée évoluent, vérifiez-les à la date du départ sur France Diplomatie.</p></details><details><summary>Combien de temps à l'avance faut-il s'y prendre ?</summary><p>Nous estimons 4 à 6 mois entre le brief et le départ. Moins est possible, mais les riads, les camps du désert et les hôtels en haute saison partent en premier.</p></details></div>
+
+<h2>Pour aller plus loin</h2>
+<ul><li><a href="seminaire-marrakech-3-jours.html">Un séminaire à Marrakech en 3 jours</a></li><li><a href="evenement-maroc-dmc.html">Organiser un événement au Maroc avec une DMC</a></li><li><a href="incentive-marrakech-equipe-commerciale.html">Incentive à Marrakech : récompenser une équipe en 3 jours</a></li><li><a href="../agence-seminaire.html">Notre agence séminaire et incentive</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Besoin d'aller plus vite ?</h2>
       <p class="article__cta-text">Envoyez-nous votre brief : réponse sous 24 h, et un chef de projet dédié de A à Z.</p>
       <a href="../#contact" class="article__cta-btn">Demander un devis</a>

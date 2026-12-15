@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Agence événementielle premium à Paris, avec une présence à Cannes et au Maroc (DMC) : soirées d'entreprise, séminaires, lancements, événements influence, voyages de presse.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Maroc"}],"knowsAbout":["Production événementielle","Séminaires d'entreprise","Événements influence","Voyages presse","Lancements produits","Scénographie","DMC Maroc"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"demande de devis","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +105,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Préparer sa soirée d'entreprise : la checklist gratuite (58 points)",
+  "headline": "Checklist soirée d'entreprise : 58 points à cocher",
   "description": "La checklist gratuite pour préparer une soirée d'entreprise : jauge, lieu, déroulé, sans alcool, régimes, accessibilité, jour J. 58 points à télécharger en PDF.",
   "image": "https://www.agence-dare-dare.fr/photos/allianz-soiree-de-noel.webp",
   "url": "https://www.agence-dare-dare.fr/blog/checklist-soiree-entreprise.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "fr-FR",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +150,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Préparer sa soirée d'entreprise : la checklist gratuite (58 points)",
+      "name": "Checklist soirée d'entreprise : 58 points à cocher",
       "item": "https://www.agence-dare-dare.fr/blog/checklist-soiree-entreprise.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "La checklist est-elle vraiment gratuite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Vous laissez votre nom et votre e-mail, le PDF s'ouvre tout de suite. La case pour être recontacté par l'agence est facultative."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pour quel type de soirée ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Soirée de fin d'année, anniversaire d'entreprise, soirée de lancement interne ou de rentrée : toute soirée qui réunit vos salariés."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps avant faut-il commencer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le plus tôt possible : la date et le lieu se bloquent en premier. Pour caler chaque étape dans le temps, notre rétroplanning gratuit va de J-90 à J+7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il passer par une agence ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, la checklist est faite pour que vous puissiez organiser seul. Si vous voulez déléguer, nous pouvons reprendre le projet à n'importe quelle étape."
+      }
     }
   ]
 }
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">Préparer sa soirée d&#x27;entreprise : la checklist</span>
+    <span aria-current="page">Checklist soirée d'entreprise</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="en/company-party-checklist.html" hreflang="en" lang="en">English version</a>
   </div>
@@ -157,8 +238,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Outil gratuit · Checklist</span>
-      <h1 class="article__title">Préparer sa soirée d&#x27;entreprise : la checklist gratuite (58 points)</h1>
-      <p class="article__meta">Agence Dare-Dare · Octobre 2026 · Outil gratuit en PDF</p>
+      <h1 class="article__title">Checklist soirée d'entreprise : 58 points à cocher</h1>
+      <p class="article__meta">Agence Dare-Dare · Outil gratuit · PDF de 5 pages · Mis à jour en décembre 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -166,22 +247,23 @@
     </div>
 
     <div class="article__answer">
-      <span class="article__answer-label">La réponse courte</span>
-      Une checklist de <strong>58 points en 12 étapes</strong>, de l'objectif de la soirée au lendemain : jauge, date, lieu, déroulé, restauration et sans alcool, régimes, accessibilité, technique, invitations, jour J. Gratuite, en PDF, à cocher avec votre équipe. <a href="#telecharger">Télécharger le PDF gratuit</a>
-    </div>
+<span class="article__answer-label">La réponse courte</span>
+Une checklist de <strong>58 points en 12 étapes</strong>, de l'objectif de la soirée au lendemain : jauge, date, lieu, déroulé, restauration et sans alcool, régimes, accessibilité, technique, invitations, jour J. À cocher avec votre équipe.
+<br><a href="#telecharger" class="kit-hero-cta">Télécharger la checklist gratuite</a>
+<ul class="kit-facts"><li>58 points</li><li>12 étapes</li><li>PDF de 5 pages</li><li>Gratuit</li></ul>
+</div>
 
-    <div class="article__intro">
-      <p>Une soirée pour vos salariés se gagne avant le jour J. Voici les 58 points que nous vérifions à chaque fois, dans l'ordre où ils se présentent : à cocher, à partager avec votre équipe, à adapter à votre soirée.</p>
-    </div>
+<div class="article__body">
+<h2>Ce qu'il y a dans la checklist</h2>
+<p>Les 12 étapes sont regroupées en 5 temps, dans l'ordre où elles se présentent.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">TEMPS 1</span><h3 class="kit-card__title">Cadrer</h3><p class="kit-card__text">Objectif et public, jauge, date : ce qui se décide avant tout le reste.</p><span class="kit-card__when">Étapes 1 à 3</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 2</span><h3 class="kit-card__title">Choisir le lieu</h3><p class="kit-card__text">Capacité, horaires, bruit, assurance, montage et plan B.</p><span class="kit-card__when">Étape 4</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 3</span><h3 class="kit-card__title">Construire la soirée</h3><p class="kit-card__text">Le déroulé, le moment fort, la restauration et une vraie carte sans alcool.</p><span class="kit-card__when">Étapes 5 et 6</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 4</span><h3 class="kit-card__title">Penser à chaque invité</h3><p class="kit-card__text">Régimes, allergies, accessibilité, technique et invitations.</p><span class="kit-card__when">Étapes 7 à 10</span></li><li class="kit-card"><span class="kit-card__num">TEMPS 5</span><h3 class="kit-card__title">Le jour J et après</h3><p class="kit-card__text">Feuille de route, accueil, retours, remerciements et bilan.</p><span class="kit-card__when">Étapes 11 et 12</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>Au sommaire</strong><ol><li>1. Objectif et public</li><li>2. Jauge</li><li>3. Date</li><li>4. Lieu</li><li>5. Déroulé</li><li>6. Restauration et sans alcool</li><li>7. Régimes et allergies</li><li>8. Accessibilité PMR</li><li>9. Technique</li><li>10. Invitations</li><li>11. Jour J</li><li>12. Après</li></ol></div>
-      <h2>Un extrait</h2>
-      <h3>1. Objectif et public</h3>
-<ul><li class="cb">Écrire en une phrase ce que la soirée doit produire : remercier, fédérer, célébrer l'année ou embarquer pour la suivante.</li><li class="cb">Choisir le message à retenir par les salariés, un seul, et l'écrire noir sur blanc.</li><li class="cb">Dresser le portrait des invités : sites, équipes, âges, ancienneté, télétravailleurs, nouveaux arrivants.</li><li class="cb">Décider si les conjoints ou les invités extérieurs sont conviés.</li><li class="cb">Désigner un décideur unique côté entreprise, qui valide et tranche.</li></ul>
-      <section class="dl" id="telecharger" aria-label="Télécharger l'outil">
-<h2>Recevez l'outil gratuitement</h2>
-<p>Laissez vos coordonnées, le PDF s'ouvre tout de suite.</p>
+<h2>Comment l'utiliser</h2>
+<ol class="kit-steps"><li><strong>Imprimez-la ou partagez-la</strong>Une personne la tient à jour, tout le monde la consulte.</li><li><strong>Cochez dans l'ordre</strong>Les premières étapes décident des suivantes : un objectif clair simplifie le choix du lieu et du déroulé.</li><li><strong>Gardez les étapes 7 et 8 sous les yeux</strong>Régimes, allergies et accessibilité se recueillent dès l'inscription, pas la veille.</li><li><strong>Finissez par le bilan</strong>L'étape 12 prépare déjà la prochaine soirée.</li></ol>
+
+<section class="dl" id="telecharger" aria-label="Recevez la checklist gratuitement">
+<h2>Recevez la checklist gratuitement</h2>
+<p>Laissez vos coordonnées : le PDF s'ouvre tout de suite, sans attendre de mail.</p>
 <form class="dl-form" data-outil="checklist-soiree-entreprise" data-pdf="../ressources/checklist-soiree-entreprise.pdf" data-lang="fr" novalidate>
 <label>Prénom et nom<input type="text" name="nom" autocomplete="name" required></label>
 <label>E-mail professionnel<input type="email" name="email" autocomplete="email" required></label>
@@ -194,9 +276,20 @@
 <button type="submit">Télécharger le PDF</button>
 <div class="ok" role="status">Merci ! Votre outil est prêt : <a href="../ressources/checklist-soiree-entreprise.pdf" target="_blank" rel="noopener">ouvrir le PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>Un aperçu de deux étapes</h2>
+<p>Voici à quoi ressemblent les étapes de la checklist. Les 12 sont dans le PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Étape 4</span><span>Lieu</span></div><div class="kit-doc__body"><ul class="kit-check"><li>Lister les critères indispensables : capacité, accès, ambiance, cuisine, rangement, horaires.</li><li>Visiter le lieu à l'heure de l'événement, de préférence à plusieurs.</li><li>Vérifier l'horaire de fin autorisé, le voisinage et les contraintes de bruit.</li><li>Demander l'attestation d'assurance, le dossier de sécurité et la capacité maximale d'accueil.</li><li>Repérer les accès de livraison, le montage possible et les horaires de démontage.</li><li>Prévoir le plan B si le lieu comporte un espace extérieur : météo, abri, chauffage.</li></ul></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Étape 6</span><span>Restauration et sans alcool</span></div><div class="kit-doc__body"><ul class="kit-check"><li>Choisir le format de repas qui correspond au déroulé : dîner assis, buffet, cocktail dînatoire.</li><li>Faire goûter ou valider le menu avant de le figer.</li><li>Prévoir une carte sans alcool aussi soignée que l'autre : cocktails sans alcool, jus pressés, boissons chaudes.</li><li>Proposer le sans alcool dès l'accueil, de manière visible, et non seulement sur demande.</li><li>Servir de l'eau en continu, en libre accès.</li><li>L'alcool n'est jamais le héros de la soirée. Rappel à afficher : L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</li></ul></div></div>
+<p><a href="#telecharger">Télécharger la checklist gratuite</a></p>
+
+<h2>Questions fréquentes</h2>
+<div class="kit-faq"><details><summary>La checklist est-elle vraiment gratuite ?</summary><p>Oui. Vous laissez votre nom et votre e-mail, le PDF s'ouvre tout de suite. La case pour être recontacté par l'agence est facultative.</p></details><details><summary>Pour quel type de soirée ?</summary><p>Soirée de fin d'année, anniversaire d'entreprise, soirée de lancement interne ou de rentrée : toute soirée qui réunit vos salariés.</p></details><details><summary>Combien de temps avant faut-il commencer ?</summary><p>Le plus tôt possible : la date et le lieu se bloquent en premier. Pour caler chaque étape dans le temps, notre rétroplanning gratuit va de J-90 à J+7.</p></details><details><summary>Faut-il passer par une agence ?</summary><p>Non, la checklist est faite pour que vous puissiez organiser seul. Si vous voulez déléguer, nous pouvons reprendre le projet à n'importe quelle étape.</p></details></div>
+
+<h2>Pour aller plus loin</h2>
+<ul><li><a href="retroplanning-evenement.html">Le rétroplanning d'événement gratuit, de J-90 à J+7</a></li><li><a href="budget-soiree-entreprise-paris.html">Budget d'une soirée d'entreprise à Paris</a></li><li><a href="soiree-fin-d-annee-entreprise-paris.html">Soirée de fin d'année d'entreprise à Paris : 8 idées</a></li><li><a href="../agence-soiree-entreprise.html">Notre agence de soirées d'entreprise</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Besoin d'aller plus vite ?</h2>
       <p class="article__cta-text">Envoyez-nous votre brief : réponse sous 24 h, et un chef de projet dédié de A à Z.</p>
       <a href="../#contact" class="article__cta-btn">Demander un devis</a>

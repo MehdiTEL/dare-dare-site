@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="../blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Premium event agency in Paris, with a presence in Cannes and in Morocco (DMC): corporate parties, seminars, product launches, influencer events, press trips.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Morocco"}],"knowsAbout":["Event production","Corporate seminars","Influencer events","Press trips","Product launches","Scenography","Morocco DMC"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"quote request","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -64,12 +105,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Organising a seminar in Morocco: the free 2027 guide",
+  "headline": "Seminar in Morocco: the free 2027 guide",
   "description": "The free guide to organising a seminar in Morocco in 2027: seasons, Ramadan and holidays, cities, riads, flights, formalities, alcohol and customs, checklist. As a PDF.",
   "image": "https://www.agence-dare-dare.fr/photos/maroc-dar-bacha.webp",
   "url": "https://www.agence-dare-dare.fr/blog/en/morocco-seminar-guide.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "en-GB",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -109,8 +150,48 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Organising a seminar in Morocco: the free 2027 guide",
+      "name": "Seminar in Morocco: the free 2027 guide",
       "item": "https://www.agence-dare-dare.fr/blog/en/morocco-seminar-guide.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the guide really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the best time for a seminar in Morocco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "March to May is our favourite window, September to November our second choice. In 2027, Ramadan is likely to start on 8 February and end on 9 or 10 March: these dates are forecasts, confirmed in Morocco once the crescent moon is sighted."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does a French participant need to enter Morocco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A passport valid for the whole stay: the national identity card alone no longer allows entry, including for groups. Entry rules change, so check them at your departure date on France Diplomatie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far ahead should we start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We estimate 4 to 6 months between brief and departure. Less is possible, but riads, desert camps and hotels in high season go first."
+      }
     }
   ]
 }
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">Organising a Seminar in Morocco: The Guide</span>
+    <span aria-current="page">Morocco seminar guide</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="../guide-seminaire-maroc.html" hreflang="fr" lang="fr">Version française</a>
   </div>
@@ -157,8 +238,8 @@
   <article class="article">
     <header class="article__header">
       <span class="article__category">Free tool · Guide</span>
-      <h1 class="article__title">Organising a seminar in Morocco: the free 2027 guide</h1>
-      <p class="article__meta">Agence Dare-Dare · October 2026 · Free PDF tool</p>
+      <h1 class="article__title">Seminar in Morocco: the free 2027 guide</h1>
+      <p class="article__meta">Agence Dare-Dare · Free tool · 10-page PDF · Updated December 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -167,24 +248,23 @@
     <p class="article__img-caption">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dar_al_Bacha_Marrakesh_DSCF8510.jpg" target="_blank" rel="noopener">R Prazeres</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
 
     <div class="article__answer">
-      <span class="article__answer-label">In short</span>
-      Everything to plan a seminar in Morocco: <strong>when to go</strong> (seasons, Ramadan and 2027 holidays), <strong>which city</strong> for which objective, which venues, flights and transfers from Paris, formalities, alcohol and customs, the budget lines and a final checklist. Free, as a PDF. <a href="#download">Download the free PDF</a>
-    </div>
+<span class="article__answer-label">In short</span>
+A guide in <strong>10 parts</strong> to plan a seminar in Morocco: <strong>when to go</strong> (seasons, Ramadan and 2027 holidays), <strong>which city</strong> for which objective, which venues, flights and transfers from Paris, formalities, alcohol and customs, the budget lines and a final checklist. No prices.
+<br><a href="#download" class="kit-hero-cta">Download the free guide</a>
+<ul class="kit-facts"><li>10 parts</li><li>Ramadan and 2027 holidays</li><li>10-page PDF</li><li>Free</li></ul>
+</div>
 
-    <div class="article__intro">
-      <hr>
-    </div>
+<div class="article__body">
+<h2>What's in the guide</h2>
+<p>The 10 parts are grouped into 6 themes, in the order the questions come up.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">THEME 1</span><h3 class="kit-card__title">When to go</h3><p class="kit-card__text">Seasons, desert nights, Ramadan 2027 (likely start 8 February) and the year's holidays.</p><span class="kit-card__when">Part 1</span></li><li class="kit-card"><span class="kit-card__num">THEME 2</span><h3 class="kit-card__title">Where to go, which venue</h3><p class="kit-card__text">Seven destinations by objective, from Marrakech to Agafay, and five types of venue.</p><span class="kit-card__when">Parts 2 and 3</span></li><li class="kit-card"><span class="kit-card__num">THEME 3</span><h3 class="kit-card__title">Flights and formalities</h3><p class="kit-card__text">Direct flights from Paris, groups and transfers, passport, visas, health, drones.</p><span class="kit-card__when">Parts 4 and 5</span></li><li class="kit-card"><span class="kit-card__num">THEME 4</span><h3 class="kit-card__title">Alcohol and customs</h3><p class="kit-card__text">The legal framework, Ramadan and the customs to share with your participants.</p><span class="kit-card__when">Part 6</span></li><li class="kit-card"><span class="kit-card__num">THEME 5</span><h3 class="kit-card__title">Budget and lead time</h3><p class="kit-card__text">The 14 lines of a budget, without prices, and the time to allow between brief and departure.</p><span class="kit-card__when">Parts 7 and 8</span></li><li class="kit-card"><span class="kit-card__num">THEME 6</span><h3 class="kit-card__title">Checklist and DMC</h3><p class="kit-card__text">The final checklist, from six months before to the return, and what a DMC on the ground brings.</p><span class="kit-card__when">Parts 9 and 10</span></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>What's inside</strong><ol><li>Before you start</li><li>1. When to go</li><li>2. Which city for which objective</li><li>3. Which type of venue</li><li>4. Flights and transfers from Paris</li><li>5. Formalities</li><li>6. Alcohol and local customs</li><li>7. Budget: the line items, without prices</li><li>8. How much lead time</li><li>9. Final checklist</li><li>10. Why a DMC, and why us</li></ol></div>
-      <h2>A preview</h2>
-      <h3>Before you start</h3>
-<p>A seminar in Morocco is won or lost before departure: season, city, venue, flights, paperwork. This guide gathers what we check on every brief, in the order the questions come up. It contains <strong>no prices</strong>: everything is tailor-made and quoted on request, and a figure published today would be wrong tomorrow. It gives you the budget <strong>line items</strong>, so nothing is forgotten.</p>
-<p>A word on who is writing: <strong>in Morocco, Dare-Dare is its own DMC</strong> (Destination Management Company), based between Paris and Casablanca. In practice we design and run your seminar ourselves, with a dedicated project manager, local suppliers we know, and a team reachable in French. We cover Casablanca, Rabat, Marrakech, Tangier, Fez and Essaouira. To compare several agencies before you choose: <a href="best-morocco-retreat-agencies.html">the best agencies for a corporate retreat in Morocco in 2027</a>.</p>
-<hr>
-      <section class="dl" id="download" aria-label="Download the tool">
-<h2>Get the tool for free</h2>
-<p>Leave your details and the PDF opens straight away.</p>
+<h2>How to use it</h2>
+<ol class="kit-steps"><li><strong>Start with the date</strong>Check Ramadan and the 2027 holidays before choosing anything else.</li><li><strong>Choose the city, then the venue</strong>The city depends on the seminar's objective, the type of venue on the number of participants.</li><li><strong>Start the formalities early</strong>Ask for passport copies at least six to eight weeks before departure.</li><li><strong>Build the budget line by line</strong>The 14 lines in part 7 prevent omissions and surprises.</li><li><strong>Follow the final checklist</strong>It runs from six months before departure to the debrief.</li></ol>
+
+<section class="dl" id="download" aria-label="Get the guide for free">
+<h2>Get the guide for free</h2>
+<p>Leave your details: the PDF opens straight away, no waiting for an email.</p>
 <form class="dl-form" data-outil="morocco-seminar-guide" data-pdf="../../ressources/en/morocco-seminar-guide.pdf" data-lang="en" novalidate>
 <label>Full name<input type="text" name="nom" autocomplete="name" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
@@ -197,9 +277,21 @@
 <button type="submit">Download the PDF</button>
 <div class="ok" role="status">Thank you! Your tool is ready: <a href="../../ressources/en/morocco-seminar-guide.pdf" target="_blank" rel="noopener">open the PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>A preview of two parts</h2>
+<p>This is what the guide's parts look like. All 10 are in the PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Part 2</span><span>Which city for which objective</span></div><div class="kit-doc__body"><div class="article__table-wrap"><table class="article__table"><thead><tr><th>City</th><th>For which objective</th><th>What to know</th></tr></thead><tbody><tr><td><strong>Marrakech</strong></td><td>Incentive, team-building seminar, signature dinner. From a 20-person executive committee to a convention of several hundred</td><td>The widest choice of palaces, riads and palatial houses; the international airport is close to the centre; the Agafay desert is under an hour away</td></tr><tr><td><strong>Casablanca</strong></td><td>Business meetings, conventions, leadership seminar, stopover for attendees who combine it with local meetings</td><td>The economic capital; business hotels, large rooms; our local base. Less postcard, more efficient</td></tr><tr><td><strong>Rabat</strong></td><td>Institutional or sober seminar, events linked to institutions and heritage</td><td>Administrative capital, calm atmosphere; a good option for a group that wants to work without distraction</td></tr><tr><td><strong>Tangier</strong></td><td>Seminar with character, a change of scenery close to Europe, groups curious about architecture and culture</td><td>A city between two worlds; high-speed rail link to Casablanca (Al Boraq, check timetables with ONCF)</td></tr><tr><td><strong>Fez</strong></td><td>Cultural and heritage seminar, teams sensitive to craftsmanship</td><td>The oldest of the imperial cities; a huge medina, on-foot logistics to plan</td></tr><tr><td><strong>Essaouira</strong></td><td>Breathing space, creative seminar, small groups, relaxed formats</td><td>About two and a half hours by road from Marrakech; UNESCO-listed medina, a noticeable wind; water sports and barefoot evenings</td></tr><tr><td><strong>Agafay</strong></td><td>A signature evening or night in the stone desert</td><td>Under an hour from Marrakech; luxury tented camps; everything has to be brought in (water, power, cold, security)</td></tr></tbody></table></div>
+<p>Most often we combine: two working days in Marrakech, one evening in Agafay, one day in Essaouira.</p></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Part 8</span><span>How much lead time</span></div><div class="kit-doc__body"><p>Our indicative estimate for a seminar abroad: <strong>4 to 6 months</strong> between brief and departure. Less is possible, but the most sought-after venues (riads, desert camps, hotels in high season) go first. Peak-demand periods, notably March to May and September to November, are booked earliest.</p></div></div>
+<p><a href="#download">Download the free guide</a></p>
+
+<h2>Frequently asked questions</h2>
+<div class="kit-faq"><details><summary>Is the guide really free?</summary><p>Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional.</p></details><details><summary>What is the best time for a seminar in Morocco?</summary><p>March to May is our favourite window, September to November our second choice. In 2027, Ramadan is likely to start on 8 February and end on 9 or 10 March: these dates are forecasts, confirmed in Morocco once the crescent moon is sighted.</p></details><details><summary>What does a French participant need to enter Morocco?</summary><p>A passport valid for the whole stay: the national identity card alone no longer allows entry, including for groups. Entry rules change, so check them at your departure date on France Diplomatie.</p></details><details><summary>How far ahead should we start?</summary><p>We estimate 4 to 6 months between brief and departure. Less is possible, but riads, desert camps and hotels in high season go first.</p></details></div>
+
+<h2>Further reading</h2>
+<ul><li><a href="3-day-seminar-marrakech.html">A 3-day seminar in Marrakech</a></li><li><a href="event-morocco-dmc.html">Planning an event in Morocco with a local DMC</a></li><li><a href="marrakech-incentive-sales-team.html">Marrakech incentive trip: reward a sales team in 3 days</a></li><li><a href="riad-event-marrakech.html">An event in a riad in Marrakech</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Need to move faster?</h2>
       <p class="article__cta-text">Send us your brief: reply within 24 hours, and a dedicated project lead from start to finish.</p>
       <a href="../../en/#contact" class="article__cta-btn">Request a quote</a>

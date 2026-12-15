@@ -34,28 +34,69 @@
   <link rel="stylesheet" href="../blog.css?v=2026102704">
 
 <style>
-.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:4px}
+/* Kit voyage de presse : mise en page refaite le 14/12/2026 */
+.kit-hero-cta{display:inline-block;margin-top:14px;background:#0A0A0A;color:#FFFFFF;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.kit-hero-cta:hover{background:#333333;color:#FFFFFF}
+.kit-facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.kit-facts li{border:1px solid rgba(0,0,0,.18);padding:6px 12px;font-size:13px;margin:0}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px;padding:0;list-style:none}
+.kit-card{border:1px solid rgba(0,0,0,.14);padding:22px 22px 20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.kit-card__num{font-size:13px;font-weight:700;letter-spacing:.12em;color:rgba(0,0,0,.45)}
+.kit-card__title{font-size:19px;font-weight:700;line-height:1.25;margin:0}
+.kit-card__text{font-size:15px;line-height:1.55;margin:0}
+.kit-card__when{margin-top:auto;padding-top:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.kit-steps{list-style:none;margin:24px 0;padding:0;border-left:2px solid #0A0A0A}
+.kit-steps li{position:relative;margin:0;padding:0 0 22px 26px}
+.kit-steps li:last-child{padding-bottom:0}
+.kit-steps li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#0A0A0A;border-radius:50%}
+.kit-steps strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.kit-doc{border:1px solid rgba(0,0,0,.14);margin:20px 0 32px;background:#FFFFFF}
+.kit-doc__head{display:flex;justify-content:space-between;gap:12px;padding:12px 20px;border-bottom:1px solid rgba(0,0,0,.14);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kit-doc__body{padding:20px}
+.kit-doc__body p{margin:0 0 12px}
+.kit-doc__body p:last-child{margin-bottom:0}
+.kit-field{display:block;border-bottom:1px solid rgba(0,0,0,.35);min-height:28px;margin:4px 0 14px}
+.kit-formula{background:#F4F4F2;padding:14px 16px;font-size:17px;line-height:1.5;margin:6px 0 14px}
+.kit-check{list-style:none;margin:6px 0 0;padding:0}
+.kit-check li{position:relative;padding-left:30px;margin:0 0 8px}
+.kit-check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid #0A0A0A}
+.kit-mail{font-size:15px;line-height:1.6}
+.kit-mail__subject{padding-bottom:10px;margin-bottom:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.kit-mail mark{background:#F4F4F2;padding:0 4px}
+.kit-tip{font-size:14px;color:rgba(0,0,0,.65);margin:-18px 0 32px}
+.dl{margin:40px 0;padding:32px;background:#0A0A0A;color:#FFFFFF;border-radius:0}
 .dl h2{color:#FFFFFF;margin:0 0 8px;font-size:clamp(24px,3vw,34px)}
 .dl p{color:rgba(255,255,255,.8);margin:0 0 18px}
 .dl form{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
 .dl label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.65)}
-.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px Inter,sans-serif;padding:8px 0;border-radius:0}
-.dl input:focus{outline:none;border-bottom-color:#EF4B45}
+.dl input[type=text],.dl input[type=email]{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:#FFFFFF;font:400 16px inherit;font-family:inherit;padding:8px 0;border-radius:0}
+.dl input:focus{outline:none;border-bottom-color:#FFFFFF}
 .dl .full{grid-column:1/-1}
 .dl .ck{flex-direction:row;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:13px;color:rgba(255,255,255,.8)}
-.dl .ck input{margin-top:3px;accent-color:#EF4B45}
-.dl .ck a{color:#FFFFFF}
+.dl .ck input{margin-top:3px;accent-color:#FFFFFF}
+.dl .ck a,.dl .dl-info a{color:#FFFFFF}
 .dl .dl-info{font-size:13px;line-height:1.5;margin:0}
-.dl .dl-info a{color:#FFFFFF}
-.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
-.dl button:hover{background:#EF4B45}
-.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08);border-radius:4px}
-.dl .ok a{color:#EF4B45;font-weight:600}
-.dl .err{grid-column:1/-1;color:#EF4B45;font-size:13px;min-height:1em}
+.dl button{justify-self:start;background:#FFFFFF;color:#0A0A0A;border:0;border-radius:0;padding:15px 26px;font-family:inherit;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.dl button:hover{background:#DDDDDD}
+.dl .ok{display:none;grid-column:1/-1;padding:14px 16px;background:rgba(255,255,255,.08)}
+.dl .ok a{color:#FFFFFF;font-weight:700;text-decoration:underline}
+.dl .err{grid-column:1/-1;color:#FFFFFF;font-weight:600;font-size:13px;min-height:1em}
 .dl .hp{position:absolute;left:-9999px}
-@media (max-width:640px){.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}}
-.toc{margin:24px 0;padding:22px 26px;border:1px solid rgba(0,0,0,.12);border-radius:4px}
-.toc ol{margin:8px 0 0 18px}
+.kit-faq details{border-top:1px solid rgba(0,0,0,.14);padding:14px 0}
+.kit-faq details:last-child{border-bottom:1px solid rgba(0,0,0,.14)}
+.kit-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.kit-faq details p{margin:10px 0 0}
+.article__answer .kit-hero-cta{background:#FFFFFF;color:#0A0A0A}
+.article__answer .kit-hero-cta:hover{background:#DDDDDD;color:#0A0A0A}
+.article__answer .kit-facts li{border-color:rgba(255,255,255,.3)}
+.article__body ul.kit-grid,.article__body ol.kit-steps,.article__body ul.kit-check{padding-left:0;margin-left:0;list-style:none}
+.article__body ol.kit-steps{padding-left:0;border-left:2px solid #0A0A0A}
+.article__body .kit-grid li::marker,.article__body .kit-steps li::marker,.article__body .kit-check li::marker{content:none}
+.article__body .kit-card__title{margin:0;text-transform:none;letter-spacing:0;font-size:20px}
+.article__body .kit-steps li{padding-left:26px}
+.article__body .kit-check li{padding-left:30px}
+@media (max-width:640px){.kit-grid{grid-template-columns:1fr}.dl{padding:24px 18px}.dl form{grid-template-columns:1fr}.kit-doc__head{flex-direction:column;gap:2px}}
+.kit-box{display:inline-block;width:14px;height:14px;border:1.5px solid #0A0A0A;vertical-align:middle}
 </style>
   <script type="application/ld+json" id="ld-organization">
 {"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"@id":"https://www.agence-dare-dare.fr/#organization","name":"Agence Dare-Dare","legalName":"Agence Dare-Dare","alternateName":["Dare Dare","Agence Dare Dare","Dare-Dare"],"url":"https://www.agence-dare-dare.fr/","logo":{"@type":"ImageObject","url":"https://www.agence-dare-dare.fr/photos/logo-dare-dare.webp"},"image":"https://www.agence-dare-dare.fr/photos/og-image.webp","slogan":"You dare us, we did it.","description":"Premium event agency in Paris, with a presence in Cannes and in Morocco (DMC): corporate parties, seminars, product launches, influencer events, press trips.","email":"contact@agence-dare-dare.fr","telephone":"+33681969362","identifier":[{"@type":"PropertyValue","propertyID":"SIREN","value":"109478099"},{"@type":"PropertyValue","propertyID":"SIRET","value":"10947809900012"}],"vatID":"FR69109478099","address":{"@type":"PostalAddress","streetAddress":"11 rue Joubert","postalCode":"75009","addressLocality":"Paris","addressRegion":"Île-de-France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"City","name":"Cannes","containedInPlace":{"@type":"Country","name":"France"}},{"@type":"Country","name":"Morocco"}],"knowsAbout":["Event production","Corporate seminars","Influencer events","Press trips","Product launches","Scenography","Morocco DMC"],"knowsLanguage":["fr","en"],"sameAs":["https://instagram.com/agencedaredare","https://linkedin.com/company/agence-dare-dare","https://www.google.com/search?kgmid=/g/11z_p10mn8"],"contactPoint":{"@type":"ContactPoint","contactType":"quote request","telephone":"+33681969362","email":"contact@agence-dare-dare.fr","availableLanguage":["fr","en"],"areaServed":["FR","MA"]}}
@@ -69,7 +110,7 @@
   "image": "https://www.agence-dare-dare.fr/photos/paris-blockchain-week-ritz-1.webp",
   "url": "https://www.agence-dare-dare.fr/blog/en/2027-events-calendar.html",
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-15",
   "inLanguage": "en-GB",
   "author": {
     "@id": "https://www.agence-dare-dare.fr/#organization"
@@ -115,6 +156,46 @@
   ]
 }
   </script>
+  <script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the calendar really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the dates reliable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every date points to a source, consulted on 24 October 2026. Religious holidays in Morocco are estimated and can move by a day; dates not yet published are marked \"to be confirmed\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it cover Morocco?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes: national and religious holidays month by month, and the best seasons to hold an event there, March to May and September to November."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far ahead should I book a venue?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a year-end party as for the Cannes Film Festival, we advise booking venues 4 to 6 months ahead."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
@@ -149,7 +230,7 @@
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="./">Blog</a>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
-    <span aria-current="page">2027 calendar of key dates to time your event</span>
+    <span aria-current="page">2027 events calendar</span>
     <span class="breadcrumb__sep" aria-hidden="true">&rsaquo;</span>
     <a href="../calendrier-temps-forts-2027.html" hreflang="fr" lang="fr">Version française</a>
   </div>
@@ -158,7 +239,7 @@
     <header class="article__header">
       <span class="article__category">Free tool · Calendar</span>
       <h1 class="article__title">2027 calendar of key dates to time your event (France and Morocco)</h1>
-      <p class="article__meta">Agence Dare-Dare · October 2026 · Free PDF tool</p>
+      <p class="article__meta">Agence Dare-Dare · Free tool · 10-page PDF · Updated December 2026</p>
     </header>
 
     <div class="article__img-wrap">
@@ -166,28 +247,23 @@
     </div>
 
     <div class="article__answer">
-      <span class="article__answer-label">In short</span>
-      The <strong>2027 dates that matter</strong> for an event, month by month: bank holidays and long weekends, school holidays, Fashion Weeks, major trade fairs, Cannes Film Festival and Cannes Lions, holidays in Morocco, with the right moments and what to avoid each month. Free, as a PDF. <a href="#download">Download the free PDF</a>
-    </div>
+<span class="article__answer-label">In short</span>
+The <strong>2027 dates that matter</strong> for an event, month by month: bank holidays and long weekends, school holidays, Fashion Weeks, major trade fairs, Cannes Film Festival and Cannes Lions, holidays in Morocco. For each month, the right moments and what to avoid.
+<br><a href="#download" class="kit-hero-cta">Download the free calendar</a>
+<ul class="kit-facts"><li>France and Morocco</li><li>12 months</li><li>Sourced dates</li><li>10-page PDF</li></ul>
+</div>
 
-    <div class="article__intro">
-      <p>France and Morocco, month by month. Last checked: 24 October 2026.</p>
-<p>How to use it: find your month, look at what else is happening (public holidays, school breaks, trade fairs, fashion weeks, religious festivals), then choose a date that does not compete with the rest. Each month has "Good time for" and "Avoid for". Every date points to a numbered source [S1], [S2]... listed at the end.</p>
-<p>Three reading rules:</p>
-<ol><li>Dates marked "estimated" (Eid, Islamic New Year, Mawlid) can move by a day: in Morocco they are set by moon sighting.</li><li>Dates marked "to be confirmed" are not published yet. We invent none.</li><li>"Our view" marks agency advice, not a sourced fact.</li></ol>
-<p>In Cannes, three dates follow each other and the best venues fill up at the same time: MIPIM (15 to 19 March 2027), the Cannes Film Festival (11 to 22 May 2027, 80th edition) and Cannes Lions (21 to 25 June 2027, to be reconfirmed). For a project on the coast, see our <a href="../../en/event-agency-cannes.html">event agency in Cannes</a> page.</p>
-<hr>
-    </div>
+<div class="article__body">
+<h2>What's in the calendar</h2>
+<p>Six sections, from the table of key dates to the source behind each date.</p>
+<ul class="kit-grid"><li class="kit-card"><span class="kit-card__num">PART 1</span><h3 class="kit-card__title">The main 2027 dates</h3><p class="kit-card__text">Trade fairs, Fashion Weeks, Cannes Film Festival, Cannes Lions, Eid: the 16 highlights of the year in one table.</p></li><li class="kit-card"><span class="kit-card__num">PART 2</span><h3 class="kit-card__title">Bank holidays and long weekends</h3><p class="kit-card__text">France's 11 public holidays in 2027 and the long weekends they create, or not.</p></li><li class="kit-card"><span class="kit-card__num">PART 3</span><h3 class="kit-card__title">School holidays</h3><p class="kit-card__text">Zones A, B and C for 2026-2027 and 2027-2028, from the published decrees.</p></li><li class="kit-card"><span class="kit-card__num">PART 4</span><h3 class="kit-card__title">Month by month</h3><p class="kit-card__text">For each month: dates to remember, good times and what to avoid, in France and Morocco.</p></li><li class="kit-card"><span class="kit-card__num">PART 5</span><h3 class="kit-card__title">Seven things to remember</h3><p class="kit-card__text">The whole year summed up in seven lines.</p></li><li class="kit-card"><span class="kit-card__num">PART 6</span><h3 class="kit-card__title">The sources</h3><p class="kit-card__text">Every date and its source, consulted on 24 October 2026.</p></li></ul>
 
-    <div class="article__body">
-      <div class="toc"><strong>What's inside</strong><ol><li>At a glance: the main 2027 dates</li><li>Public holidays and long weekends in France, 2027</li><li>School holidays 2026-2027 (mainland France)</li><li>School holidays 2027-2028 (mainland France)</li><li>January 2027</li><li>February 2027</li><li>March 2027</li><li>April 2027</li><li>May 2027</li><li>June 2027</li><li>July 2027</li><li>August 2027</li><li>September 2027</li><li>October 2027</li></ol></div>
-       <h2>A preview</h2>
-      <h3>At a glance: the main 2027 dates</h3>
-<div class="tw"><table><thead><tr><th>Key moment</th><th>Dates</th><th>Source</th></tr></thead><tbody><tr><td>Maison&amp;Objet (January), Paris Nord Villepinte</td><td>Thursday 14 to Monday 18 January 2027</td><td>[S8]</td></tr><tr><td>Menswear Fashion Week FW 2027-2028</td><td>Tuesday 19 to Sunday 24 January 2027</td><td>[S6]</td></tr><tr><td>Haute Couture SS 2027</td><td>Monday 25 to Thursday 28 January 2027</td><td>[S6]</td></tr><tr><td>Womenswear Fashion Week FW 2027-2028</td><td>Monday 1 to Tuesday 9 March 2027</td><td>[S6]</td></tr><tr><td>Eid al-Fitr (estimated)</td><td>Tuesday 9 or Wednesday 10 March 2027</td><td>[S15]</td></tr><tr><td>MIPIM, Cannes</td><td>Monday 15 to Friday 19 March 2027</td><td>[S7]</td></tr><tr><td>Cannes Film Festival (80th edition)</td><td>Tuesday 11 to Saturday 22 May 2027</td><td>[S10]</td></tr><tr><td>Eid al-Adha (estimated)</td><td>Sunday 16 or Monday 17 May 2027</td><td>[S16]</td></tr><tr><td>Paris Air Show, Le Bourget</td><td>Monday 14 to Sunday 20 June 2027</td><td>[S13]</td></tr><tr><td>VivaTech, Paris Expo Porte de Versailles</td><td>Wednesday 16 to Saturday 19 June 2027</td><td>[S9]</td></tr><tr><td>Cannes Lions</td><td>Monday 21 to Friday 25 June 2027</td><td>[S11]</td></tr><tr><td>Menswear Fashion Week SS 2028</td><td>Tuesday 22 to Sunday 27 June 2027</td><td>[S6]</td></tr><tr><td>Haute Couture FW 2027-2028</td><td>Monday 5 to Thursday 8 July 2027</td><td>[S6]</td></tr><tr><td>Womenswear Fashion Week SS 2028</td><td>Monday 27 September to Tuesday 5 October 2027</td><td>[S6]</td></tr><tr><td>MIPCOM, Cannes</td><td>Monday 18 to Thursday 21 October 2027</td><td>[S12]</td></tr><tr><td>Maison&amp;Objet (September)</td><td>to be confirmed</td><td>[S8]</td></tr></tbody></table></div>
-<hr>
-      <section class="dl" id="download" aria-label="Download the tool">
-<h2>Get the tool for free</h2>
-<p>Leave your details and the PDF opens straight away.</p>
+<h2>How to use it</h2>
+<ol class="kit-steps"><li><strong>Find your month</strong>Look at what else is happening: public holidays, school breaks, trade fairs, shows, religious festivals.</li><li><strong>Read "Good time for" and "Avoid for"</strong>Then choose a date that does not compete with the rest.</li><li><strong>Allow a margin on "estimated" dates</strong>Eid, Islamic New Year and Mawlid can move by a day: in Morocco they are set by moon sighting.</li><li><strong>Recheck dates "to be confirmed"</strong>They are not published yet. We invent none.</li><li><strong>Spot "Our view"</strong>It marks agency advice. Everything else points to a numbered source at the end.</li></ol>
+
+<section class="dl" id="download" aria-label="Get the calendar for free">
+<h2>Get the calendar for free</h2>
+<p>Leave your details: the PDF opens straight away, no waiting for an email.</p>
 <form class="dl-form" data-outil="2027-events-calendar" data-pdf="../../ressources/en/2027-events-calendar.pdf" data-lang="en" novalidate>
 <label>Full name<input type="text" name="nom" autocomplete="name" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
@@ -200,9 +276,25 @@
 <button type="submit">Download the PDF</button>
 <div class="ok" role="status">Thank you! Your tool is ready: <a href="../../ressources/en/2027-events-calendar.pdf" target="_blank" rel="noopener">open the PDF</a>.</div>
 </form></section>
-    </div>
 
-    <aside class="article__cta">
+<h2>A preview of two pages</h2>
+<p>Here are the table of key dates and a sample month. All 12 months are in the PDF.</p>
+<div class="kit-doc"><div class="kit-doc__head"><span>Part 1</span><span>At a glance: the main 2027 dates</span></div><div class="kit-doc__body"><div class="article__table-wrap"><table class="article__table"><thead><tr><th>Key moment</th><th>Dates</th><th>Source</th></tr></thead><tbody><tr><td>Maison&amp;Objet (January), Paris Nord Villepinte</td><td>Thursday 14 to Monday 18 January 2027</td><td><span class="ph">[S8]</span></td></tr><tr><td>Menswear Fashion Week FW 2027-2028</td><td>Tuesday 19 to Sunday 24 January 2027</td><td><span class="ph">[S6]</span></td></tr><tr><td>Haute Couture SS 2027</td><td>Monday 25 to Thursday 28 January 2027</td><td><span class="ph">[S6]</span></td></tr><tr><td>Womenswear Fashion Week FW 2027-2028</td><td>Monday 1 to Tuesday 9 March 2027</td><td><span class="ph">[S6]</span></td></tr><tr><td>Eid al-Fitr (estimated)</td><td>Tuesday 9 or Wednesday 10 March 2027</td><td><span class="ph">[S15]</span></td></tr><tr><td>MIPIM, Cannes</td><td>Monday 15 to Friday 19 March 2027</td><td><span class="ph">[S7]</span></td></tr><tr><td>Cannes Film Festival (80th edition)</td><td>Tuesday 11 to Saturday 22 May 2027</td><td><span class="ph">[S10]</span></td></tr><tr><td>Eid al-Adha (estimated)</td><td>Sunday 16 or Monday 17 May 2027</td><td><span class="ph">[S16]</span></td></tr><tr><td>Paris Air Show, Le Bourget</td><td>Monday 14 to Sunday 20 June 2027</td><td><span class="ph">[S13]</span></td></tr><tr><td>VivaTech, Paris Expo Porte de Versailles</td><td>Wednesday 16 to Saturday 19 June 2027</td><td><span class="ph">[S9]</span></td></tr><tr><td>Cannes Lions</td><td>Monday 21 to Friday 25 June 2027</td><td><span class="ph">[S11]</span></td></tr><tr><td>Menswear Fashion Week SS 2028</td><td>Tuesday 22 to Sunday 27 June 2027</td><td><span class="ph">[S6]</span></td></tr><tr><td>Haute Couture FW 2027-2028</td><td>Monday 5 to Thursday 8 July 2027</td><td><span class="ph">[S6]</span></td></tr><tr><td>Womenswear Fashion Week SS 2028</td><td>Monday 27 September to Tuesday 5 October 2027</td><td><span class="ph">[S6]</span></td></tr><tr><td>MIPCOM, Cannes</td><td>Monday 18 to Thursday 21 October 2027</td><td><span class="ph">[S12]</span></td></tr><tr><td>Maison&amp;Objet (September)</td><td>to be confirmed</td><td><span class="ph">[S8]</span></td></tr></tbody></table></div></div></div><div class="kit-doc"><div class="kit-doc__head"><span>Month by month</span><span>May 2027</span></div><div class="kit-doc__body"><p>Key dates</p>
+<ul><li>Saturday 1 May: Labour Day; Saturday 8 May: Victory 1945 <span class="ph">[S1]</span>.</li><li>Thursday 6 May: Ascension <span class="ph">[S1]</span>. No school on Friday 7 May <span class="ph">[S2]</span>.</li><li>Tuesday 11 to Saturday 22 May: Cannes Film Festival, 80th edition <span class="ph">[S10]</span>.</li><li>Sunday 16 or Monday 17 May: Eid al-Adha, estimated <span class="ph">[S16]</span>.</li><li>Monday 17 May: Whit Monday <span class="ph">[S1]</span>.</li></ul>
+<p>Good time for</p>
+<ul><li>The Cannes Film Festival, if you book early. Our published lead time: book venues 4 to 6 months ahead <span class="ph">[S19]</span>. For 11 May 2027 that gives a window from 11 November 2026 to 11 January 2027 (calculated from our lead time).</li><li>Morocco, until Eid al-Adha (best season from March to May) <span class="ph">[S18]</span>.</li></ul>
+<p>Avoid for</p>
+<ul><li>The week of 3 to 9 May: Ascension, Friday 7 bridge, 4-day weekend (6 to 9 May); zone B still on holiday until Monday 3 May <span class="ph">[S2]</span>.</li><li>The weekend of 15 to 17 May: Whit Monday (17th) and Eid al-Adha (estimated) at the same time, in the middle of the Festival.</li><li>Morocco around 16 and 17 May (estimated).</li><li>Cannes hotels and venues outside the Festival: rates and availability are tight from 11 to 22 May (our view).</li></ul></div></div>
+<p><a href="#download">Download the free calendar</a></p>
+
+<h2>Frequently asked questions</h2>
+<div class="kit-faq"><details><summary>Is the calendar really free?</summary><p>Yes. Leave your name and email and the PDF opens straight away. The box to be contacted by the agency is optional.</p></details><details><summary>Are the dates reliable?</summary><p>Every date points to a source, consulted on 24 October 2026. Religious holidays in Morocco are estimated and can move by a day; dates not yet published are marked "to be confirmed".</p></details><details><summary>Does it cover Morocco?</summary><p>Yes: national and religious holidays month by month, and the best seasons to hold an event there, March to May and September to November.</p></details><details><summary>How far ahead should I book a venue?</summary><p>For a year-end party as for the Cannes Film Festival, we advise booking venues 4 to 6 months ahead.</p></details></div>
+
+<h2>Further reading</h2>
+<ul><li><a href="event-planning-timeline.html">The free event planning timeline, from D-90 to D+7</a></li><li><a href="company-new-year-party-january-2027.html">New Year staff party, January 2027: the running order</a></li><li><a href="event-cannes-french-riviera.html">Planning an event in Cannes: venues and Festival 2027</a></li><li><a href="../../en/event-agency-cannes.html">Our event agency in Cannes</a></li></ul>
+</div>
+
+<aside class="article__cta">
       <h2 class="article__cta-title">Need to move faster?</h2>
       <p class="article__cta-text">Send us your brief: reply within 24 hours, and a dedicated project lead from start to finish.</p>
       <a href="../../en/#contact" class="article__cta-btn">Request a quote</a>
