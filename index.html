@@ -1182,7 +1182,7 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
               <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label></div></details><div class="devis__actions">
             <button type="submit" value="formulaire" class="hero__cta-primary devis__submit">Envoyer ma demande</button>
           </div>
-          <p class="devis__note">Concept, lieu et devis détaillé poste par poste.</p>
+          <p class="devis__note">Vous recevez ensuite un concept, un lieu et un devis détaillé poste par poste.</p>
           <p class="devis__ok" hidden>Merci ! Votre message est prêt, il ne reste qu'à l'envoyer.</p>
         </form>
   <div class="contact__direct"><p class="contact__direct-t">Ou directement</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Appel</span><span class="contact__opt-v">Réserver 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Bonjour%20Dare-Dare%2C%20j%27ai%20un%20projet%20d%27%C3%A9v%C3%A9nement%2C%20on%20en%20parle%20%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Écrire maintenant</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
@@ -1220,7 +1220,7 @@ document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('cl
 </script>
 <script src="/portfolio.js?v=20261223" defer></script>
 <script src="metal.js?v=20261223" defer></script>
-<script src="devis.js?v=20261211" defer></script>
+<script src="devis.js?v=20261223" defer></script>
 <script src="/track.js?v=20261211" defer></script>
 <script src="cookie-consent.js?v=20261222" defer></script>
 <script>
@@ -1275,6 +1275,7 @@ function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').
 function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function match(q){var n=' '+norm(q)+' ',best=null,bs=0;D.forEach(function(d){var sc=0;d.k.forEach(function(k){if(n.indexOf(norm(k))>-1)sc+=k.length>5?2:1});if(sc>bs){bs=sc;best=d}});return best}
 function launch(q,type){try{sessionStorage.setItem('dd_defi',q)}catch(e){}var m=document.getElementById('devis-message'),t=document.getElementById('devis-type');if(m)m.value='Je vous mets au défi de '+q;if(t&&type){for(var i=0;i<t.options.length;i++){if(t.options[i].text===type){t.selectedIndex=i;break}}}
+if(m)m.dispatchEvent(new CustomEvent('dd:defi',{bubbles:true}));
 var c=document.getElementById('contact');if(c){c.scrollIntoView({behavior:'smooth'});setTimeout(function(){var n=document.getElementById('devis-nom');if(n)n.focus({preventScroll:true})},700)}
 try{window.dataLayer=window.dataLayer||[];dataLayer.push({event:'dd_defi',defi_type:type||'aucun'})}catch(e){}}
 function show(q){q=q.trim();if(!q){inp.focus();return}var d=match(q);

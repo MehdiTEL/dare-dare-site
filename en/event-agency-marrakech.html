@@ -215,6 +215,74 @@
       </div>
     </section>
 
+<section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__header">
+          <h2 class="contact__title"><span class="lt">An event</span><br><em>in Morocco?</em></h2>
+          <div class="contact__head"><p class="contact__subtitle" data-i18n="contact.subtitle" data-i18n-prive="contact.subtitle.prive">A project in mind? Drop us a line: we reply fast. Dare-dare.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Event%20project%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
+        </div>
+        <p class="dd-reassur">Our own DMC in Morocco · Professional liability insurance (2026 certificate on request) · <a href="/csr-charter-agence-dare-dare.pdf">CSR charter</a> · <a href="/en/commitments.html">Our commitments</a></p>
+        <!-- Formulaire de devis (devis.js) -->
+        <form class="devis" id="devis-form" novalidate>
+          <div class="devis__grid">
+            <label class="devis__field"><span data-i18n="devis.type">Type of event (optional)</span>
+              <select name="type" id="devis-type">
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option data-i18n="devis.t2">Corporate party</option>
+                <option data-i18n="devis.t8">Influencer event</option>
+                <option data-i18n="devis.t5">Press trip</option>
+                <option data-i18n="devis.t1">Product launch</option>
+                <option data-i18n="devis.t3">Seminar</option>
+                <option data-i18n="devis.t6">Wedding or private event</option>
+                <option data-i18n="devis.t7">Other</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.date">Date (even rough)</span>
+              <input name="date" id="devis-date" type="text" placeholder="e.g. mid-March 2027" data-i18n="devis.date.ph" data-i18n-attr="placeholder"></label>
+            <label class="devis__field"><span data-i18n="devis.invites">Number of guests</span>
+              <select name="invites" id="devis-invites" required>
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option>Under 30</option><option>30 to 80</option><option>80 to 200</option><option>200 to 500</option><option>500 to 1,500</option><option>Over 1,500</option><option>Not sure yet</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.budget">Indicative budget</span>
+              <select name="budget" id="devis-budget" required>
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option>Under €10,000</option><option>€10,000 to €30,000</option><option>€30,000 to €80,000</option><option>Over €80,000</option><option data-i18n="devis.unknown">Not sure yet</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.ville">City</span>
+              <select name="ville" id="devis-ville" required>
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option>Paris</option><option>Cannes / French Riviera</option><option>Marrakech / Morocco</option><option data-i18n="devis.other">Elsewhere</option>
+              </select></label>
+            <label class="devis__field"><span data-i18n="devis.nom">Full name</span>
+              <input name="nom" id="devis-nom" type="text" autocomplete="name" required></label>
+            <label class="devis__field"><span data-i18n="devis.societe">Company (optional)</span>
+              <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label>
+            <label class="devis__field"><span data-i18n="devis.tel">Phone</span>
+              <input name="tel" id="devis-tel" type="tel" autocomplete="tel" required></label>
+            <label class="devis__field"><span data-i18n="devis.source">How did you hear about us? (optional)</span>
+              <select name="source" id="devis-source">
+                <option value="" data-i18n="devis.choose">Choose…</option>
+                <option data-i18n="devis.s1">Google</option>
+                <option data-i18n="devis.s2">Instagram</option>
+                <option data-i18n="devis.s3">LinkedIn</option>
+                <option data-i18n="devis.s6">TikTok</option>
+                <option data-i18n="devis.s4">Word of mouth</option>
+                <option data-i18n="devis.s5">Existing client</option>
+                <option data-i18n="devis.s7">Other</option>
+              </select></label>
+            <label class="devis__field devis__field--full"><span data-i18n="devis.message">Your idea in a few words (optional)</span>
+              <textarea name="message" id="devis-message" rows="3"></textarea></label>
+          </div>
+          <div class="devis__actions">
+            <button type="submit" value="formulaire" class="hero__cta-primary devis__submit" data-i18n="devis.send">Send my request</button>
+          </div>
+          <p class="devis__note" data-i18n="devis.note">Concept, venue and an itemised quote.</p>
+          <p class="devis__ok" hidden data-i18n="devis.ok">Thank you! Your message is ready, just hit send.</p>
+        </form>
+        <div class="contact__direct"><p class="contact__direct-t">Or directly</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Call</span><span class="contact__opt-v">Book 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Hello%20Dare-Dare%2C%20I%20have%20an%20event%20project%2C%20shall%20we%20talk%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Chat now</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
+      </div>
+    </section>
+
     <section class="svc-section svc-section--alt sec" id="what-we-do">
       <div class="container">
         <h2 class="section-title svc-section__title"><span class="lt">Marrakech always says yes.</span><br><em>Here is what we do with it.</em></h2>
@@ -286,75 +354,6 @@
   <div class="dd-defi__sugg" role="group" aria-label="Example challenges"><button type="button" data-type="Seminar">house a 100-person retreat in a privatised riad</button><button type="button" data-type="Corporate party">host a dinner in the Agafay desert</button><button type="button" data-type="Press trip">organise a three-day press trip to Marrakech</button></div>
   <p class="dd-defi__note">A challenge, an idea, a venue: reply within 24 hours, with a first idea.</p>
 </section>
-
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="contact__header">
-          <h2 class="contact__title"><span class="lt">An event</span><br><em>in Morocco?</em></h2>
-          <div class="contact__head"><p class="contact__subtitle" data-i18n="contact.subtitle" data-i18n-prive="contact.subtitle.prive">A project in mind? Drop us a line: we reply fast. Dare-dare.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Event%20project%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
-        </div>
-        <p class="dd-reassur">Our own DMC in Morocco · Professional liability insurance (2026 certificate on request) · <a href="/csr-charter-agence-dare-dare.pdf">CSR charter</a> · <a href="/en/commitments.html">Our commitments</a></p>
-        <!-- Formulaire de devis (devis.js) -->
-        <form class="devis" id="devis-form" novalidate>
-          <div class="devis__grid">
-            <label class="devis__field"><span data-i18n="devis.type">Type of event (optional)</span>
-              <select name="type" id="devis-type">
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option data-i18n="devis.t2">Corporate party</option>
-                <option data-i18n="devis.t8">Influencer event</option>
-                <option data-i18n="devis.t5">Press trip</option>
-                <option data-i18n="devis.t1">Product launch</option>
-                <option data-i18n="devis.t3">Seminar</option>
-                <option data-i18n="devis.t6">Wedding or private event</option>
-                <option data-i18n="devis.t7">Other</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.date">Date (even rough)</span>
-              <input name="date" id="devis-date" type="text" placeholder="e.g. mid-March 2027" data-i18n="devis.date.ph" data-i18n-attr="placeholder"></label>
-            <label class="devis__field"><span data-i18n="devis.invites">Number of guests</span>
-              <select name="invites" id="devis-invites" required>
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option>Under 30</option><option>30 to 80</option><option>80 to 200</option><option>200 to 500</option><option>500 to 1,500</option><option>Over 1,500</option><option>Not sure yet</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.budget">Indicative budget</span>
-              <select name="budget" id="devis-budget" required>
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option>Under €10,000</option><option>€10,000 to €30,000</option><option>€30,000 to €80,000</option><option>Over €80,000</option><option data-i18n="devis.unknown">Not sure yet</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.ville">City</span>
-              <select name="ville" id="devis-ville" required>
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option>Paris</option><option>Cannes / French Riviera</option><option>Marrakech / Morocco</option><option data-i18n="devis.other">Elsewhere</option>
-              </select></label>
-            <label class="devis__field"><span data-i18n="devis.nom">Full name</span>
-              <input name="nom" id="devis-nom" type="text" autocomplete="name" required></label>
-            <label class="devis__field"><span data-i18n="devis.societe">Company (optional)</span>
-              <input name="societe" id="devis-societe" type="text" autocomplete="organization"></label>
-            <label class="devis__field"><span data-i18n="devis.tel">Phone</span>
-              <input name="tel" id="devis-tel" type="tel" autocomplete="tel" required></label>
-            <label class="devis__field"><span data-i18n="devis.source">How did you hear about us? (optional)</span>
-              <select name="source" id="devis-source">
-                <option value="" data-i18n="devis.choose">Choose…</option>
-                <option data-i18n="devis.s1">Google</option>
-                <option data-i18n="devis.s2">Instagram</option>
-                <option data-i18n="devis.s3">LinkedIn</option>
-                <option data-i18n="devis.s6">TikTok</option>
-                <option data-i18n="devis.s4">Word of mouth</option>
-                <option data-i18n="devis.s5">Existing client</option>
-                <option data-i18n="devis.s7">Other</option>
-              </select></label>
-            <label class="devis__field devis__field--full"><span data-i18n="devis.message">Your idea in a few words (optional)</span>
-              <textarea name="message" id="devis-message" rows="3"></textarea></label>
-          </div>
-          <div class="devis__actions">
-            <button type="submit" value="formulaire" class="hero__cta-primary devis__submit" data-i18n="devis.send">Send my request</button>
-          </div>
-          <p class="devis__note" data-i18n="devis.note">Concept, venue and an itemised quote.</p>
-          <p class="devis__ok" hidden data-i18n="devis.ok">Thank you! Your message is ready, just hit send.</p>
-        </form>
-        <div class="contact__direct"><p class="contact__direct-t">Or directly</p><ul class="contact__opts"><li><a class="contact__opt" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener"><span class="contact__opt-k">Call</span><span class="contact__opt-v">Book 15 minutes</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li><li><a class="contact__opt" href="https://wa.me/33681969362?text=Hello%20Dare-Dare%2C%20I%20have%20an%20event%20project%2C%20shall%20we%20talk%3F" target="_blank" rel="noopener"><span class="contact__opt-k">WhatsApp</span><span class="contact__opt-v">Chat now</span><span class="contact__opt-a" aria-hidden="true">→</span></a></li></ul></div>
-      </div>
-    </section>
-
     <section class="svc-more">
       <div class="container">
         <p class="svc-more__label">Our other services</p>
@@ -385,8 +384,8 @@
 var b=document.querySelector('.nav__burger');if(b){var t=function(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}};b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})}
 var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.querySelector('.svc-hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
   <script src="../cookie-consent.js?v=20261222" defer></script>
-  <script src="../devis.js?v=20261211" defer></script>
+  <script src="../devis.js?v=20261223" defer></script>
 <script src="/track.js?v=20261211" defer></script>
-  <script src="../defi.js?v=20261028" defer></script>
+  <script src="../defi.js?v=20261223" defer></script>
 </body>
 </html>

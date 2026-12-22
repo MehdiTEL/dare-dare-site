@@ -28,6 +28,7 @@
     msg.value = PREFIX + q;
     setType(type);
     store('dd_defi', q);
+    msg.dispatchEvent(new CustomEvent('dd:defi', { bubbles: true }));
     if (scroll) {
       var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
       c.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
