@@ -14,7 +14,7 @@
 .svc-hero__sub{max-width:620px;margin-top:24px;font-size:17px;color:rgba(255,255,255,.9)}
 .hero__ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .hero__locations{margin-top:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.9)}
-.hero__tagline{font-family:Manrope,sans-serif;font-style:italic;font-size:22px;text-transform:none;letter-spacing:0;color:var(--paper)}
+.hero__tagline{font-family:Manrope,sans-serif;font-style:normal;font-size:22px;text-transform:none;letter-spacing:0;color:var(--paper)}
 
 .svc-intro,.svc-section,.methode,.faq,.svc-more{padding:clamp(90px,14vh,150px) 0}
 .svc-intro{background:var(--paper);color:var(--ink)}

@@ -214,3 +214,8 @@ h1,.pghero h1,.hero h1{font-weight:800}
 .article__body h2,.article__body h3{font-weight:700;letter-spacing:-.025em}
 
 button,input,select,textarea{font-family:inherit}
+/* Texte lisible sur fond clair, ni italique de décoration ni ombre portée */
+.sec:not(.dark) .cols4 p{color:#3d3a37}
+.it,.proofline,.pghero .hero__sig,.footer__sig,.dd-defi__q em,.dd-defi__in,.lex__ex,.lex__sig,.svc:hover .svc__t,.hero__tagline{font-style:normal}
+.fab{box-shadow:none;border:1px solid #0A0A0A}
+.fab--wa{border-color:rgba(255,255,255,.4)}
