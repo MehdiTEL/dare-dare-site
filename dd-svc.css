@@ -66,3 +66,18 @@
 
 /* bouton WhatsApp plein (fond papier) : texte encre */
 .contact__direct-btn.hero__cta-primary{color:var(--ink);border-bottom:0}
+
+/* chiffres, sommaire et relances des pages services */
+.lp-stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;color:#0A0A0A;border-bottom:1px solid rgba(10,10,10,.14)}
+.lp-stats div{padding:clamp(24px,4vw,44px) clamp(20px,3vw,48px);border-right:1px solid rgba(10,10,10,.14)}
+.lp-stats div:last-child{border-right:0}
+.lp-stats b{display:block;font-size:clamp(40px,5vw,72px);line-height:1}
+.lp-stats span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;color:#4a443f}
+.lp-chips{display:flex;gap:10px;flex-wrap:wrap;padding:22px clamp(20px,5vw,72px);background:#0A0A0A;border-bottom:1px solid rgba(255,255,255,.18)}
+.lp-chips span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.65);align-self:center;margin-right:6px}
+.lp-chips a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);padding:10px 16px;color:#fff;transition:background .3s,color .3s}
+.lp-chips a:hover{background:#fff;color:#0A0A0A}
+.lp-inline{display:flex;gap:18px 28px;align-items:center;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid currentColor}
+.lp-inline p{font-size:clamp(24px,2.6vw,36px);line-height:1.1;max-width:30ch;margin:0}
+.lp-inline div{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.lp-chips{flex-wrap:nowrap;overflow-x:auto}.lp-chips a{white-space:nowrap}.lp-chips span{display:none}}
