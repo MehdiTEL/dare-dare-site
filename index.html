@@ -958,6 +958,16 @@ details.svc:hover{padding-left:0}
  .foot>div:first-child{grid-column:1/-1}
  .float,.cur,.cur__l{display:none}
 }
+/* Bouton métal liquide (metal.js) */
+.btn--metal{position:relative;border-radius:5px;isolation:isolate;overflow:hidden;border-color:var(--paper);background:var(--ink);color:var(--paper);padding:19px 34px;font-weight:600}
+.btn--metal canvas{position:absolute;z-index:-2;inset:0;width:100%;height:100%;display:block}
+.btn--metal.metal-pret{border-color:transparent;background-clip:padding-box}
+.btn--metal.metal-pret canvas{inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px)}
+.btn--metal.metal-pret::before{content:"";position:absolute;z-index:-1;inset:1px;border-radius:4px;background:var(--ink);transition:transform .5s var(--ease)}
+.btn--metal:hover,.btn--metal:focus-visible{color:var(--ink)}
+.btn--metal.metal-pret:hover::before,.btn--metal.metal-pret:focus-visible::before{transform:scaleY(0)}
+.btn--metal:active{transform:translateY(1px)}
+@media (hover:none){.btn--metal.metal-pret:hover{color:var(--paper);background:var(--ink)}.btn--metal.metal-pret:hover::before{transform:none}}
 @media (hover:none){.float,.cur,.cur__l{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 .ln>span,.hero__row,.rv,.mask>span{transform:none;opacity:1}.manifesto .w{opacity:1}}
 
@@ -1023,7 +1033,7 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
   <h1 class="serif"><span class="sr">Agence événementielle à Paris, Cannes et au Maroc : </span><span class="ln logo-type lt"><span>L'agence</span></span> <span class="ln"><span class="it">qui ose.</span></span></h1>
   <div class="hero__row">
    <div><p>Soirées d'entreprise, lancements de produits, influence, séminaires, voyages de presse : des idées qu'on n'attendait pas, produites au niveau d'exigence des maisons.</p>
-   <div class="hero__cta"><a class="btn btn--fill" href="#defi" data-cur="Oser">Lancez-nous le défi</a><a class="btn" href="#contact">Demander un devis</a></div>
+   <div class="hero__cta"><a class="btn btn--metal" href="#contact" data-cur="Écrire"><span>Demander un devis</span></a></div>
    <p class="hero__promise">Réponse sous 24 h, proposition sous 72 h. Dare-dare.</p></div>
    <div class="hero__cap" id="cap">En ce moment<b>Bottega Veneta · Séminaire, Venise</b></div>
   </div>
@@ -1032,7 +1042,7 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
 <span id="services"></span><span id="destinations"></span><span id="lieux"></span>
 
 <section class="portes" id="portes" aria-label="Pour vos marques, pour vos équipes">
- <div class="porte"><a class="porte__lien" href="agence-lancement-produit.html" aria-label="Pour vos marques : lancements de produits"></a><img src="photos/dior-2.webp" srcset="photos/w800/dior-2.webp 800w, photos/dior-2.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Dior, champ de blé pour un lancement de parfum" loading="lazy" width="1200" height="1600"><div class="porte__in" id="porte-marques"><div class="eyebrow">Lancements · Influence · Presse</div><h2 class="serif"><span class="lt">Pour vos</span><br><span class="it">marques.</span></h2><p>Une collection dans une laverie, une cuvée dans une épicerie de nuit : vos lancements, vos événements influence et vos voyages de presse, pensés pour faire parler.</p><ul><li><a href="agence-lancement-produit.html">Lancements de produits</a></li><li><a href="agence-evenement-influence.html">Événements influence</a></li><li><a href="agence-voyage-de-presse.html">Voyages de presse</a></li><li><a href="agence-scenographie-evenementielle-paris.html">Scénographie</a></li><li><a href="nos-idees.html">Nos idées</a></li></ul><a class="btn" href="#defi" data-cur="Oser">Lancez-nous le défi</a></div></div>
+ <div class="porte"><a class="porte__lien" href="agence-lancement-produit.html" aria-label="Pour vos marques : lancements de produits"></a><img src="photos/dior-2.webp" srcset="photos/w800/dior-2.webp 800w, photos/dior-2.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Dior, champ de blé pour un lancement de parfum" loading="lazy" width="1200" height="1600"><div class="porte__in" id="porte-marques"><div class="eyebrow">Lancements · Influence · Presse</div><h2 class="serif"><span class="lt">Pour vos</span><br><span class="it">marques.</span></h2><p>Une collection dans une laverie, une cuvée dans une épicerie de nuit : vos lancements, vos événements influence et vos voyages de presse, pensés pour faire parler.</p><ul><li><a href="agence-lancement-produit.html">Lancements de produits</a></li><li><a href="agence-evenement-influence.html">Événements influence</a></li><li><a href="agence-voyage-de-presse.html">Voyages de presse</a></li><li><a href="agence-scenographie-evenementielle-paris.html">Scénographie</a></li><li><a href="nos-idees.html">Nos idées</a></li></ul><a class="btn" href="#contact" data-cur="Écrire">Demander un devis</a></div></div>
  <div class="porte"><a class="porte__lien" href="agence-soiree-entreprise.html" aria-label="Pour vos équipes : soirées d'entreprise"></a><img src="photos/paris-blockchain-week-moulin-rouge.webp" srcset="photos/w800/paris-blockchain-week-moulin-rouge.webp 800w, photos/paris-blockchain-week-moulin-rouge.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Soirée privatisée au Moulin Rouge" loading="lazy" width="1200" height="1600"><div class="porte__in" id="porte-equipes"><div class="eyebrow">Soirées d'entreprise · Vœux · Séminaires</div><h2 class="serif"><span class="lt">Pour vos</span><br><span class="it">équipes.</span></h2><p>Les soirs qui rassemblent vos collaborateurs : un lieu, un déroulé, un souvenir d'équipe. Et des séminaires qui marquent, de Paris à Marrakech.</p><ul><li><a href="agence-soiree-entreprise.html">Soirées d'entreprise</a></li><li><a href="agence-voeux-entreprise.html">Soirée des vœux</a></li><li><a href="blog/soiree-fin-d-annee-entreprise-paris.html">Fin d'année : le guide</a></li><li><a href="agence-seminaire.html">Séminaires et incentives</a></li><li><a href="agence-evenementielle-marrakech.html">DMC Maroc</a></li></ul><a class="btn" href="#contact" data-cur="Écrire">Parlons de votre soirée</a></div></div>
 </section>
 
@@ -1102,7 +1112,7 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
 </section>
 <dialog class="rea-dlg" id="rea-dlg" aria-label="Projet"><button class="rea-dlg__x" type="button" data-x>Fermer</button><div class="rea-dlg__in"><div class="rea-dlg__v"><img class="rea-dlg__img" alt=""><div class="rea-dlg__th" role="group" aria-label="Photos du projet"></div></div><div class="rea-dlg__t"><p class="rea-dlg__type"></p><h3></h3><p class="rea-dlg__q"></p><p class="rea-dlg__m"></p><p class="rea-dlg__r"></p><div class="rea-dlg__f"></div><div class="rea-dlg__nav"><button type="button" data-p>← Précédent</button><button type="button" data-nx>Suivant →</button></div></div></div></dialog>
 <p class="refs">Pour Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline et Paris Blockchain Week. Au Ritz Paris, à la Pyramide du Louvre, au Moulin Rouge et à la Fnac Live.</p>
-<aside class="band wrap" aria-label="Lancez-nous le défi"><p class="band__l serif">Nous avons osé.<br><span class="it">Maintenant, c’est votre tour.</span></p><p class="band__s">Soirée, lancement, séminaire ou voyage de presse : parlons-en.</p><div class="band__b"><a class="btn btn--fill" href="#defi" data-cur="Go">Lancez-nous le défi</a></div></aside>
+<aside class="band wrap" aria-label="Demander un devis"><p class="band__l serif">Nous avons osé.<br><span class="it">Maintenant, c’est votre tour.</span></p><p class="band__s">Soirée, lancement, séminaire ou voyage de presse : parlons-en.</p><div class="band__b"><a class="btn btn--metal" href="#contact" data-cur="Écrire"><span>Demander un devis</span></a></div></aside>
 
 <section class="defi wrap" id="defi">
  <div class="eyebrow">Le défi</div>
@@ -1218,6 +1228,7 @@ function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria
 b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
+<script src="metal.js?v=20261222b" defer></script>
 <script src="devis.js?v=20261211" defer></script>
 <script src="/track.js?v=20261211" defer></script>
 <script src="cookie-consent.js?v=2026102701" defer></script>
