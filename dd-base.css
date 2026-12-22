@@ -69,6 +69,7 @@ details[open].more>summary::after{transform:rotate(45deg)}
 .tri4 img,.tri3d img,.tri img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .tri4 figure:hover img,.tri3d figure:hover img{transform:scale(1.04)}
 .tri4 p,.tri3d p,.tri p{font-size:14px;margin-top:10px;opacity:.85}
+@media(max-width:600px){#preuves .tri4,#proof .tri4{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}#preuves .tri4 img,#proof .tri4 img{aspect-ratio:1}#preuves .tri4 p,#proof .tri4 p{font-size:13px;line-height:1.4}}
 .cap{font-size:11px;opacity:.6;margin-top:6px}
 
 /* idées */
