@@ -28,9 +28,9 @@ function poser(btn){
  gl.enableVertexAttribArray(0);gl.bindAttribLocation(P,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(P,'a'),2,gl.FLOAT,false,0,0);
  var u=function(k){return gl.getUniformLocation(P,k)},ur=u('r'),ut=u('t'),uh=u('h'),ud=u('d');
  var temps=3,vit=.35,cible=.35,h=0,hc=0,avant=0,vu=false,id=0,dpr=1;
- function taille(){dpr=Math.min(devicePixelRatio||1,2);c.width=Math.max(1,Math.round(btn.offsetWidth*dpr));c.height=Math.max(1,Math.round(btn.offsetHeight*dpr));gl.viewport(0,0,c.width,c.height);trace()}
+ function taille(){dpr=Math.min(devicePixelRatio||1,innerWidth<768?1:1.5);c.width=Math.max(1,Math.round(btn.offsetWidth*dpr));c.height=Math.max(1,Math.round(btn.offsetHeight*dpr));gl.viewport(0,0,c.width,c.height);trace()}
  function trace(){gl.uniform2f(ur,c.width,c.height);gl.uniform1f(ut,temps);gl.uniform1f(uh,h);gl.uniform1f(ud,dpr);gl.drawArrays(gl.TRIANGLES,0,3)}
- function pas(n){id=0;var dt=Math.min(.05,(n-avant)/1000||0);avant=n;vit+=(cible-vit)*.08;h+=(hc-h)*.16;temps+=dt*vit;trace();if(vu)id=requestAnimationFrame(pas)}
+ function pas(n){id=0;if(n-avant<30){id=requestAnimationFrame(pas);return}var dt=Math.min(.05,(n-avant)/1000||0);avant=n;vit+=(cible-vit)*.08;h+=(hc-h)*.16;temps+=dt*vit;trace();if(vu)id=requestAnimationFrame(pas)}
  function etat(on){hc=on?1:0;cible=on?.6:.35;if(calme){h=hc;trace()}}
  btn.insertBefore(c,btn.firstChild);btn.classList.add('metal-pret');taille();
  btn.addEventListener('pointerenter',function(e){if(e.pointerType!=='touch')etat(true)});
@@ -42,5 +42,7 @@ function poser(btn){
  if(calme)return;
  new IntersectionObserver(function(e){vu=e[0].isIntersecting;if(vu&&!id){avant=performance.now();id=requestAnimationFrame(pas)}}).observe(btn);
 }
-document.querySelectorAll('.btn--metal').forEach(poser);
+function lancer(){document.querySelectorAll('.btn--metal').forEach(poser)}
+function repos(){'requestIdleCallback' in window?requestIdleCallback(lancer,{timeout:2500}):setTimeout(lancer,400)}
+if(document.readyState==='complete')repos();else addEventListener('load',repos);
 })();

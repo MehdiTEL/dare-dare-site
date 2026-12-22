@@ -90,6 +90,16 @@
       "source": "/blog/en",
       "destination": "/blog/en/",
       "permanent": true
+    },
+    {
+      "source": "/realisations/index.html",
+      "destination": "/realisations/",
+      "permanent": true
+    },
+    {
+      "source": "/realisations/en/index.html",
+      "destination": "/realisations/en/",
+      "permanent": true
     }
   ]
 }
