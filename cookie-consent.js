@@ -1,27 +1,28 @@
 /* COOKIE CONSENT · Agence Dare-Dare
-   Rien de tiers n'est chargé avant le choix du visiteur : Google Tag Manager, Google Ads (gtag.js) et le lecteur
-   Pinterest ne s'ajoutent à la page qu'après accord, finalité par finalité (mesure d'audience, publicité, Pinterest).
+   Rien de tiers n'est chargé avant le choix du visiteur : Google Tag Manager, Microsoft Clarity, Google Ads (gtag.js) et le
+   lecteur Pinterest ne s'ajoutent à la page qu'après accord, finalité par finalité (mesure d'audience, publicité, Pinterest).
    « Refuser » est aussi simple qu'« Accepter ». Le choix est gardé 13 mois s'il contient un accord, 6 mois s'il est
    un refus (recommandations CNIL), puis le bandeau revient. « Gérer les cookies » (pied de page) rouvre le choix.
-   Stockage : localStorage 'dd-cookie-consent' = {"v":2,"t":horodatage,"a":audience,"ads":publicité,"pin":Pinterest}. */
+   Stockage : localStorage 'dd-cookie-consent' = {"v":3,"t":horodatage,"a":audience,"ads":publicité,"pin":Pinterest}.
+   v3 (22/12/2026) : Microsoft Clarity rejoint la mesure d'audience ; un accord donné avant est redemandé. */
 (function () {
   var KEY = 'dd-cookie-consent';
-  var GTM = 'GTM-T9L5BNM4', AW = 'AW-18516847281';
+  var GTM = 'GTM-T9L5BNM4', AW = 'AW-18516847281', CLARITY = 'zx8r8th0st';
   var DAY = 864e5, KEEP_YES = 395 * DAY, KEEP_NO = 182 * DAY;
 
   var en = document.documentElement.lang === 'en';
   var policy = en ? '/en/cookie-policy.html' : '/politique-cookies.html';
   var t = en ? {
-    txt: 'A cookie? We dare to ask. With your yes, we measure our audience and our Google ads, and show Pinterest images. Nothing is loaded without your choice.',
+    txt: 'A cookie? We dare to ask. With your yes, we measure our audience, see how our pages are used, measure our Google ads and show Pinterest images. Nothing is loaded without your choice.',
     more: 'Cookie policy', yes: 'Accept', no: 'Refuse', custom: 'Customise', save: 'Save my choices', label: 'Cookie consent',
-    a: 'Audience measurement (Google Analytics, via Google Tag Manager)',
+    a: 'Audience measurement (Google Analytics) and page usage: clicks, scrolling, visit replays (Microsoft Clarity)',
     ads: 'Advertising measurement and remarketing (Google Ads)',
     pin: 'Pinterest images (Pinterest player, may set Pinterest cookies)',
     manage: 'Manage cookies', pinPh: 'Image hosted on Pinterest', pinBtn: 'Show Pinterest images'
   } : {
-    txt: 'Un cookie ? On ose demander. Avec votre accord, nous mesurons notre audience et nos publicités Google, et affichons les images Pinterest. Rien n\'est chargé sans votre choix.',
+    txt: 'Un cookie ? On ose demander. Avec votre accord, nous mesurons l\'audience, l\'usage de nos pages et nos publicités Google, et affichons les images Pinterest. Rien n\'est chargé sans votre choix.',
     more: 'Politique cookies', yes: 'Accepter', no: 'Refuser', custom: 'Personnaliser', save: 'Enregistrer mes choix', label: 'Consentement aux cookies',
-    a: 'Mesure d\'audience (Google Analytics, via Google Tag Manager)',
+    a: 'Mesure d\'audience (Google Analytics) et usage des pages : clics, défilement, relecture des visites (Microsoft Clarity)',
     ads: 'Mesure des publicités et remarketing (Google Ads)',
     pin: 'Images Pinterest (lecteur Pinterest, peut déposer des cookies Pinterest)',
     manage: 'Gérer les cookies', pinPh: 'Image hébergée sur Pinterest', pinBtn: 'Afficher les images Pinterest'
@@ -32,18 +33,20 @@
     try { raw = localStorage.getItem(KEY); } catch (e) { return null; }
     if (!raw) return null;
     // Anciens choix (avant le 27/10/2026) : convertis une fois, avec la date du jour
-    if (raw === 'all') return write({ a: true, ads: true, pin: true });
+    if (raw === 'all') return null;
     if (raw === 'refused') return write({ a: false, ads: false, pin: false });
     var c;
     try { c = JSON.parse(raw); } catch (e) { return null; }
-    if (!c || c.v !== 2 || typeof c.t !== 'number') return null;
+    if (!c || (c.v !== 2 && c.v !== 3) || typeof c.t !== 'number') return null;
+    // Accord donné avant Microsoft Clarity : on redemande. Un refus de la mesure d'audience reste valable.
+    if (c.v === 2 && c.a) return null;
     var keep = (c.a || c.ads || c.pin) ? KEEP_YES : KEEP_NO;
     if (Date.now() - c.t > keep) return null;
     return c;
   }
 
   function write(c) {
-    c = { v: 2, t: Date.now(), a: !!c.a, ads: !!c.ads, pin: !!c.pin };
+    c = { v: 3, t: Date.now(), a: !!c.a, ads: !!c.ads, pin: !!c.pin };
     try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {}
     return c;
   }
@@ -65,6 +68,11 @@
         ad_personalization: c.ads ? 'granted' : 'denied'
       });
     }
+    // Avant Tag Manager, dont le conteneur porte aussi une balise Clarity : une seule instance par page, et aucune sans accord
+    if (!loaded.clarity) {
+      if (c.a) loadClarity();
+      else if (!window.clarity) { window.clarity = function () {}; window.clarity.v = 'off'; }
+    }
     if ((c.a || c.ads) && !loaded.gtm) {
       loaded.gtm = true;
       (window.dataLayer = window.dataLayer || []).push({ 'gtm.start': Date.now(), event: 'gtm.js' });
@@ -76,6 +84,17 @@
       addScript('https://www.googletagmanager.com/gtag/js?id=' + AW);
     }
     if (c.pin) loadPinterest();
+  }
+
+  // Microsoft Clarity : zones chaudes, défilement et relecture des visites. Formulaires masqués, usage publicitaire refusé.
+  function loadClarity() {
+    loaded.clarity = true;
+    var forms = document.querySelectorAll('form');
+    for (var i = 0; i < forms.length; i++) forms[i].setAttribute('data-clarity-mask', 'true');
+    if (window.clarity && window.clarity.v === 'off') window.clarity = null;
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+    addScript('https://www.clarity.ms/tag/' + CLARITY);
   }
 
   function loadPinterest() {
