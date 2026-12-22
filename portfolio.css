@@ -1,0 +1,42 @@
+/* Portfolio en perspective (accueil et /realisations/) */
+.pf{background:#0A0A0A;color:#fff;padding:clamp(72px,9vh,104px) 0 clamp(56px,8vh,96px);overflow:hidden}
+.pf__h{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:0 clamp(20px,5vw,72px);margin-bottom:clamp(22px,3.4vh,36px)}
+.pf__h .eyebrow{color:rgba(255,255,255,.7)}.pf__h .lnk{color:#fff}
+.pf__s{position:relative;display:flex;gap:16px;overflow-x:auto;height:clamp(300px,46svh,460px);padding:0 clamp(20px,5vw,72px)}
+.pf.on .pf__s{display:block;overflow:visible;padding:0;perspective:1500px;transform-style:preserve-3d;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.pf.on .pf__s.tire{cursor:grabbing}
+.pf .card{flex:0 0 auto;width:auto;height:100%;aspect-ratio:4/5;margin:0;padding:0;border:0;background:#161616;color:inherit;cursor:pointer;display:block;position:relative;overflow:hidden}
+.pf.on .card{position:absolute;left:50%;top:0;margin-left:calc(clamp(300px,46svh,460px)*-.4);will-change:transform;backface-visibility:hidden}
+.pf .card__img{position:absolute;inset:0;aspect-ratio:auto;background:none}
+.pf .card__img img{width:100%;height:100%;object-fit:cover;display:block;transition:none;pointer-events:none}
+.pf .card:hover .card__img img{transform:none}
+.pf .card:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.pf .card__meta{position:absolute;left:0;right:0;bottom:0;margin:0;padding:56px 18px 16px;display:block;background:linear-gradient(transparent,rgba(10,10,10,.78));transition:opacity .3s}
+.pf .card__meta h3,.pf .pf__t{font-size:20px;line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:700;color:#fff}
+.pf .card__meta span{font-size:12px;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.85);text-align:left}
+.pf.on .card::after{content:"";position:absolute;inset:0;background:#0A0A0A;opacity:var(--o,0);pointer-events:none}
+.pf .card__type,.pf .card__plus,.pf .card__fiche{display:none}
+.pf.on .card[aria-current=true] .card__meta{opacity:0}
+.pf__l{display:none}
+.pf.on .pf__l{display:grid;grid-template-columns:1fr auto;gap:18px 40px;align-items:end;width:min(760px,100% - 40px);margin:clamp(20px,3vh,32px) auto 0;min-height:150px}
+.pf__n{font-family:Manrope,sans-serif;font-weight:700;font-size:clamp(28px,3vw,44px);line-height:1.04;letter-spacing:-.035em;margin:0}
+.pf__d{margin:8px 0 0;font-size:14px;color:rgba(255,255,255,.72)}
+.pf__q{margin:10px 0 0;font-size:16px;line-height:1.5;color:rgba(255,255,255,.86);max-width:52ch}
+.pf__v{margin-top:14px;background:none;border:0;border-bottom:1px solid #fff;color:#fff;font:600 14px/1.4 Manrope,sans-serif;padding:8px 0 4px;cursor:pointer;display:inline-block;text-decoration:none}
+.pf__b{display:flex;align-items:center;gap:14px}
+.pf__b button{width:48px;height:48px;display:grid;place-items:center;background:none;border:1px solid rgba(255,255,255,.45);color:#fff;cursor:pointer;transition:background-color .25s,color .25s}
+.pf__b button:hover{background:#fff;color:#0A0A0A}.pf__b button:disabled{opacity:.3;cursor:default}
+.pf__b button:focus-visible,.pf__v:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.pf__b span{min-width:58px;text-align:center;font-size:14px;font-variant-numeric:tabular-nums;color:rgba(255,255,255,.8)}
+.pf__note{font-size:13px;color:rgba(255,255,255,.66);padding:0 clamp(20px,5vw,72px);margin:28px 0 0;text-align:center}
+@media (max-width:768px){.pf__s,.pf.on .pf__s{height:min(96vw,440px)}.pf.on .card{margin-left:calc(min(96vw,440px)*-.4)}.pf.on .pf__l{grid-template-columns:1fr;min-height:270px;align-items:start;align-content:start}.pf__b{justify-content:space-between}}
+.pf .sec-title{font-size:clamp(38px,4.6vw,72px)}
+.idees-head+.pf{padding-top:0}
+@media (max-width:768px){.pf__h{flex-direction:column;align-items:flex-start;gap:12px}}
+/* Flèches de part et d'autre des photos : toujours visibles, jamais sous les boutons flottants */
+.pf{position:relative}.pf.on .pf__l{grid-template-columns:1fr;text-align:center;justify-items:center;min-height:178px}
+.pf__q{margin-left:auto;margin-right:auto;text-wrap:balance}
+.pf__b{display:contents}.pf__b span{order:-1;font-size:13px}
+.pf__b button{position:absolute;z-index:200;top:var(--m,50%);width:56px;height:56px;margin-top:-28px;background:#0A0A0A;border-color:rgba(255,255,255,.55)}
+.pf__b button:first-child{left:clamp(16px,5vw,72px)}.pf__b button:last-child{right:clamp(16px,5vw,72px)}
+@media (max-width:768px){.pf.on .pf__l{justify-items:center}.pf__b button{width:48px;height:48px;margin-top:-24px}.pf__b button:first-child{left:10px}.pf__b button:last-child{right:10px}.pf__note{padding-bottom:20px}}

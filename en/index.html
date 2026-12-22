@@ -543,22 +543,6 @@ a{color:inherit;text-decoration:none}
 .float img{width:100%;height:100%;object-fit:cover}
 
 /* WORK (horizontal) */
-.work{position:relative;height:420vh;background:var(--paper);color:var(--ink)}
-.work__sticky{position:sticky;top:0;height:100svh;overflow:hidden;padding-top:64px;display:flex;flex-direction:column;justify-content:center}
-.work__head{display:flex;justify-content:space-between;align-items:flex-end;padding:0 clamp(20px,5vw,72px);margin-bottom:34px;gap:20px}
-.work__head .eyebrow{color:#6e655f}
-.work__count{font-size:13px;letter-spacing:.14em}
-.work__track{display:flex;gap:28px;padding-left:clamp(20px,5vw,72px);will-change:transform}
-.card{flex:0 0 auto;width:min(34vw,44svh,520px)}
-.card:nth-child(even){margin-top:6svh}
-.card__img{overflow:hidden;aspect-ratio:3/2;background:#ddd}
-.card__img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.card:hover .card__img img{transform:scale(1.06)}
-.card__meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;gap:14px}
-.card__meta h3{font-size:clamp(26px,2.4vw,38px);line-height:1}
-.card__meta span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#6e655f;text-align:right}
-.work__progress{position:absolute;left:clamp(20px,5vw,72px);right:clamp(20px,5vw,72px);bottom:36px;height:1px;background:rgba(10,10,10,.15)}
-.work__progress i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
 
 /* STATS */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
@@ -658,7 +642,6 @@ footer{border-top:1px solid var(--line);padding-block:56px 40px}
 /* accueil allégé (24/10) : lexique et destinations plus compacts */
 .lex{padding-block:clamp(64px,9vh,100px)}.lex__grid{margin-top:32px}.lex__item{padding-block:24px}.lex__word{font-size:clamp(32px,3vw,48px);margin:10px 0}.lex__ex{display:none}
 .dest{height:64svh;min-height:440px}
-@media (min-width:901px){.work{height:260vh}}
 .faq__more>summary{cursor:pointer;list-style:none;margin-top:26px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--paper)}.faq__more>summary::-webkit-details-marker{display:none}.faq__more>summary::after{content:" +"}.faq__more[open]>summary::after{content:" ×"}
 .dest__cr{display:block;margin-top:10px;font-size:10px;letter-spacing:.04em;opacity:.7}.dest__cr a{text-decoration:underline}
 .dest__p--typo{background:var(--rose);color:var(--ink)}.dest__p--typo::after{display:none}.dest__p--typo .eyebrow,.dest__p--typo p{color:var(--ink)}
@@ -810,7 +793,6 @@ details.svc:hover{padding-left:0}
 .card__type{font-size:12px;color:#5f5853;margin-top:6px}
 .card__role{font-size:12px;color:#5f5853;margin-top:6px;max-width:46ch}.card__role b{font-weight:600;margin-right:4px}
 .card__q{font-size:13px;color:#5f5853;margin-top:6px;max-width:44ch;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.work__note{font-size:12px;color:#6e655f;padding:0 clamp(20px,5vw,72px);margin-top:18px}
 .refs{padding:44px clamp(20px,5vw,72px);font-size:15px;color:rgba(255,255,255,.75);max-width:1100px;border-bottom:1px solid var(--line)}
 /* idées */
 .dt a{display:block;overflow:hidden}
@@ -944,14 +926,7 @@ details.svc:hover{padding-left:0}
  .dest{flex-direction:column;height:auto}
  .dest__p{height:62svh;flex:none}
  .dest__t p{max-height:none;opacity:1;margin-top:10px}
- .work{height:auto}
- .work__sticky{position:static;height:auto;padding:90px 0}
- .work__track{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:20px;transform:none!important}
- .work__track{padding-left:20px;scroll-padding-left:20px}
- .card{width:78vw;scroll-snap-align:start}
  .stat b{font-size:clamp(44px,12vw,64px)}
- .card:nth-child(even){margin-top:0}
- .work__progress{display:none}
  .foot{grid-template-columns:1fr 1fr}
  .foot>div:first-child{grid-column:1/-1}
  .float,.cur,.cur__l{display:none}
@@ -1000,6 +975,7 @@ h1,.pghero h1,.hero h1{font-weight:800}
 button,input,select,textarea{font-family:inherit}
 </style>
 <link rel="stylesheet" href="/faq.css?v=20261223">
+<link rel="stylesheet" href="/portfolio.css?v=20261223">
 <style>.work__all{display:inline-block;margin-top:18px;font-size:15px}</style>
 </head>
 <body>
@@ -1080,14 +1056,10 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
  <p class="below">Need advice first? Read <a class="lnk" href="../blog/en/organise-press-trip.html">how to organise a press trip</a>, or visit our <a class="lnk" href="press-trip-agency.html">press trip agency</a> page. For private clients: <a class="lnk" href="wedding-planner.html">weddings and private parties</a>.</p>
 </section>
 
-<section class="work" id="preuves">
- <div class="work__sticky">
-  <div class="work__head">
-   <div><div class="eyebrow" id="nos-realisations">Our team has produced… Our work</div><h2 class="sec-title serif"><span class="lt">Our</span><br><span class="it">work.</span></h2><a class="lnk work__all" href="/realisations/en/">See all our work</a></div>
-   <div class="work__count"><span id="wc">01</span> / 18</div>
-  </div>
-  <div class="work__track" id="track">
-<div class="card" tabindex="0" role="button" data-i="0" data-cur="View" data-pics="omare-ritz-paris-nuit::Flowers and candles in front of the ivory OMARÉ draped wall at the Ritz Paris::82% 50%|omare-ritz-paris-table-nuit::OMARÉ dinner table with white roses, calla lilies and candles|omare-ritz-paris-salon-nuit::Ivory OMARÉ draped wall under the chandelier of a Ritz Paris salon|omare-ritz-paris-collier-nuit::Poster of the OMARÉ necklace on the salon mantelpiece"><div class="card__img"><img src="../photos/omare-ritz-paris-nuit.webp?v=2" srcset="../photos/w800/omare-ritz-paris-nuit.webp?v=2 800w, ../photos/omare-ritz-paris-nuit.webp?v=2 1600w" sizes="(max-width: 768px) 100vw, 50vw" alt="Flowers and candles in front of the ivory OMARÉ draped wall at the Ritz Paris" loading="lazy" width="1600" height="1065"></div><div class="card__meta"><h3 class="serif">OMARÉ</h3><span>Ritz Paris</span></div><p class="card__type">Launch evening · High jewellery</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Ritz Paris · <b>15 guests</b></p><p class="card__q2">Fifteen guests, a salon at the Ritz and a young high jewellery house making its entrance.</p><p class="card__r2"><b>Our role</b> Decor, jewellery display, lighting, music, installation</p><div class="card__fiche"><h4>The brief</h4><p>OMARÉ presented its first collection at the Ritz Paris on 17 December 2026. The salon already had its gilding, tapestries and chandeliers. The house needed a place of its own there, with a calm, ivory decor carrying its name.</p><h4>What we did</h4><ul><li>A 3-metre ivory draped wall with the logo of the house in matt black</li><li>Four ivory plinths with the OMARÉ logo, lit for the jewellery</li><li>Small spotlights for the pieces shown on the dinner table</li><li>The necklace poster, placed on the mantelpiece</li><li>An interview microphone with a logo cube made for the evening</li><li>A solo saxophonist</li></ul><h4>In their words</h4><blockquote><p lang="en">“I wanted to thank you once again, from the bottom of my heart, for your fantastic work and your support.”</p><cite>Omar, founder of OMARÉ</cite></blockquote><p><a href="../realisations/en/jewellery-launch-ritz-paris-omare.html">Read the full project</a></p></div></div></div>
+<section class="pf" id="preuves" aria-label="Our work">
+ <div class="pf__h"><div><div class="eyebrow" id="nos-realisations">Our team has produced… Our work</div><h2 class="sec-title serif"><span class="lt">Our</span><br><span class="it">work.</span></h2></div><a class="lnk work__all" href="/realisations/en/">See all our work</a></div>
+ <div class="pf__s" id="track">
+<div class="card" tabindex="0" role="button" data-i="0" data-cur="View" data-pics="omare-ritz-paris-nuit::Flowers and candles in front of the ivory OMARÉ draped wall at the Ritz Paris::82% 50%|omare-ritz-paris-table-nuit::OMARÉ dinner table with white roses, calla lilies and candles|omare-ritz-paris-salon-nuit::Ivory OMARÉ draped wall under the chandelier of a Ritz Paris salon|omare-ritz-paris-collier-nuit::Poster of the OMARÉ necklace on the salon mantelpiece"><div class="card__img"><img src="../photos/omare-ritz-paris-nuit.webp?v=2" srcset="../photos/w800/omare-ritz-paris-nuit.webp?v=2 800w, ../photos/omare-ritz-paris-nuit.webp?v=2 1600w" sizes="(max-width: 768px) 100vw, 50vw" alt="Flowers and candles in front of the ivory OMARÉ draped wall at the Ritz Paris" loading="lazy" width="1600" height="1065" style="object-position:88% 50%"></div><div class="card__meta"><h3 class="serif">OMARÉ</h3><span>Ritz Paris</span></div><p class="card__type">Launch evening · High jewellery</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Ritz Paris · <b>15 guests</b></p><p class="card__q2">Fifteen guests, a salon at the Ritz and a young high jewellery house making its entrance.</p><p class="card__r2"><b>Our role</b> Decor, jewellery display, lighting, music, installation</p><div class="card__fiche"><h4>The brief</h4><p>OMARÉ presented its first collection at the Ritz Paris on 17 December 2026. The salon already had its gilding, tapestries and chandeliers. The house needed a place of its own there, with a calm, ivory decor carrying its name.</p><h4>What we did</h4><ul><li>A 3-metre ivory draped wall with the logo of the house in matt black</li><li>Four ivory plinths with the OMARÉ logo, lit for the jewellery</li><li>Small spotlights for the pieces shown on the dinner table</li><li>The necklace poster, placed on the mantelpiece</li><li>An interview microphone with a logo cube made for the evening</li><li>A solo saxophonist</li></ul><h4>In their words</h4><blockquote><p lang="en">“I wanted to thank you once again, from the bottom of my heart, for your fantastic work and your support.”</p><cite>Omar, founder of OMARÉ</cite></blockquote><p><a href="../realisations/en/jewellery-launch-ritz-paris-omare.html">Read the full project</a></p></div></div></div>
 <div class="card" tabindex="0" role="button" data-i="1" data-cur="View" data-pics="humble-laboratoire-sauna-nuit::Humble+, sauna photobooth, white lab coats and logo projected on the floor|humble-laboratoire-labo-nuit::Le Labo by Humble+ under UV light, glassware and test tubes|humble-laboratoire-bouchees-nuit::Canapés served in Petri dishes on a test tube rack|humble-laboratoire-produits-nuit::Humble+ products styled with pipettes and a molecule|humble-laboratoire-confessionnal-nuit::Sign and velvet curtain of Le Confessionnal|humble-laboratoire-sacs-nuit::Humble+ gift bags lined up on the counter"><div class="card__img"><img src="../photos/humble-laboratoire-sauna-nuit.webp" srcset="../photos/w800/humble-laboratoire-sauna-nuit.webp 800w, ../photos/humble-laboratoire-sauna-nuit.webp 1304w" sizes="(max-width: 768px) 100vw, 50vw" alt="Humble+, sauna photobooth, white lab coats and logo projected on the floor" loading="lazy" width="1304" height="1600"></div><div class="card__meta"><h3 class="serif">Humble+</h3><span>Flagship, Bordeaux</span></div><p class="card__type">Store opening · Press &amp; influence</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Humble+ flagship, Bordeaux · <b>Press and content creators</b></p><p class="card__q2">For the opening of its first flagship, the store became a laboratory.</p><p class="card__r2"><b>Our role</b> Concept, scenography, signage, activities, production of the evening</p><div class="card__fiche"><h4>The brief</h4><p>Humble+ was opening its first flagship in Bordeaux and wanted an evening people would talk about, with press and content creators. The science behind the brand is invisible to the naked eye. We turned it into the decor: Le Laboratoire, from the invitation box to the gift bag.</p><h4>What we did</h4><ul><li>Le Labo in the basement: lab bench, test tubes, microscope and UV light</li><li>A photobooth set up in front of the store sauna, with a print for every guest</li><li>Le Confessionnal, a video testimonial behind a velvet curtain</li><li>Canapés served in Petri dishes, on test tube racks</li><li>The invitation boxes, the signage and the logo projected on the floor</li><li>A DJ set in the store</li></ul><p><a href="../realisations/en/flagship-opening-bordeaux-humble-plus.html">Read the full project</a></p></div></div></div>
 <div class="card" tabindex="0" role="button" data-i="2" data-cur="View"><div class="card__img"><img src="../photos/moet-chandon.webp" srcset="../photos/w800/moet-chandon.webp 800w, ../photos/moet-chandon.webp 900w" sizes="(max-width: 768px) 100vw, 50vw" alt="Moët &amp; Chandon, projection mapping at the Palais Brongniart" loading="lazy" width="900" height="1600"></div><div class="card__meta"><h3 class="serif">Moët &amp; Chandon</h3><span>Palais Brongniart, Paris</span></div><p class="card__type">Brand evening · Projection mapping</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Palais Brongniart, Paris · <b>Projection mapping</b></p><p class="card__q2">A monumental projection mapping in one of the most beautiful venues in Paris, where the brand turns into light.</p><p class="card__r2"><b>Our role</b> Project lead: technical production, set design down to the detail, venue management</p></div></div>
 <div class="card" tabindex="0" role="button" data-i="3" data-cur="View"><div class="card__img"><img src="../photos/dior-4.webp" srcset="../photos/w800/dior-4.webp 800w, ../photos/dior-4.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Dior, golden floral scenography" loading="lazy" width="1200" height="1600"></div><div class="card__meta"><h3 class="serif">Dior</h3><span>Paris</span></div><p class="card__type">Brand activation · Set design</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Paris · <b>Press &amp; VIP</b></p><p class="card__q2">The House's dreamlike world, translated into a golden floral installation where every detail is a signature.</p><p class="card__r2"><b>Our role</b> Set design, on-site logistics, haute couture standards held from start to finish</p></div></div>
@@ -1105,10 +1077,9 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
 <div class="card" tabindex="0" role="button" data-i="15" data-cur="View"><div class="card__img"><img src="../photos/paris-blockchain-week-moulin-rouge.webp" srcset="../photos/w800/paris-blockchain-week-moulin-rouge.webp 800w, ../photos/paris-blockchain-week-moulin-rouge.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Paris Blockchain Week, evening at the Moulin Rouge" loading="lazy" width="1200" height="1600"></div><div class="card__meta"><h3 class="serif">Paris Blockchain Week</h3><span>Moulin Rouge, Paris</span></div><p class="card__type">Private evening · Iconic venue</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Moulin Rouge, Paris · <b>Exclusive VIP</b></p><p class="card__q2">The Moulin Rouge privatised for one night: the French Touch at its most spectacular.</p><p class="card__r2"><b>Our role</b> A legendary venue, its security constraints, the evening's production</p></div></div>
 <div class="card" tabindex="0" role="button" data-i="16" data-cur="View"><div class="card__img"><img src="../photos/loge-accor-arena-maybelline-nyx.webp" srcset="../photos/w800/loge-accor-arena-maybelline-nyx.webp 800w, ../photos/loge-accor-arena-maybelline-nyx.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Maybelline NYX, VIP box at the Accor Arena" loading="lazy" width="1200" height="1600"></div><div class="card__meta"><h3 class="serif">Maybelline / NYX</h3><span>Accor Arena, Paris</span></div><p class="card__type">Beauty activation · VIP box</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Accor Arena, Paris · <b>VIP guests</b></p><p class="card__q2">A box transformed into a beauty world, where make-up meets live entertainment.</p><p class="card__r2"><b>Our role</b> Box set design, beauty world, VIP welcome</p></div></div>
 <div class="card" tabindex="0" role="button" data-i="17" data-cur="View"><div class="card__img"><img src="../photos/w800/bottega-veneta-venise.webp" sizes="(max-width: 768px) 100vw, 50vw" alt="Bottega Veneta, MICE retreat in Venice" loading="lazy" width="800" height="1200"></div><div class="card__meta"><h3 class="serif">Bottega Veneta</h3><span>Venice, Italy</span></div><p class="card__type">MICE retreat · Ultra-private format</p><span class="card__plus">View the project</span><div class="card__more"><p class="card__m2">Venice, Italy · <b>3 days · Exclusive VIP</b></p><p class="card__q2">Three days in Venice for one of the most demanding houses in the world. Every venue, transfer and meal designed as a brand statement.</p><p class="card__r2"><b>Our role</b> Retreat run from start to finish: multi-day logistics, private venues, team on site, VIP welcome</p></div></div>
-  </div>
-  <p class="work__note">Projects delivered in-house and as freelance.</p>
-  <div class="work__progress"><i id="wp"></i></div>
  </div>
+ <div class="pf__l"><div aria-live="polite"><p class="pf__n"></p><p class="pf__d"></p><p class="pf__q"></p><button type="button" class="pf__v">View the project</button></div><div class="pf__b"><button type="button" aria-label="Previous project"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><span></span><button type="button" aria-label="Next project"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+ <p class="pf__note">Projects delivered in-house and as freelance.</p>
 </section>
 <dialog class="rea-dlg" id="rea-dlg" aria-label="Project"><button class="rea-dlg__x" type="button" data-x>Close</button><div class="rea-dlg__in"><div class="rea-dlg__v"><img class="rea-dlg__img" alt=""><div class="rea-dlg__th" role="group" aria-label="Project photos"></div></div><div class="rea-dlg__t"><p class="rea-dlg__type"></p><h3></h3><p class="rea-dlg__q"></p><p class="rea-dlg__m"></p><p class="rea-dlg__r"></p><div class="rea-dlg__f"></div><div class="rea-dlg__nav"><button type="button" data-p>← Previous</button><button type="button" data-nx>Next →</button></div></div></div></dialog>
 <p class="refs">For Samsung, Chanel, Dior, Bottega Veneta, Balenciaga, Hermès, Longchamp, Mugler, Moët &amp; Chandon, Deloitte, Pernod Ricard, BNP, Maybelline and Paris Blockchain Week. At the Ritz Paris, the Louvre Pyramid, the Moulin Rouge and Fnac Live.</p>
@@ -1244,6 +1215,7 @@ function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria
 b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
+<script src="/portfolio.js?v=20261223" defer></script>
 <script src="../metal.js?v=20261223" defer></script>
 <script src="../devis.js?v=20261211" defer></script>
 <script src="/track.js?v=20261211" defer></script>
@@ -1310,7 +1282,7 @@ f.addEventListener('submit',function(e){e.preventDefault();show(inp.value)});
 document.querySelectorAll('.defi__sugg button').forEach(function(b){b.addEventListener('click',function(){inp.value=b.textContent;show(b.textContent)})});
 })();
 
-(function(){var d=document.getElementById('rea-dlg'),cs=[].slice.call(document.querySelectorAll('.work .card'));if(!d||!cs.length)return;var k=0;
+(function(){var d=document.getElementById('rea-dlg'),cs=[].slice.call(document.querySelectorAll('.pf .card'));if(!d||!cs.length)return;var k=0;
 function q(c,s){var e=c.querySelector(s);return e?e.innerHTML:''}
 function show(i){k=(i+cs.length)%cs.length;var c=cs[k],im=c.querySelector('img');var di=d.querySelector('.rea-dlg__img');di.src=im.currentSrc||im.src;di.alt=im.alt;
 d.querySelector('h3').innerHTML=q(c,'h3');d.querySelector('.rea-dlg__type').innerHTML=q(c,'.card__type');d.querySelector('.rea-dlg__q').innerHTML=q(c,'.card__q2');d.querySelector('.rea-dlg__m').innerHTML=q(c,'.card__m2');d.querySelector('.rea-dlg__r').innerHTML=q(c,'.card__r2');
