@@ -18,14 +18,14 @@
     a: 'Audience measurement (Google Analytics) and page usage: clicks, scrolling, visit replays (Microsoft Clarity)',
     ads: 'Advertising measurement and remarketing (Google Ads)',
     pin: 'Pinterest images (Pinterest player, may set Pinterest cookies)',
-    manage: 'Manage cookies', pinPh: 'Image hosted on Pinterest', pinBtn: 'Show Pinterest images', pinOne: 'Show the image'
+    manage: 'Manage cookies', pinPh: 'Image hosted on Pinterest', pinBtn: 'Show Pinterest images', pinOne: 'Show the image', pinMot: 'See the Pinterest photo'
   } : {
     txt: 'Un cookie\u00a0? On ose demander. Avec votre accord\u00a0: mesure d\'audience et d\'usage, publicité Google, images Pinterest. Rien sans votre choix.',
     more: 'Politique cookies', yes: 'Accepter', no: 'Refuser', custom: 'Personnaliser', save: 'Enregistrer mes choix', label: 'Consentement aux cookies',
     a: 'Mesure d\'audience (Google Analytics) et usage des pages : clics, défilement, relecture des visites (Microsoft Clarity)',
     ads: 'Mesure des publicités et remarketing (Google Ads)',
     pin: 'Images Pinterest (lecteur Pinterest, peut déposer des cookies Pinterest)',
-    manage: 'Gérer les cookies', pinPh: 'Image hébergée sur Pinterest', pinBtn: 'Afficher les images Pinterest', pinOne: "Afficher l'image"
+    manage: 'Gérer les cookies', pinPh: 'Image hébergée sur Pinterest', pinBtn: 'Afficher les images Pinterest', pinOne: "Afficher l'image", pinMot: 'Voir la photo Pinterest'
   };
 
   function read() {
@@ -129,6 +129,10 @@
     + '.dd-pin-ph button{margin-top:8px;background:#0A0A0A;color:#fff;border:1px solid #fff;font:inherit;font-weight:700;'
     + 'font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:10px 14px;min-height:44px;cursor:pointer;}'
     + '.dd-pin-ph button:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px;}'
+    + '.dd-pin-ph.dd-pin-mot{container-type:inline-size;position:relative;justify-content:space-between;aspect-ratio:3/2;min-height:0;padding:0;border:0;background:#0A0A0A;color:#fff;overflow:hidden;}'
+    + '.dd-pin-mot strong{display:block;padding:7cqw 7cqw 0;font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:28px;font-size:var(--t,20cqw);line-height:.95;letter-spacing:-.045em;text-transform:uppercase;}'
+    + '.dd-pin-ph.dd-pin-mot button{margin:0;padding:0 0 0 7cqw;min-height:44px;width:100%;text-align:left;background:transparent;color:inherit;border:0;font-size:11px;font-weight:600;letter-spacing:.02em;text-transform:none;text-decoration:underline;text-underline-offset:4px;}'
+    + '.dd-pin-ph.dd-pin-mot--inv{background:#fff;color:#0A0A0A;}.dd-pin-ph.dd-pin-mot button:focus-visible{outline:2px solid currentColor;outline-offset:-4px;}'
     + '.dd-cookie-manage{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;}';
 
   var bar = null;
@@ -192,6 +196,53 @@
     setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 550);
   }
 
+  /* Couvertures typographiques : le décor de l'idée, en grand, à la place d'une image Pinterest non encore acceptée.
+     Clé : nom de l'article vers lequel mène la vignette (ou article ouvert). Une barre oblique sépare les lignes. */
+  var MOTS = {
+    'lancement-mode-laverie': 'Laverie', 'fashion-launch-launderette': 'Launderette',
+    'lancement-champagne-epicerie-de-nuit': 'Épicerie/de nuit', 'champagne-launch-corner-shop': 'Corner/shop',
+    'lancement-joaillerie-boulangerie': 'Boulangerie', 'jewellery-launch-bakery': 'Bakery',
+    'lancement-lunettes-station-service': 'Station/service', 'sunglasses-launch-petrol-station': 'Petrol/station',
+    'lancement-sport-club-de-tennis': 'Tennis/club', 'sports-launch-tennis-club': 'Tennis/club',
+    'lancement-food-kiosque-a-journaux': 'Kiosque', 'food-launch-newsstand': 'Newsstand',
+    'lancement-cosmetique-fruits-legumes': 'Fruits &/légumes', 'cosmetics-launch-fruit-veg': 'Fruit/& veg',
+    'lancement-skincare-hammam': 'Hammam', 'skincare-launch-hammam': 'Hammam',
+    'lancement-cafe-cabine-telephonique': 'Allô\u00a0?', 'coffee-launch-phone-booth': 'Hello?',
+    'lancement-bougies-videoclub': 'Vidéo/club', 'candle-launch-video-store': 'Video/store',
+    'lancement-beaute-salon-annees-60': 'Salon/60', 'beauty-launch-60s-salon': '60s/salon',
+    'lancement-chaussures-cordonnier': 'Cordonnier', 'shoe-launch-cobbler': 'Cobbler',
+    'lancement-parfum-bar-cocktails': 'Bar à/cocktails', 'perfume-launch-cocktail-bar': 'Cocktail/bar',
+    'lancement-mode-bowling': 'Bowling', 'fashion-launch-bowling-alley': 'Bowling',
+    'lancement-wellness-pas-zen-club': 'Pas/zen', 'wellness-launch-pas-zen-club': 'Can\u2019t/meditate',
+    'plage-privee-cannes-evenement-marque': 'Plage/privée', 'private-beach-cannes-brand-event': 'Private/beach',
+    'lieux-a-privatiser-cannes': 'Cannes', 'cannes-venues-to-hire': 'Cannes',
+    'soiree-fin-d-annee-entreprise-paris': 'Fin/d\u2019année', 'year-end-corporate-party-paris': 'Year/end',
+    'evenement-riad-marrakech': 'Riad', 'riad-event-marrakech': 'Riad',
+    'privatiser-rooftop-paris': 'Rooftop', 'rooftop-paris-event': 'Rooftop',
+    'soiree-entreprise-instagrammable': 'À poster', 'corporate-party-instagrammable': 'Post/this',
+    'budget-soiree-entreprise-paris': 'Budget', 'corporate-party-budget-paris': 'Budget',
+    'organiser-voyage-presse': 'Voyage/de presse', 'organise-press-trip': 'Press/trip',
+    'evenement-cannes-cote-azur': 'Côte/d\u2019Azur', 'event-cannes-french-riviera': 'Riviera'
+  };
+  function cle(h) { return (h || '').split(/[?#]/)[0].split('/').pop().replace('.html', ''); }
+  function mot(p) {
+    for (var n = p.parentNode, i = 0; n && n !== document.body && i < 4; n = n.parentNode, i++) {
+      if (n.querySelectorAll('a[data-pin-do]').length > 1) break;
+      var l = n.querySelectorAll('a[href*=".html"]');
+      for (var j = 0; j < l.length; j++) if (MOTS[cle(l[j].getAttribute('href'))]) return MOTS[cle(l[j].getAttribute('href'))];
+    }
+    return document.querySelector('.article') ? MOTS[cle(location.pathname)] : null;
+  }
+  function large(x) { // largeur approchée d'un mot en capitales Manrope 800, en cadratins
+    var n = 0;
+    x.toUpperCase().split('').forEach(function (c) { n += /[MW&]/.test(c) ? .92 : /[I'\u2019 .]/.test(c) ? .3 : /[EFLJTSR]/.test(c) ? .6 : .73; });
+    return n;
+  }
+  function clair(p) { // texte clair autour de la vignette = fond sombre
+    var m = getComputedStyle(p.parentNode.parentNode).color.match(/\d+/g) || [0, 0, 0];
+    return (+m[0] + +m[1] + +m[2]) > 382;
+  }
+
   function pinPlaceholders() {
     var pins = document.querySelectorAll('a[data-pin-do]');
     for (var i = 0; i < pins.length; i++) {
@@ -208,6 +259,20 @@
       // Un encadré par image : sa description, puis le bouton. Le lien d'origine revient à l'accord, pour que Pinterest le remplace
       ph.innerHTML = '<span></span><small>' + t.pinPh + '</small><button type="button">' + (i ? t.pinOne : t.pinBtn) + '</button>';
       ph.firstChild.textContent = p.textContent.trim();
+      var m = mot(p);
+      if (m) {
+        var lignes = m.split('/'), max = Math.max.apply(null, lignes.map(large));
+        ph.className = 'dd-pin-ph dd-pin-mot' + (clair(p) ? ' dd-pin-mot--inv' : '');
+        ph.innerHTML = '<strong aria-hidden="true"></strong><button type="button">' + t.pinMot + '</button>';
+        lignes.forEach(function (x, k) { if (k) ph.firstChild.appendChild(document.createElement('br')); ph.firstChild.appendChild(document.createTextNode(x)); });
+        ph.style.setProperty('--t', Math.min(24, 84 / max, 36 / lignes.length).toFixed(1) + 'cqw');
+        // Le crédit photo revient avec la photo
+        var boite = p.closest('.blog-card__pin, figure, article, .card, .lp-card') || p.parentNode.parentNode;
+        boite.querySelectorAll('.blog-card__credit, .cap').forEach(function (cr) { if (/Pinterest/.test(cr.textContent) && boite.querySelectorAll('a[data-pin-do]').length === 1) { cr.style.display = 'none'; cr.setAttribute('data-dd-pin-off', '1'); } });
+        var leg = (p.closest('.article__pin') || p).nextElementSibling;
+        if (leg && leg.classList.contains('article__img-caption') && /Pinterest/.test(leg.textContent)) { leg.style.display = 'none'; leg.setAttribute('data-dd-pin-off', '1'); }
+        ph.lastChild.setAttribute('aria-label', t.pinMot + ' : ' + p.textContent.trim());
+      }
       p.style.display = 'none'; p.setAttribute('data-dd-pin-off', '1');
       p.parentNode.insertBefore(ph, p.nextSibling);
     }
