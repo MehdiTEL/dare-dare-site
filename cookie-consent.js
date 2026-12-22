@@ -18,14 +18,14 @@
     a: 'Audience measurement (Google Analytics) and page usage: clicks, scrolling, visit replays (Microsoft Clarity)',
     ads: 'Advertising measurement and remarketing (Google Ads)',
     pin: 'Pinterest images (Pinterest player, may set Pinterest cookies)',
-    manage: 'Manage cookies', pinPh: 'Image hosted on Pinterest', pinBtn: 'Show Pinterest images'
+    manage: 'Manage cookies', pinPh: 'Image hosted on Pinterest', pinBtn: 'Show Pinterest images', pinOne: 'Show the image'
   } : {
     txt: 'Un cookie\u00a0? On ose demander. Avec votre accord\u00a0: mesure d\'audience et d\'usage, publicité Google, images Pinterest. Rien sans votre choix.',
     more: 'Politique cookies', yes: 'Accepter', no: 'Refuser', custom: 'Personnaliser', save: 'Enregistrer mes choix', label: 'Consentement aux cookies',
     a: 'Mesure d\'audience (Google Analytics) et usage des pages : clics, défilement, relecture des visites (Microsoft Clarity)',
     ads: 'Mesure des publicités et remarketing (Google Ads)',
     pin: 'Images Pinterest (lecteur Pinterest, peut déposer des cookies Pinterest)',
-    manage: 'Gérer les cookies', pinPh: 'Image hébergée sur Pinterest', pinBtn: 'Afficher les images Pinterest'
+    manage: 'Gérer les cookies', pinPh: 'Image hébergée sur Pinterest', pinBtn: 'Afficher les images Pinterest', pinOne: "Afficher l'image"
   };
 
   function read() {
@@ -111,6 +111,7 @@
     + "font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;"
     + 'transform:translateY(160%);opacity:0;transition:transform .55s cubic-bezier(.16,1,.3,1),opacity .4s ease;}'
     + '.dd-cookie.dd-show{transform:translateY(0);opacity:1;}'
+    + '@media(min-width:1000px){.dd-cookie{left:auto;right:24px;margin:0;width:560px;}}'
     + '.dd-cookie__txt{font-size:13px;line-height:1.55;flex:1 1 300px;color:#E6E6E6;margin:0;}'
     + '.dd-cookie__txt a{color:#fff;text-decoration:underline;text-underline-offset:2px;}'
     + '.dd-cookie__btns{display:flex;gap:8px;flex:0 0 auto;flex-wrap:wrap;}'
@@ -124,9 +125,9 @@
     + '.dd-cookie__opts input{margin-top:3px;width:16px;height:16px;accent-color:#fff;flex:0 0 auto;}'
     + '@media(max-width:520px){.dd-cookie{flex-direction:column;align-items:stretch;left:10px;right:10px;bottom:10px;padding:12px 14px;gap:10px;}'
     + '.dd-cookie__txt{flex:0 0 auto;font-size:12.5px;}.dd-cookie__btns{width:100%;}.dd-cookie__btns{flex-wrap:nowrap;gap:6px;}.dd-cookie__btn{flex:1 1 auto;min-height:44px;padding:0 6px;font-size:11px;letter-spacing:.03em;white-space:nowrap;}}'
-    + '.dd-pin-ph{display:block;border:1px solid currentColor;padding:14px 16px;margin:8px 0;font-size:13px;line-height:1.5;}'
-    + '.dd-pin-ph button{margin-top:8px;background:#0A0A0A;color:#fff;border:1px solid #0A0A0A;font:inherit;font-weight:700;'
-    + 'font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:10px 14px;cursor:pointer;}'
+    + '.dd-pin-ph{display:flex;flex-direction:column;align-items:flex-start;box-sizing:border-box;width:100%;border:1px solid currentColor;padding:16px;margin:0;font-size:14px;line-height:1.45;text-align:left;}.dd-pin-ph small{font-size:12px;opacity:.7;margin-top:6px;}'
+    + '.dd-pin-ph button{margin-top:8px;background:#0A0A0A;color:#fff;border:1px solid #fff;font:inherit;font-weight:700;'
+    + 'font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:10px 14px;min-height:44px;cursor:pointer;}'
     + '.dd-pin-ph button:focus-visible{outline:2px solid #0A0A0A;outline-offset:3px;}'
     + '.dd-cookie-manage{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;}';
 
@@ -197,14 +198,24 @@
       var p = pins[i];
       var ph = document.createElement('span');
       ph.className = 'dd-pin-ph';
-      // Le lien de l'épingle (avec sa description) reste visible ; on ajoute dessous le choix d'afficher l'image
-      ph.innerHTML = t.pinPh + '.<br><button type="button">' + t.pinBtn + '</button>';
+      // Article : une seule invitation par page, les autres images restent masquées jusqu'à l'accord
+      if (i && document.querySelector('.article')) {
+        var fig = p.closest('.article__pin') || p.parentNode, cap = fig.nextElementSibling;
+        fig.style.display = 'none'; fig.setAttribute('data-dd-pin-off', '1');
+        if (cap && cap.classList.contains('article__img-caption')) { cap.style.display = 'none'; cap.setAttribute('data-dd-pin-off', '1'); }
+        continue;
+      }
+      // Un encadré par image : sa description, puis le bouton. Le lien d'origine revient à l'accord, pour que Pinterest le remplace
+      ph.innerHTML = '<span></span><small>' + t.pinPh + '</small><button type="button">' + (i ? t.pinOne : t.pinBtn) + '</button>';
+      ph.firstChild.textContent = p.textContent.trim();
+      p.style.display = 'none'; p.setAttribute('data-dd-pin-off', '1');
       p.parentNode.insertBefore(ph, p.nextSibling);
     }
     document.addEventListener('click', function (e) {
       if (!e.target.closest('.dd-pin-ph button')) return;
       var c = read() || { a: false, ads: false, pin: false };
       c.pin = true;
+      document.querySelectorAll('[data-dd-pin-off]').forEach(function (f) { f.style.display = ''; });
       apply(write(c));
     });
   }

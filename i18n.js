@@ -136,7 +136,7 @@ const translations = {
   "idees.title": { fr: "Idées et conseils", en: "Ideas and tips" },
   "idees.all": { fr: "Tous les articles du blog", en: "All blog articles" },
   "contact.title":         { fr: "Demander un devis",  en: "Get a Quote" },
-  "contact.subtitle":      { fr: "Un projet en tête ? Écrivez-nous, on vous répond vite. Dare-dare.", en: "A project in mind? Drop us a line — we reply fast. Dare-dare." },
+  "contact.subtitle":      { fr: "Racontez-nous votre événement. Nous répondons sous 24 h.", en: "Tell us about your event. We reply within 24 hours." },
   "contact.whatsapp":      { fr: "Discuter sur WhatsApp", en: "Chat on WhatsApp" },
   "contact.email":         { fr: "Nous écrire par mail", en: "Email us" },
   "contact.badge24h":      { fr: "Réponse sous 24h", en: "Reply within 24h" },

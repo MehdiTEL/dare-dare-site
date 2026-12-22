@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/photos/apple-touch-icon.png">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
-  <link rel="stylesheet" href="/dd-2026.css?v=2026102703">
+  <link rel="stylesheet" href="/dd-2026.css?v=20261224">
   <style>
   .pg__hero{position:relative;min-height:78svh;display:flex;align-items:flex-end;overflow:hidden}
   .pg__hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -142,7 +142,7 @@
 <section class="pg__s"><div class="pg__n">05</div><div><h2 class="pg__h serif">Ce que nous vérifions pour vous</h2><ul><li><b>Le lieu</b> : sécurité, capacité, contraintes d'installation</li><li><b>L'accessibilité</b> pour les personnes à mobilité réduite</li><li><b>Le sans alcool</b> : une carte aussi soignée que l'autre</li><li><b>Les régimes et allergies</b> de vos invités</li><li><b>Les grandes jauges</b> : accueil, vestiaire, circulation</li><li><b>La loi Évin</b> : l'alcool n'est jamais le héros</li></ul></div></section>
 <section class="pg__s"><div class="pg__n">06</div><div><h2 class="pg__h serif">Après l'événement</h2><p>Un bilan : ce qui a marché, les retours des invités, les photos, et ce qu'on améliorerait la prochaine fois.</p></div></section>
 </div>
-<aside class="band wrap" aria-label="Demander un devis"><p class="band__l serif">Un projet en tête&nbsp;?</p><p class="band__s">Réponse sous 24 h. Un appel de 15 minutes suffit pour commencer.</p><div class="band__b"><a class="btn btn--fill" href="/#defi">Lancez-nous le défi</a><a class="btn" href="/#contact">Demander un devis</a><a class="btn" href="https://wa.me/33681969362?text=Bonjour%20Dare-Dare%2C%20j%27ai%20un%20projet%20d%27%C3%A9v%C3%A9nement%2C%20on%20en%20parle%20%3F" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Appel de 15 min</a></div></aside>
+<aside class="band wrap" aria-label="Demander un devis"><p class="band__l serif">Un projet en tête&nbsp;?</p><p class="band__s">Réponse sous 24 h. Un appel de 15 minutes suffit pour commencer.</p><div class="band__b"><a class="btn btn--fill" href="/#contact">Demander un devis</a><a class="btn" href="https://wa.me/33681969362?text=Bonjour%20Dare-Dare%2C%20j%27ai%20un%20projet%20d%27%C3%A9v%C3%A9nement%2C%20on%20en%20parle%20%3F" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">Appel de 15 min</a></div></aside>
 </main>
 <footer class="footer" role="contentinfo">
   <div class="footer__top">
@@ -158,11 +158,11 @@
 </footer>
 <script>
 (function(){var n=document.getElementById('nav');addEventListener('scroll',function(){n.classList.toggle('solid',scrollY>60)},{passive:true});
-var b=document.querySelector('.nav__burger');if(!b)return;function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})})();
+var b=document.querySelector('.nav__burger');if(!b)return;function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})})();
 </script>
-<script src="/devis.js?v=20261223" defer></script>
+<script src="/devis.js?v=20261224" defer></script>
 <script src="/track.js?v=20261211" defer></script>
-<script src="/cookie-consent.js?v=20261223" defer></script>
+<script src="/cookie-consent.js?v=20261224" defer></script>
 </body>
 </html>

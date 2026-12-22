@@ -17,7 +17,7 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="../photos/favicon.svg">
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
-  <link rel="stylesheet" href="../dd-2026.css?v=2026102703">
+  <link rel="stylesheet" href="../dd-2026.css?v=20261224">
   <link rel="stylesheet" href="../dd-base.css?v=20261224">
 </head>
 <body class="pg">
@@ -36,9 +36,9 @@
 <section class="merci">
   <div class="sur">Request received</div>
   <h1><span class="lt">We have</span><br><em>received it.</em></h1>
-  <p class="merci__lead">We'll get back to you dare-dare: a reply within 24 hours.</p>
+  <p class="merci__lead">We are reading your request and will reply within 24 hours, by email or phone. Something to add? <a href="tel:+33681969362">+33 6 81 96 93 62</a> or <a href="https://wa.me/33681969362" target="_blank" rel="noopener">WhatsApp</a>.</p>
   <ul class="merci__links">
-    <li><a href="../blog/en/champagne-launch-corner-shop.html"><span><small>From the Journal</small>The late-night corner shop: a launch, turned around</span><span aria-hidden="true">→</span></a></li>
+    <li><a href="/realisations/en/"><span><small>Already done</small>Our work</span><span aria-hidden="true">→</span></a></li>
     <li><a href="how-we-produce.html"><span><small>Behind the scenes</small>How we produce</span><span aria-hidden="true">→</span></a></li>
   </ul>
   <p class="merci__back">Back to the <a href="./">home page</a>.</p>
@@ -57,8 +57,8 @@
 </footer>
 <script>
 (function(){var b=document.querySelector('.nav__burger');if(!b)return;
-function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
+function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
 <script>
@@ -70,7 +70,7 @@ document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('cl
   if(ok){(window.dataLayer=window.dataLayer||[]).push({event:'dd_devis_merci',merci_from:from||'inconnue',merci_lang:'en'})}
 })();
 </script>
-<script src="../cookie-consent.js?v=20261222" defer></script>
+<script src="../cookie-consent.js?v=20261224" defer></script>
 <script>(function(){var n=document.getElementById('nav');if(!n)return;function u(){n.classList.toggle('solid',scrollY>60)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </body>
 </html>

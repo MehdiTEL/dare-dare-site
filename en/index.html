@@ -825,7 +825,7 @@ details.svc:hover{padding-left:0}
 .devis{max-width:980px}
 .devis__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 28px}
 .devis__field{display:flex;flex-direction:column;gap:8px;min-width:0}
-.devis__field span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.devis__field span{font-size:14px;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.85)}
 .devis__field--full{grid-column:1/-1}
 .devis input,.devis select,.devis textarea{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:var(--paper);font:400 16px Manrope,sans-serif;padding:10px 0;border-radius:0;width:100%;-webkit-appearance:none;appearance:none}
 .devis select{background-image:linear-gradient(45deg,transparent 50%,var(--paper) 50%),linear-gradient(135deg,var(--paper) 50%,transparent 50%);background-position:calc(100% - 12px) 50%,calc(100% - 7px) 50%;background-size:5px 5px;background-repeat:no-repeat}
@@ -859,7 +859,7 @@ details.svc:hover{padding-left:0}
 .devis__submit:disabled{opacity:.6;cursor:progress}
 .devis__submit:disabled::after{content:none}
 .devis__rgpd{display:flex;align-items:flex-start;gap:12px;margin-top:32px;max-width:640px;font-size:13px;line-height:1.5;color:rgba(255,255,255,.8);cursor:pointer}
-.devis .devis__rgpd input{flex:0 0 20px;width:20px;height:20px;margin:0;padding:0;border:1px solid rgba(255,255,255,.6);border-radius:3px;background:transparent;cursor:pointer;display:grid;place-content:center}
+.devis .devis__rgpd input{flex:0 0 20px;width:20px;height:20px;min-height:0!important;margin:0;padding:0;border:1px solid rgba(255,255,255,.6);border-radius:3px;background:transparent;cursor:pointer;display:grid;place-content:center}
 .devis .devis__rgpd input:checked{background:var(--paper);border-color:var(--paper)}
 .devis .devis__rgpd input:checked::before{content:"";width:10px;height:6px;border:solid var(--ink);border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}
 .devis .devis__rgpd input:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
@@ -983,7 +983,7 @@ button,input,select,textarea{font-family:inherit}
 <!-- End Google Tag Manager (noscript) -->
 <div class="ddintro" id="ddintro" aria-hidden="true"><i class="ddintro__p ddintro__p--t"></i><i class="ddintro__p ddintro__p--b"></i><div class="ddintro__w"><span class="ddintro__a">DARE</span><span class="ddintro__b">DARE</span></div></div>
 <script>(function(){var el=document.getElementById('ddintro');if(!el)return;var skip=false;try{skip=!!sessionStorage.getItem('ddIntro');sessionStorage.setItem('ddIntro','1')}catch(e){}
-if(skip||/[?&](gclid|gbraid|wbraid|utm_[a-z]+)=/.test(location.search)||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return}
+if(skip||location.hash||/[?&](gclid|gbraid|wbraid|utm_[a-z]+)=/.test(location.search)||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return}
 document.documentElement.classList.add('intro-on');function done(){if(!el.parentNode)return;el.classList.add('done');document.documentElement.classList.remove('intro-on');setTimeout(function(){el.remove()},900)}
 el.addEventListener('click',done);setTimeout(done,1700)})();</script>
 <a href="#main" class="skip-link">Skip to main content</a>
@@ -1202,7 +1202,7 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
   <div class="footer__top">
     <div><img class="footer__logo" src="../photos/dare-dare-logo-blanc.svg" alt="Agence Dare-Dare" width="150" height="28"><p class="footer__sig">You dare us, we did it.</p></div>
     <nav class="footer__links" aria-label="Footer">
-      <a href="#expertises">Services</a><a href="#territoires">Destinations</a><a href="ideas.html">Our ideas</a><a href="../blog/en/">Blog</a><a href="#contact">Contact</a>
+      <a href="#expertises">Services</a><a href="#territoires">Destinations</a><a href="/realisations/en/">Our work</a><a href="ideas.html">Our ideas</a><a href="commitments.html">Commitments</a><a href="../blog/en/">Blog</a><a href="#contact">Contact</a>
       <a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">Instagram</a><a href="https://linkedin.com/company/agence-dare-dare" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
   </div>
@@ -1211,15 +1211,15 @@ el.addEventListener('click',done);setTimeout(done,1700)})();</script>
 </footer>
 <script>
 (function(){var b=document.querySelector('.nav__burger');if(!b)return;
-function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
+function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
 <script src="/portfolio.js?v=20261223" defer></script>
 <script src="../metal.js?v=20261223" defer></script>
-<script src="../devis.js?v=20261223" defer></script>
+<script src="../devis.js?v=20261224" defer></script>
 <script src="/track.js?v=20261211" defer></script>
-<script src="../cookie-consent.js?v=20261222" defer></script>
+<script src="../cookie-consent.js?v=20261224" defer></script>
 <script>
 
 (function(){

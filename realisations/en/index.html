@@ -53,7 +53,7 @@
   <link rel="mask-icon" href="/photos/favicon.svg" color="#0A0A0A">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
-  <link rel="stylesheet" href="/dd-2026.css?v=2026102703">
+  <link rel="stylesheet" href="/dd-2026.css?v=20261224">
   <link rel="stylesheet" href="/dd-base.css?v=20261224">
   <!-- SEO: Schema.org Organization + LocalBusiness -->
   <!-- SEO: Schema.org FAQPage, 8 questions pour rich snippets Google -->
@@ -340,13 +340,13 @@
 </footer>
 <script>
 (function(){var b=document.querySelector('.nav__burger');if(!b)return;
-function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
+function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
-<script src="/devis.js?v=20261211" defer></script>
+<script src="/devis.js?v=20261224" defer></script>
 <script src="/track.js?v=20261211" defer></script>
-<script src="/cookie-consent.js?v=20261222" defer></script>
+<script src="/cookie-consent.js?v=20261224" defer></script>
 <script>(function(){var n=document.getElementById('nav');if(!n)return;function u(){n.classList.toggle('solid',scrollY>60)}addEventListener('scroll',u,{passive:true});u();
 var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.getElementById('hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
 <script src="/portfolio.js?v=20261223" defer></script>

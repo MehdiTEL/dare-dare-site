@@ -34,7 +34,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/photos/apple-touch-icon.png">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
-  <link rel="stylesheet" href="/dd-2026.css?v=2026102703">
+  <link rel="stylesheet" href="/dd-2026.css?v=20261224">
   <style>
   .pg__hero{position:relative;min-height:78svh;display:flex;align-items:flex-end;overflow:hidden}
   .pg__hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -139,7 +139,7 @@
 <section class="pg__s"><div class="pg__n">05</div><div><h2 class="pg__h serif">What we check for you</h2><ul><li><b>The venue</b>: safety, capacity, set-up constraints</li><li><b>Accessibility</b> for guests with reduced mobility</li><li><b>Alcohol-free</b>: a menu as carefully crafted as the other</li><li><b>Dietary needs and allergies</b> of your guests</li><li><b>Large audiences</b>: welcome, cloakroom, flows</li><li><b>French alcohol advertising law</b>: alcohol is never the hero</li></ul></div></section>
 <section class="pg__s"><div class="pg__n">06</div><div><h2 class="pg__h serif">After the event</h2><p>A debrief: what worked, guest feedback, the photos, and what we would improve next time.</p></div></section>
 </div>
-<aside class="band wrap" aria-label="Request a quote"><p class="band__l serif">An event in mind?</p><p class="band__s">Reply within 24 hours. A 15-minute call is enough to get started.</p><div class="band__b"><a class="btn btn--fill" href="/en/#defi">Dare us</a><a class="btn" href="/en/#contact">Request a quote</a><a class="btn" href="https://wa.me/33681969362?text=Hello%20Dare-Dare%2C%20I%20have%20an%20event%20project%2C%20shall%20we%20talk%3F" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">15-minute call</a></div></aside>
+<aside class="band wrap" aria-label="Request a quote"><p class="band__l serif">An event in mind?</p><p class="band__s">Reply within 24 hours. A 15-minute call is enough to get started.</p><div class="band__b"><a class="btn btn--fill" href="/en/#contact">Request a quote</a><a class="btn" href="https://wa.me/33681969362?text=Hello%20Dare-Dare%2C%20I%20have%20an%20event%20project%2C%20shall%20we%20talk%3F" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://calendly.com/agence-dare-dare/30min" target="_blank" rel="noopener">15-minute call</a></div></aside>
 </main>
 <footer class="footer" role="contentinfo">
   <div class="footer__top">
@@ -155,11 +155,11 @@
 </footer>
 <script>
 (function(){var n=document.getElementById('nav');addEventListener('scroll',function(){n.classList.toggle('solid',scrollY>60)},{passive:true});
-var b=document.querySelector('.nav__burger');if(!b)return;function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})})();
+var b=document.querySelector('.nav__burger');if(!b)return;function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})})();
 </script>
-<script src="/devis.js?v=20261223" defer></script>
+<script src="/devis.js?v=20261224" defer></script>
 <script src="/track.js?v=20261211" defer></script>
-<script src="/cookie-consent.js?v=20261222" defer></script>
+<script src="/cookie-consent.js?v=20261224" defer></script>
 </body>
 </html>

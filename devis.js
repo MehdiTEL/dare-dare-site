@@ -103,10 +103,18 @@
        (facultatifs). Le type d'événement est prérempli d'après la page. */
     (function () {
       var more = form.querySelector('.devis__more .devis__grid');
-      if (!more) return;
-      ['type', 'date', 'source'].forEach(function (n) {
+      if (!more) {
+        var act = form.querySelector('.devis__actions'); if (!act) return;
+        var det = document.createElement('details'); det.className = 'devis__more';
+        det.innerHTML = '<summary></summary><div class="devis__grid"></div>';
+        det.firstChild.textContent = en ? 'Budget, city, date (optional)' : 'Budget, ville, date (facultatif)';
+        act.parentNode.insertBefore(det, act); more = det.lastChild;
+      }
+      ['type', 'budget', 'ville', 'societe', 'date', 'source'].forEach(function (n) {
         var el = form.elements[n], lb = el && el.closest && el.closest('label');
-        if (lb && !more.contains(lb)) more.appendChild(lb);
+        if (!lb) return;
+        el.required = false;
+        if (!more.contains(lb)) more.appendChild(lb);
       });
       var t = form.elements.type;
       if (t && !t.value) {
@@ -116,7 +124,7 @@
         else if (/voyage-de-presse|press-trip/.test(P)) i = 3;
         else if (/lancement-produit|product-launch/.test(P)) i = 4;
         else if (/seminaire|corporate-retreat/.test(P)) i = 5;
-        else if (/mariage|wedding/.test(P)) i = 6;
+        else if (/mariage|wedding|evenement-prive|private-event/.test(P)) i = 6;
         if (i && t.options[i]) t.selectedIndex = i;
       }
     })();
@@ -189,6 +197,10 @@
     while (form.firstChild) deux.appendChild(form.firstChild);
     form.appendChild(titre); form.appendChild(un); form.appendChild(deux);
 
+    /* Texte affiché seulement : la valeur envoyée ne change pas */
+    function joli(t) {
+      return t.replace(/^Mariage ou événement privé$/, 'Anniversaire, mariage, fête privée').replace(/^Wedding or private event$/, 'Birthday, wedding, private party');
+    }
     function boutons(sel, question, cle) {
       var fs = document.createElement('fieldset'), lg = document.createElement('legend'), box = document.createElement('div');
       fs.className = 'dv-q'; lg.textContent = question; box.className = 'dv-chips';
@@ -197,7 +209,7 @@
         if (!o.value) return;
         var l = document.createElement('label'), i = document.createElement('input'), s = document.createElement('span');
         l.className = 'dv-chip'; i.type = 'radio'; i.name = 'dv-' + cle; i.value = o.value; i.checked = sel.value === o.value;
-        s.textContent = o.textContent.replace(/^- de /, 'Moins de ').replace(/^\+ de /, 'Plus de ');
+        s.textContent = joli(o.textContent).replace(/^- de /, 'Moins de ').replace(/^\+ de /, 'Plus de ');
         i.addEventListener('change', function () { sel.value = o.value; });
         l.appendChild(i); l.appendChild(s); box.appendChild(l);
       });
@@ -216,6 +228,9 @@
     var rt = document.createElement('span'), rb = document.createElement('button');
     rb.type = 'button'; rb.textContent = X.edit; recap.appendChild(rt); recap.appendChild(rb);
     deux.insertBefore(recap, deux.firstChild);
+    /* Sur mobile, e-mail, téléphone et Instagram passent sous le formulaire */
+    var sec = form.closest('#contact'), co = sec && sec.querySelector('.contact__coords'), di = sec && sec.querySelector('.contact__direct');
+    if (co && di && innerWidth <= 600) { co.style.marginTop = '24px'; di.appendChild(co); }
 
     /* Coordonnées d'abord, puis le message */
     var msg = form.elements.message && form.elements.message.closest('label');
@@ -228,7 +243,7 @@
       titre.textContent = n === 1 ? X.s1 : X.s2;
       if (n === 2) {
         var g = inv.value;
-        rt.textContent = [type.value, /\d/.test(g) ? g.replace(/^- de /, en ? 'Under ' : 'Moins de ').replace(/^\+ de /, en ? 'Over ' : 'Plus de ') + X.guests : ''].filter(Boolean).join(' · ') || X.none;
+        rt.textContent = [joli(type.value), /\d/.test(g) ? g.replace(/^- de /, en ? 'Under ' : 'Moins de ').replace(/^\+ de /, en ? 'Over ' : 'Plus de ') + X.guests : ''].filter(Boolean).join(' · ') || X.none;
       }
       if (!focus) return;
       var top = form.getBoundingClientRect().top;
@@ -262,14 +277,16 @@
     p.textContent = txt;
   }
   function valide(form, en) {
-    var M = en ? { nom: 'Your name, so we know who to reply to.', email: 'Your email, so we can reply.', emailBad: 'This email looks incomplete, for example name@company.com.', tel: 'Your phone number, so we can call you back.', consentement: 'Please tick the box so we can reply to you.' }
-      : { nom: 'Votre nom, pour savoir à qui répondre.', email: 'Votre e-mail, pour que nous puissions vous répondre.', emailBad: 'Cet e-mail semble incomplet, par exemple nom@societe.fr.', tel: 'Votre téléphone, pour pouvoir vous rappeler.', consentement: 'Cochez la case pour que nous puissions vous répondre.' };
+    var M = en ? { nom: 'Your name, so we know who to reply to.', email: 'Your email, so we can reply.', emailBad: 'This email looks incomplete, for example name@company.com.', tel: 'Your phone number, so we can call you back.', telBad: 'This number looks incomplete. Please include the country code, for example +1 212 555 0100.', consentement: 'Please tick the box so we can reply to you.' }
+      : { nom: 'Votre nom, pour savoir à qui répondre.', email: 'Votre e-mail, pour que nous puissions vous répondre.', emailBad: 'Cet e-mail semble incomplet, par exemple nom@societe.fr.', tel: 'Votre téléphone, pour pouvoir vous rappeler.', telBad: 'Ce numéro semble incomplet, par exemple 06 12 34 56 78.', consentement: 'Cochez la case pour que nous puissions vous répondre.' };
     var premier = null;
     ['nom', 'email', 'tel', 'consentement'].forEach(function (n) {
       var el = form.elements[n]; if (!el) return;
       if ((n === 'nom' || n === 'tel') && !el.value.trim()) el.value = '';
       var ok = el.checkValidity();
-      erreur(el, ok ? '' : (n === 'email' && el.value ? M.emailBad : M[n]));
+      if (ok && n === 'email') ok = /@[^@\s]+\.[^@\s.]{2,}$/.test(el.value.trim());
+      if (ok && n === 'tel') ok = el.value.replace(/\D/g, '').length >= 8;
+      erreur(el, ok ? '' : (n === 'email' && el.value ? M.emailBad : n === 'tel' && el.value ? M.telBad : M[n]));
       if (!ok && !premier) premier = el;
     });
     if (premier) premier.focus();
@@ -403,11 +420,13 @@
     var path = location.pathname, en = document.documentElement.lang === 'en';
     var href = document.getElementById('contact') ? '#contact'
       : (path.indexOf('/blog/en/') !== -1 ? '../../en/#contact' : (path.indexOf('/blog/') !== -1 ? '../#contact' : (en ? './#contact' : './#contact')));
+    /* Dans un article, le bouton mène au formulaire de la page service citée */
+    var cta = document.querySelector('.article__cta-btn'); if (cta) href = cta.getAttribute('href');
     var a = document.createElement('a');
     a.className = 'dd-sticky-devis'; a.href = href;
     a.textContent = en ? 'Get a quote' : 'Demander un devis';
     var st = document.createElement('style');
-    st.textContent = '.dd-sticky-devis{display:none}@media(max-width:768px){.dd-sticky-devis{display:flex;align-items:center;justify-content:center;position:fixed;left:16px;right:84px;bottom:calc(16px + env(safe-area-inset-bottom,0px));height:52px;z-index:900;background:#0A0A0A;color:#fff;border:1px solid #fff;font:700 12px/1 Inter,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}.dd-sticky-devis.dd-hide{opacity:0;pointer-events:none}}';
+    st.textContent = '.dd-sticky-devis{display:none}@media(max-width:768px){.dd-sticky-devis{display:flex;align-items:center;justify-content:center;position:fixed;left:16px;right:84px;bottom:calc(16px + env(safe-area-inset-bottom,0px));height:52px;z-index:900;background:#0A0A0A;color:#fff;border:1px solid #fff;font:700 12px/1 Inter,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}.dd-sticky-devis.dd-hide{opacity:0;pointer-events:none}}';
     // Repère propre au bouton (nom distinct de celui des boutons flottants) pour les lecteurs d'écran
     var box = document.createElement('div');
     box.setAttribute('role', 'complementary'); box.setAttribute('aria-label', en ? 'Quote request' : 'Demande de devis');

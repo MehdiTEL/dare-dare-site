@@ -17,7 +17,7 @@
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="photos/favicon.svg">
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
-  <link rel="stylesheet" href="dd-2026.css?v=2026102703">
+  <link rel="stylesheet" href="dd-2026.css?v=20261224">
   <link rel="stylesheet" href="dd-base.css?v=20261224">
 </head>
 <body class="pg">
@@ -36,9 +36,9 @@
 <section class="merci">
   <div class="sur">Demande reçue</div>
   <h1><span class="lt">Nous avons</span><br><em>bien reçu.</em></h1>
-  <p class="merci__lead">On revient vers vous dare-dare : réponse sous 24 h.</p>
+  <p class="merci__lead">Nous lisons votre demande et nous vous répondons sous 24 h, par e-mail ou par téléphone. Une précision à ajouter ? <a href="tel:+33681969362">+33 6 81 96 93 62</a> ou <a href="https://wa.me/33681969362" target="_blank" rel="noopener">WhatsApp</a>.</p>
   <ul class="merci__links">
-    <li><a href="blog/lancement-champagne-epicerie-de-nuit.html"><span><small>Une idée du Journal</small>L'épicerie de nuit : un lancement détourné</span><span aria-hidden="true">→</span></a></li>
+    <li><a href="/realisations/"><span><small>Déjà fait</small>Nos réalisations</span><span aria-hidden="true">→</span></a></li>
     <li><a href="comment-nous-produisons.html"><span><small>En coulisses</small>Comment nous produisons</span><span aria-hidden="true">→</span></a></li>
   </ul>
   <p class="merci__back">Retour à l'<a href="index.html">accueil</a>.</p>
@@ -57,8 +57,8 @@
 </footer>
 <script>
 (function(){var b=document.querySelector('.nav__burger');if(!b)return;
-function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
+function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
 <script>
@@ -70,7 +70,7 @@ document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('cl
   if(ok){(window.dataLayer=window.dataLayer||[]).push({event:'dd_devis_merci',merci_from:from||'inconnue',merci_lang:'fr'})}
 })();
 </script>
-<script src="cookie-consent.js?v=20261223" defer></script>
+<script src="cookie-consent.js?v=20261224" defer></script>
 <script>(function(){var n=document.getElementById('nav');if(!n)return;function u(){n.classList.toggle('solid',scrollY>60)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </body>
 </html>

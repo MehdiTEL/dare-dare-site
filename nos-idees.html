@@ -52,7 +52,7 @@
   <link rel="mask-icon" href="photos/favicon.svg" color="#0A0A0A">
   <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
-  <link rel="stylesheet" href="dd-2026.css?v=2026102703">
+  <link rel="stylesheet" href="dd-2026.css?v=20261224">
   <link rel="stylesheet" href="dd-base.css?v=20261224">
   <!-- SEO: Schema.org Organization + LocalBusiness -->
   <!-- SEO: Schema.org FAQPage, 8 questions pour rich snippets Google -->
@@ -196,7 +196,7 @@
   <article class="idee"><span class="pin-embed"><a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/340725528079667193/">Main tenant un filet d'oranges avec un tube de soin à la vitamine C</a></span><p>… de cosmétique, nous lancerions notre produit au milieu des fruits et des légumes.</p><div class="cap">Image : Pinterest.</div><a class="lnk" href="blog/lancement-cosmetique-fruits-legumes.html">Lire l'idée</a></article>
   <article class="idee"><span class="pin-embed"><a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/1130896156503945568/">Hammam ancien sous un dôme percé d'étoiles, vapeur et zellige bleu</a></span><p>… de skincare, nous lancerions notre gamme dans un hammam à Marrakech.</p><div class="cap">Image : un hammam à Damas, via Pinterest.</div><a class="lnk" href="blog/lancement-skincare-hammam.html">Lire l'idée</a></article>
 </section>
-<section class="idees-more dark" aria-label="Nos autres idées" style="padding:0 clamp(20px,5vw,72px) 90px"><h2 class="serif" style="font-weight:400;font-size:clamp(26px,3vw,38px);margin:0 0 20px">Et aussi, si nous étions une marque…</h2><ul style="list-style:none;padding:0;margin:0;display:grid;gap:14px;font-family:'Instrument Serif',serif;font-size:22px;line-height:1.25"><li><a class="lnk" href="blog/lancement-cafe-cabine-telephonique.html">… de café, nous lancerions notre nouveauté derrière une cabine téléphonique.</a></li><li><a class="lnk" href="blog/lancement-bougies-videoclub.html">… de bougies, nous lancerions notre collection dans un vidéoclub.</a></li><li><a class="lnk" href="blog/lancement-beaute-salon-annees-60.html">… de beauté, nous lancerions notre gamme dans un salon de coiffure des années 60.</a></li><li><a class="lnk" href="blog/lancement-chaussures-cordonnier.html">… de chaussures, nous lancerions notre collection chez un cordonnier.</a></li><li><a class="lnk" href="blog/lancement-parfum-bar-cocktails.html">… de parfum, nous lancerions notre fragrance dans un bar à cocktails.</a></li><li><a class="lnk" href="blog/lancement-mode-bowling.html">… de mode, nous lancerions notre collection dans un bowling.</a></li></ul></section>
+<section class="idees-more dark" aria-label="Nos autres idées" style="padding:0 clamp(20px,5vw,72px) 90px"><h2  style="font-weight:400;font-size:clamp(26px,3vw,38px);margin:0 0 20px">Et aussi, si nous étions une marque…</h2><ul style="list-style:none;padding:0;margin:0;display:grid;gap:14px;font-family:Manrope,serif;font-size:22px;line-height:1.25"><li><a class="lnk" href="blog/lancement-cafe-cabine-telephonique.html">… de café, nous lancerions notre nouveauté derrière une cabine téléphonique.</a></li><li><a class="lnk" href="blog/lancement-bougies-videoclub.html">… de bougies, nous lancerions notre collection dans un vidéoclub.</a></li><li><a class="lnk" href="blog/lancement-beaute-salon-annees-60.html">… de beauté, nous lancerions notre gamme dans un salon de coiffure des années 60.</a></li><li><a class="lnk" href="blog/lancement-chaussures-cordonnier.html">… de chaussures, nous lancerions notre collection chez un cordonnier.</a></li><li><a class="lnk" href="blog/lancement-parfum-bar-cocktails.html">… de parfum, nous lancerions notre fragrance dans un bar à cocktails.</a></li><li><a class="lnk" href="blog/lancement-mode-bowling.html">… de mode, nous lancerions notre collection dans un bowling.</a></li></ul></section>
 <!-- EN FILE D'ATTENTE (non publiés, non suivis par git le 21/10/2026) : à ajouter ici une fois publiés, dans l'ordre de publication
   EN ATTENTE DE PHOTOS D'EVA (retirés le 22/10) : voir .claude/projets/communication/photos-a-sourcer.md
 -->
@@ -222,13 +222,13 @@
 </footer>
 <script>
 (function(){var b=document.querySelector('.nav__burger');if(!b)return;
-function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
-b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});
+function t(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}}
+b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('menu-open')){t(false);b.focus()}});
 document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})});})();
 </script>
-<script src="devis.js?v=20261223" defer></script>
+<script src="devis.js?v=20261224" defer></script>
 <script src="/track.js?v=20261211" defer></script>
-<script src="cookie-consent.js?v=20261223" defer></script>
+<script src="cookie-consent.js?v=20261224" defer></script>
 <script>(function(){var n=document.getElementById('nav');if(!n)return;function u(){n.classList.toggle('solid',scrollY>60)}addEventListener('scroll',u,{passive:true});u();
 var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.getElementById('hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6||c.getBoundingClientRect().bottom<innerHeight*.35);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
 </body>
