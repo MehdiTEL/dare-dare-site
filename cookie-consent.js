@@ -13,14 +13,14 @@
   var en = document.documentElement.lang === 'en';
   var policy = en ? '/en/cookie-policy.html' : '/politique-cookies.html';
   var t = en ? {
-    txt: 'A cookie? We dare to ask. With your yes, we measure our audience, see how our pages are used, measure our Google ads and show Pinterest images. Nothing is loaded without your choice.',
+    txt: 'A cookie? We dare to ask. With your yes: audience and usage measurement, Google ads, Pinterest images. Nothing without your choice.',
     more: 'Cookie policy', yes: 'Accept', no: 'Refuse', custom: 'Customise', save: 'Save my choices', label: 'Cookie consent',
     a: 'Audience measurement (Google Analytics) and page usage: clicks, scrolling, visit replays (Microsoft Clarity)',
     ads: 'Advertising measurement and remarketing (Google Ads)',
     pin: 'Pinterest images (Pinterest player, may set Pinterest cookies)',
     manage: 'Manage cookies', pinPh: 'Image hosted on Pinterest', pinBtn: 'Show Pinterest images'
   } : {
-    txt: 'Un cookie ? On ose demander. Avec votre accord, nous mesurons l\'audience, l\'usage de nos pages et nos publicités Google, et affichons les images Pinterest. Rien n\'est chargé sans votre choix.',
+    txt: 'Un cookie\u00a0? On ose demander. Avec votre accord\u00a0: mesure d\'audience et d\'usage, publicité Google, images Pinterest. Rien sans votre choix.',
     more: 'Politique cookies', yes: 'Accepter', no: 'Refuser', custom: 'Personnaliser', save: 'Enregistrer mes choix', label: 'Consentement aux cookies',
     a: 'Mesure d\'audience (Google Analytics) et usage des pages : clics, défilement, relecture des visites (Microsoft Clarity)',
     ads: 'Mesure des publicités et remarketing (Google Ads)',
@@ -122,8 +122,8 @@
     + '.dd-cookie.dd-custom .dd-cookie__opts{display:block;}'
     + '.dd-cookie__opts label{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:#E6E6E6;padding:6px 0;cursor:pointer;}'
     + '.dd-cookie__opts input{margin-top:3px;width:16px;height:16px;accent-color:#fff;flex:0 0 auto;}'
-    + '@media(max-width:520px){.dd-cookie{flex-direction:column;align-items:stretch;padding:14px 16px;gap:10px;}'
-    + '.dd-cookie__txt{flex:0 0 auto;font-size:12.5px;}.dd-cookie__btns{width:100%;}.dd-cookie__btn{flex:1 1 30%;padding:11px 8px;}}'
+    + '@media(max-width:520px){.dd-cookie{flex-direction:column;align-items:stretch;left:10px;right:10px;bottom:10px;padding:12px 14px;gap:10px;}'
+    + '.dd-cookie__txt{flex:0 0 auto;font-size:12.5px;}.dd-cookie__btns{width:100%;}.dd-cookie__btns{flex-wrap:nowrap;gap:6px;}.dd-cookie__btn{flex:1 1 auto;min-height:44px;padding:0 6px;font-size:11px;letter-spacing:.03em;white-space:nowrap;}}'
     + '.dd-pin-ph{display:block;border:1px solid currentColor;padding:14px 16px;margin:8px 0;font-size:13px;line-height:1.5;}'
     + '.dd-pin-ph button{margin-top:8px;background:#0A0A0A;color:#fff;border:1px solid #0A0A0A;font:inherit;font-weight:700;'
     + 'font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:10px 14px;cursor:pointer;}'

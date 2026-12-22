@@ -381,8 +381,8 @@
   <script src="../svc.js?v=2026102704" defer></script>
 <script>(function(){var n=document.getElementById('nav');if(n){var u=function(){n.classList.toggle('solid',scrollY>60)};addEventListener('scroll',u,{passive:true});u()}
 var b=document.querySelector('.nav__burger');if(b){var t=function(o){document.body.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);var m=document.querySelector('.mmenu');if(m){m.setAttribute('aria-hidden',!o);m.inert=!o}};b.addEventListener('click',function(){t(!document.body.classList.contains('menu-open'))});document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){t(false)})})}
-var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.querySelector('.svc-hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
-  <script src="../cookie-consent.js?v=20261222" defer></script>
+var fs=document.querySelectorAll('.fab'),c=document.getElementById('contact'),h=document.querySelector('.svc-hero');function v(){var on=scrollY>(h?h.offsetHeight*.8:400)&&(!c||c.getBoundingClientRect().top>innerHeight*.6||c.getBoundingClientRect().bottom<innerHeight*.35);fs.forEach(function(x){x.classList.toggle('on',on)})}addEventListener('scroll',v,{passive:true});v()})();</script>
+  <script src="../cookie-consent.js?v=20261223" defer></script>
   <script src="../devis.js?v=20261223" defer></script>
   <script src="../defi.js?v=20261223" defer></script>
 </body>
