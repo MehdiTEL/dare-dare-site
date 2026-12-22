@@ -81,7 +81,7 @@ details[open].more>summary::after{transform:rotate(45deg)}
 .ideas p{font-size:15px;opacity:.85}
 .ideas .note{font-size:13px;opacity:.7}
 .ideas figure{margin:8px 0 0}
-.ideas img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ideas img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 
 /* lieux */
 .ou{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;border-top:1px solid rgba(10,10,10,.14);padding-top:30px}

@@ -228,6 +228,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   margin-top: 56px; padding-top: 40px;
   border-top: 1px solid var(--sand);
 }
+.article__conclusion a { text-decoration: underline; text-underline-offset: 3px; }
 .article__conclusion p {
   font-size: 18px; line-height: 1.8; color: #333;
   margin-bottom: 16px;
