@@ -9,13 +9,15 @@
     var L = pf.querySelector('.pf__l'), nom = L.querySelector('.pf__n'), det = L.querySelector('.pf__d'), q = L.querySelector('.pf__q'), v = L.querySelector('.pf__v'),
       b = L.querySelectorAll('.pf__b button'), c = L.querySelector('.pf__b span'), act = 0, pos = 0, cible = 0, id = 0, pas = 300, tire = null, bouge = false;
     function txt(k, x) { var e = k.querySelector(x); return e ? e.textContent.trim() : ''; }
-    function taille() { pas = cs[0].offsetWidth * .74; pf.style.setProperty('--m', (s.offsetTop + s.offsetHeight / 2) + 'px'); poser(); }
+    function taille() { pas = cs[act].offsetWidth * .74; pf.style.setProperty('--m', (s.offsetTop + s.offsetHeight / 2) + 'px'); poser(); }
     /* la galerie tourne en boucle : distance la plus courte */
     function ecart(d) { d = ((d % n) + n) % n; return d > n / 2 ? d - n : d; }
     function poser() {
+      /* fiches hors champ retirées de l'affichage : leur photo n'est pas téléchargée (seulement masquée, elle l'était) */
+      var bord = innerWidth < 769 ? 2.4 : 4.4;
       cs.forEach(function (el, i) {
-        var d = ecart(i - pos), a = Math.min(Math.abs(d), 4), loin = Math.abs(d) > 4.4;
-        el.style.visibility = loin ? 'hidden' : 'visible';
+        var d = ecart(i - pos), a = Math.min(Math.abs(d), 4), loin = Math.abs(d) > bord && i !== act;
+        el.style.display = loin ? 'none' : '';
         if (loin) return;
         el.style.transform = 'translate3d(' + (d * pas).toFixed(1) + 'px,0,' + (-a * 120).toFixed(1) + 'px) rotateY(' + (Math.max(-1, Math.min(1, -d)) * Math.min(a, 1.3) * 36).toFixed(2) + 'deg)';
         el.style.setProperty('--o', Math.min(a / 4, .88).toFixed(3));
@@ -26,6 +28,7 @@
     function va() { if (!id) id = requestAnimationFrame(boucle); }
     function choisir(i) {
       act = ((i % n) + n) % n; cible = Math.round(pos + ecart(act - pos));
+      cs[act].style.display = ''; /* avant le focus au clavier */
       cs.forEach(function (el, k) { el.setAttribute('aria-current', k === act); el.tabIndex = k === act ? 0 : -1; var im = el.querySelector('img'); if (Math.abs(ecart(k - act)) < (innerWidth < 769 ? 3 : 5)) im.loading = 'eager'; });
       var k = cs[act]; nom.textContent = txt(k, 'h3,.pf__t'); det.textContent = [txt(k, '.card__meta span'), txt(k, '.card__type')].filter(Boolean).join(' · '); q.textContent = txt(k, '.card__q2');
       c.textContent = (act + 1) + ' / ' + n; va();
