@@ -289,7 +289,8 @@
       erreur(el, ok ? '' : (n === 'email' && el.value ? M.emailBad : n === 'tel' && el.value ? M.telBad : M[n]));
       if (!ok && !premier) premier = el;
     });
-    if (premier) premier.focus();
+    /* Champ en erreur ramené au milieu de l'écran, sinon l'en-tête le cache */
+    if (premier) { premier.focus({ preventScroll: true }); (premier.closest('label') || premier).scrollIntoView({ block: 'center', behavior: 'instant' }); }
     return !premier;
   }
 
@@ -363,7 +364,7 @@
       var waUrl = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(body);
 
       /* Phrase du Défi : début du message si elle vient du bloc « Je vous mets au défi de… » */
-      var m = v('message'), dm = m.match(/^(?:Je vous mets au défi de|I dare you to)\s+([^\n]+)/i);
+      var m = v('message'), dm = m.match(/^(?:Je vous mets au défi de\s+|Je vous mets au défi d['’]|I dare you to\s+)([^\n]+)/i);
       if (dm && form.elements.defi) form.elements.defi.value = dm[1].trim();
       else if (form.elements.defi) form.elements.defi.value = '';
 
