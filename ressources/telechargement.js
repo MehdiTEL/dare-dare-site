@@ -1,11 +1,11 @@
 /* Formulaire de téléchargement des outils gratuits du blog.
-   Le PDF s'ouvre tout de suite ; les coordonnées partent par e-mail à l'agence (FormSubmit, puis Web3Forms en secours).
+   Le PDF s'ouvre tout de suite ; les coordonnées partent par e-mail à l'agence (Web3Forms, puis FormSubmit en secours ; l'inverse pour le bilan carbone, dont FormSubmit renvoie l'estimation au visiteur).
    Si les deux envois échouent, le visiteur le sait et peut écrire à l'agence. */
 (function () {
   var DEST = 'https://formsubmit.co/ajax/contact@agence-dare-dare.fr';
   var W3F = 'https://api.web3forms.com/submit', W3F_KEY = '425991be-b475-4525-b5a8-7765b5575eae';
   function envoyer(url, corps) {
-    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(corps) })
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(corps), signal: window.AbortSignal && AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw new Error('envoi'); }); });
   }
   var T = {
@@ -34,10 +34,11 @@
           _autoresponse: extra ? (f.dataset.lang === 'en'
             ? 'Your event carbon estimate (indicative, non-certified): ' + extra.total_kg + ' kg CO2e in total, ' + extra.par_participant_kg + ' kg per participant. Travel ' + extra.trajets_kg + ' kg, accommodation ' + extra.hebergement_kg + ' kg, meals and drinks ' + extra.repas_boissons_kg + ' kg, venue ' + extra.lieu_kg + ' kg, decor and goodies ' + extra.decor_goodies_kg + ' kg. Agence Dare-Dare, agence-dare-dare.fr'
             : 'Votre estimation carbone (indicative, non certifiée) : ' + extra.total_kg + ' kg CO2e au total, ' + extra.par_participant_kg + ' kg par participant. Trajets ' + extra.trajets_kg + ' kg, hébergement ' + extra.hebergement_kg + ' kg, repas et boissons ' + extra.repas_boissons_kg + ' kg, lieu ' + extra.lieu_kg + ' kg, décor et goodies ' + extra.decor_goodies_kg + ' kg. Agence Dare-Dare, agence-dare-dare.fr') : undefined };
-      envoyer(DEST, corps).catch(function () {
+      var parW3f = function () {
         return envoyer(W3F, { access_key: W3F_KEY, subject: corps._subject, from_name: 'Site Agence Dare-Dare', replyto: email, outil: corps.outil, nom: nom, email: email,
           societe: soc, fonction: corps.fonction, page: corps.page, recontact: corps.recontact, estimation: corps.estimation });
-      }).catch(function () { if (d.get('rgpd')) err.textContent = L.ko; });
+      }, parFs = function () { return envoyer(DEST, corps); };
+      (extra ? parFs().catch(parW3f) : parW3f().catch(parFs)).catch(function () { if (d.get('rgpd')) err.textContent = L.ko; });
     });
   });
 })();
