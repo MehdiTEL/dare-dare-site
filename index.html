@@ -758,8 +758,9 @@ footer{border-top:1px solid var(--line);padding-block:56px 40px}
 .band__b{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
 .dd-sticky-devis{display:none!important}
 .fabs{position:fixed;z-index:60;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;pointer-events:none}
-.fab{display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);border-radius:0;padding:14px 22px;font:500 12px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 8px 30px rgba(0,0,0,.35);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .4s,transform .4s var(--ease)}
+.fab{display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);border-radius:0;padding:14px 22px;font:500 12px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .4s,transform .4s var(--ease)}
 .fab.on{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:901px){.fab:not(.fab--wa){display:none}}
 .fab:hover{background:var(--rose)}
 .fab--wa{background:var(--ink);color:var(--paper);border:1px solid rgba(255,255,255,.4)}
 .fab--wa:hover{background:var(--paper);color:var(--ink)}
