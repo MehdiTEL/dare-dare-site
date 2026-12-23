@@ -220,3 +220,5 @@ button,input,select,textarea{font-family:inherit}
 .it,.proofline,.pghero .hero__sig,.footer__sig,.dd-defi__q em,.dd-defi__in,.lex__ex,.lex__sig,.svc:hover .svc__t,.hero__tagline{font-style:normal}
 .fab{box-shadow:none;border:1px solid #0A0A0A}
 .fab--wa{border-color:rgba(255,255,255,.4)}
+/* Téléphone : le bouton de devis passe au-dessus du bandeau cookies */
+@media(max-width:600px){.pghero__in,.svc-hero__content{width:100%;padding-top:96px}.svc-hero__title{font-size:46px}}

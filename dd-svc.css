@@ -81,3 +81,6 @@
 .lp-inline p{font-size:clamp(24px,2.6vw,36px);line-height:1.1;max-width:30ch;margin:0}
 .lp-inline div{display:flex;gap:12px;flex-wrap:wrap}
 @media(max-width:800px){.lp-chips{flex-wrap:nowrap;overflow-x:auto}.lp-chips a{white-space:nowrap}.lp-chips span{display:none}}
+/* Téléphone : le bouton de devis passe au-dessus du bandeau cookies */
+@media(max-width:600px){.pghero__in,.svc-hero__content{width:100%;padding-top:96px}.svc-hero__title{font-size:46px}}
+.svc-hero .hero__locations{display:none}

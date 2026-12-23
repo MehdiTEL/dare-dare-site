@@ -489,3 +489,9 @@ h1,.pghero h1,.hero h1{font-weight:800}
 .article__body h2,.article__body h3{font-weight:700;letter-spacing:-.025em}
 
 button,input,select,textarea{font-family:inherit}
+
+/* Parcours téléphone : rien ne cache le bouton de devis (audit du 23/12/2026) */
+.fab:not(.on){visibility:hidden}
+@media(max-width:600px){body:has(.dd-cookie.dd-show) .fabs{bottom:176px}}
+@media(max-width:900px){.nav__burger{width:44px;height:44px;padding:0 5px;margin-right:-5px}.dv-recap button{min-height:44px;min-width:44px}.devis__more summary{padding:12px 0}.contact__coords a{display:inline-block;padding:10px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

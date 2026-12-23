@@ -7,6 +7,9 @@
   var en = document.documentElement.lang === 'en';
   var PREFIX = en ? 'I dare you to ' : 'Je vous mets au défi de ';
 
+  /* « au défi d'organiser », « au défi de lancer » */
+  function debut(q) { return !en && /^[aeiouyhàâéèêîô]/i.test(q) ? "Je vous mets au défi d'" : PREFIX; }
+
   function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").trim(); }
   function push(o) { try { (window.dataLayer = window.dataLayer || []).push(o); } catch (e) {} }
   function store(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
@@ -25,7 +28,9 @@
     var msg = document.getElementById('devis-message');
     var c = document.getElementById('contact');
     if (!msg || !c) return false;
-    msg.value = PREFIX + q;
+    var avant = msg.value.trim(), phrase = debut(q) + q;
+    if (/^(Je vous mets au défi d|I dare you to )/.test(avant)) avant = avant.split('\n').slice(1).join('\n').trim();
+    msg.value = phrase + (avant ? '\n' + avant : '');  /* ce que la personne avait déjà écrit reste */
     setType(type);
     store('dd_defi', q);
     msg.dispatchEvent(new CustomEvent('dd:defi', { bubbles: true }));
