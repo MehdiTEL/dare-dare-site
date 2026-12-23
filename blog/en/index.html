@@ -482,6 +482,8 @@
 <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/fonts.css?v=20261025">
 <style>.blog-card--pin{cursor:default}.blog-card--pin:hover{opacity:1}.blog-card__pin{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}.blog-card__credit{font-size:10px;letter-spacing:.06em;color:#6B645F}.blog-card__link{display:block;color:inherit;text-decoration:none}.blog-card__link:hover .blog-card__title{font-style:italic}</style>
+<style>.blog-hero__subtitle a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}.journal-tri{max-width:900px;margin:0 auto;padding:40px 24px 0}.journal-tri__l{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}.journal-tri button{min-height:44px;padding:10px 16px;background:#FFFFFF;color:#0A0A0A;border:1px solid rgba(10,10,10,.3);border-radius:0;font:500 14px/1.2 Manrope,sans-serif;cursor:pointer}.journal-tri button:hover{border-color:#0A0A0A}.journal-tri button[aria-pressed="true"]{background:#0A0A0A;color:#FFFFFF;border-color:#0A0A0A}.journal-tri__info{min-height:20px;margin:16px 0 20px;font:400 14px/1.4 Manrope,sans-serif;color:#5A5450}.blog-card[hidden],.journal-plus[hidden]{display:none}.blog-list .blog-card{border-top:0}.journal-plus{margin:48px 0 0;text-align:center}.journal-plus button{min-height:52px;padding:14px 32px;background:#0A0A0A;color:#FFFFFF;border:1px solid #0A0A0A;border-radius:0;font:600 14px/1.2 Manrope,sans-serif;cursor:pointer}.journal-plus button:hover{background:#FFFFFF;color:#0A0A0A}</style>
+<noscript><style>.journal-tri{display:none}</style></noscript>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
@@ -518,6 +520,22 @@
   </header>
 
   <!-- BLOG: Articles listing -->
+  <nav class="journal-tri" aria-label="Filter articles by topic">
+    <ul class="journal-tri__l">
+      <li><button type="button" data-theme="" aria-pressed="true">All</button></li>
+      <li><button type="button" data-theme="marques" aria-pressed="false">Brands and launches</button></li>
+      <li><button type="button" data-theme="presse" aria-pressed="false">Press and influence</button></li>
+      <li><button type="button" data-theme="seminaires" aria-pressed="false">Retreats</button></li>
+      <li><button type="button" data-theme="soirees" aria-pressed="false">Parties and dinners</button></li>
+      <li><button type="button" data-theme="maroc" aria-pressed="false">Morocco</button></li>
+      <li><button type="button" data-theme="cannes" aria-pressed="false">Cannes</button></li>
+      <li><button type="button" data-theme="outils" aria-pressed="false">Budgets and tools</button></li>
+      <li><button type="button" data-theme="prives" aria-pressed="false">Private parties</button></li>
+      <li><button type="button" data-theme="idees" aria-pressed="false">Our ideas</button></li>
+    </ul>
+    <p class="journal-tri__info" role="status"></p>
+  </nav>
+
   <main id="main" class="blog-list">
 
     <!-- BLOG: Card · brand-exhibition-paris.html -->
@@ -1522,5 +1540,6 @@
   <!-- Bandeau cookies -->
   <script src="../../cookie-consent.js?v=20261228" defer></script>
   <script src="../../devis.js?v=20261228" defer></script>
+<script src="../journal.js?v=20261224" defer></script>
 </body>
 </html>
