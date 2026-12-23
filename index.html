@@ -612,7 +612,7 @@ footer{border-top:1px solid var(--line);padding-block:56px 40px}
 .mask.lt{display:block}
 
 /* ===== Accueil 2026 : compléments (contenu SEO, formulaire, pied de page) ===== */
-.skip-link{position:absolute;left:-999px;top:8px;background:var(--paper);color:var(--ink);padding:10px 16px;z-index:200}
+.skip-link{position:absolute;left:-999px;top:8px;background:var(--paper);color:var(--ink);padding:10px 16px;z-index:1100}
 .skip-link:focus{left:16px}
 :focus-visible{outline:2px solid var(--rose);outline-offset:3px}
 .lt{font-family:Manrope,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:.8em;line-height:1;display:inline-block}
@@ -680,10 +680,10 @@ footer{border-top:1px solid var(--line);padding-block:56px 40px}
 .porte:hover h2 .it{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
 .porte>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .porte:hover>img{transform:scale(1.04)}
-.porte::after{content:"";position:absolute;inset:0;background:rgba(10,10,10,.55)}
+.porte::after{content:"";position:absolute;inset:0;background:rgba(10,10,10,.64)}.porte .eyebrow,.dest__p .eyebrow{color:#fff}
 .porte__in{position:relative;z-index:2;padding:clamp(28px,4vw,56px);max-width:620px}
 .porte h2{font-size:clamp(44px,5.4vw,86px);line-height:.95;margin:16px 0 18px}
-.porte p{color:rgba(255,255,255,.85);margin-bottom:18px}
+.porte p{color:#fff;margin-bottom:18px}
 .porte ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 26px;font-size:14px}
 .porte li a{border-bottom:1px solid rgba(255,255,255,.45)}
 .porte .btn{border-color:var(--paper)}
@@ -696,7 +696,7 @@ footer{border-top:1px solid var(--line);padding-block:56px 40px}
 .defi__row:focus-within{border-bottom-color:var(--rose)}
 .defi__row input{flex:1;min-width:0;background:transparent;border:0;color:var(--paper);font:400 clamp(22px,2.6vw,38px)/1.2 Manrope,sans-serif;font-style:italic;padding:8px 0}
 .defi__row input::placeholder{color:rgba(255,255,255,.5)}
-.defi__row input:focus{outline:none}
+.defi__row input:focus{outline:none}.defi__row:focus-within{box-shadow:0 2px 0 #fff}
 .defi__sugg{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .defi__sugg button{background:transparent;border:1px solid var(--line);color:rgba(255,255,255,.8);border-radius:0;padding:9px 16px;font:400 13px Manrope,sans-serif;cursor:pointer;transition:border-color .3s,color .3s}
 .defi__sugg button:hover{border-color:var(--paper);color:var(--paper)}
@@ -834,7 +834,7 @@ details.svc:hover{padding-left:0}
 .devis input,.devis select,.devis textarea{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);color:var(--paper);font:400 16px Manrope,sans-serif;padding:10px 0;border-radius:0;width:100%;-webkit-appearance:none;appearance:none}
 .devis select{background-image:linear-gradient(45deg,transparent 50%,var(--paper) 50%),linear-gradient(135deg,var(--paper) 50%,transparent 50%);background-position:calc(100% - 12px) 50%,calc(100% - 7px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .devis select option{background:var(--ink);color:var(--paper)}
-.devis input:focus,.devis select:focus,.devis textarea:focus{outline:none;border-bottom-color:var(--rose)}
+.devis input:focus,.devis select:focus,.devis textarea:focus{outline:none;border-bottom-color:#fff;box-shadow:0 2px 0 #fff}
 .devis__more{margin-top:28px}
 .devis__more summary{cursor:pointer;font-size:13px;color:rgba(255,255,255,.75);list-style:none}
 .devis__more summary::-webkit-details-marker{display:none}
@@ -964,7 +964,7 @@ h1 em,h2 em,h3 em{font-style:normal}
 .it,.lex__ex,.lex__sig,.footer__sig,.logos span:nth-child(even),.svc:hover .svc__t,.pghero .hero__sig,.proofline,.dd-defi__q em{font-style:normal}
 .sur,.eyebrow{letter-spacing:.16em}
 /* Mobile : panneaux photo moins hauts, le texte reste lisible */
-@media (max-width:900px){.dest__p{height:40svh;min-height:260px}.porte{min-height:50svh}}
+@media (max-width:900px){.dest__p::after{background:rgba(10,10,10,.6)}.dest__p p,.dest__cr{color:#fff;opacity:1}.dest__p{height:40svh;min-height:260px}.porte{min-height:50svh}}
 
 /* ===== Manrope partout : titres en gras serré, texte courant en 400 ===== */
 h1,h2,h3,.serif,.lt,.it,.lp-stats b,.lp-inline p,.proofline,.hero__sig,.footer__sig,.lex__word,.lex__sig,.row b,.sec-title,.marquee__in{font-family:Manrope,sans-serif;font-weight:700;letter-spacing:-.035em}
@@ -1142,7 +1142,7 @@ el.addEventListener('click',done);setTimeout(done,1320)})();</script>
 <section class="contact wrap" id="contact">
   <div class="eyebrow">Contact</div><h2 class="serif" style="margin-top:24px"><span class="lt">You dare us,</span><br><span class="it">we did it.</span></h2>
   <div class="contact__head"><p class="intro">Un projet en tête ? Écrivez-nous, on vous répond vite. Dare-dare. Réponse sous 24 h.</p><div class="contact__coords"><a href="mailto:contact@agence-dare-dare.fr?subject=Projet%20%C3%A9v%C3%A9nement%20-%20Agence%20Dare-Dare">contact@agence-dare-dare.fr</a><a href="tel:+33681969362">+33 6 81 96 93 62</a><a href="https://instagram.com/agencedaredare" target="_blank" rel="noopener">@agencedaredare</a></div></div>
-  <form class="devis" id="devis-form" novalidate>
+  <form class="devis" id="devis-form" action="https://formsubmit.co/contact@agence-dare-dare.fr" method="post" novalidate><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://www.agence-dare-dare.fr/merci.html"><input type="hidden" name="_subject" value="Demande de devis (envoi direct)">
           <div class="devis__grid"><label class="devis__field"><span>Type d'événement (facultatif)</span>
               <select name="type" id="devis-type">
                 <option value="">Choisir…</option>
