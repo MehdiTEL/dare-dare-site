@@ -650,14 +650,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-scenographie-evenementielle-paris.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/event-scenography-agency-paris.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-scenographie-evenementielle-paris.html"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.agence-dare-dare.fr/en/event-scenography-agency-paris.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-scenographie-evenementielle-paris.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/event-scenography-agency-paris.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-scenographie-evenementielle-paris.html"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.agence-dare-dare.fr/blog/lancement-beaute-salon-annees-60.html</loc>
@@ -952,14 +952,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-relations-presse-evenementielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/event-pr-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-relations-presse-evenementielle.html"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.agence-dare-dare.fr/en/event-pr-agency.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-relations-presse-evenementielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/event-pr-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-relations-presse-evenementielle.html"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://www.agence-dare-dare.fr/blog/organiser-evenement-influence-paris.html</loc>
@@ -2113,6 +2113,42 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/remise-de-prix-entreprise.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/company-awards-evening.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/remise-de-prix-entreprise.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/conference-de-presse-paris.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/conference-de-presse-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/press-conference-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/conference-de-presse-paris.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/press-conference-paris.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/conference-de-presse-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/press-conference-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/conference-de-presse-paris.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/exposition-de-marque-paris.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/exposition-de-marque-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/brand-exhibition-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/exposition-de-marque-paris.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/brand-exhibition-paris.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/exposition-de-marque-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/brand-exhibition-paris.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/exposition-de-marque-paris.html"/>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
