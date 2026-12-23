@@ -111,6 +111,8 @@
     + "font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;"
     + 'transform:translateY(160%);opacity:0;transition:transform .55s cubic-bezier(.16,1,.3,1),opacity .4s ease;}'
     + '.dd-cookie.dd-show{transform:translateY(0);opacity:1;}'
+    // Téléphone : le bandeau s'efface tant que le formulaire de devis est à l'écran, puis revient (rien n'est déposé sans choix)
+    + '@media(max-width:600px){.dd-cookie.dd-cache{transform:translateY(160%);opacity:0;pointer-events:none;visibility:hidden;}}'
     + '@media(min-width:1000px){.dd-cookie{left:auto;right:24px;margin:0;width:560px;}}'
     + '.dd-cookie__txt{font-size:13px;line-height:1.55;flex:1 1 300px;color:#E6E6E6;margin:0;}'
     + '.dd-cookie__txt a{color:#fff;text-decoration:underline;text-underline-offset:2px;}'
@@ -132,7 +134,7 @@
     + '.dd-pin-ph.dd-pin-mot{container-type:inline-size;position:relative;justify-content:space-between;aspect-ratio:3/2;min-height:0;padding:0;border:0;background:#0A0A0A;color:#fff;overflow:hidden;}'
     + '.dd-pin-mot strong{display:block;padding:7cqw 7cqw 0;font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:28px;font-size:var(--t,20cqw);line-height:.95;letter-spacing:-.045em;text-transform:uppercase;}'
     + '.dd-pin-ph.dd-pin-mot button{margin:0;padding:0 0 0 7cqw;min-height:44px;width:100%;text-align:left;background:transparent;color:inherit;border:0;font-size:11px;font-weight:600;letter-spacing:.02em;text-transform:none;text-decoration:underline;text-underline-offset:4px;}'
-    + '.dd-pin-ph.dd-pin-mot--inv{background:#fff;color:#0A0A0A;}.dd-pin-ph.dd-pin-mot button:focus-visible{outline:2px solid currentColor;outline-offset:-4px;}'
+    + '.dd-pin-ph.dd-pin-mot--inv{border:1px solid rgba(255,255,255,.35);}.dd-pin-ph.dd-pin-mot button:focus-visible{outline:2px solid currentColor;outline-offset:-4px;}'
     + '.dd-cookie-manage{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;}';
 
   var bar = null;
@@ -159,6 +161,10 @@
     var b0 = bar, show = function () { b0.classList.add('dd-show'); };
     requestAnimationFrame(function () { requestAnimationFrame(show); });
     setTimeout(show, 120);
+    var fd = document.getElementById('devis-form');
+    if (fd && 'IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      b0.classList.toggle('dd-cache', es[es.length - 1].isIntersecting && !b0.contains(document.activeElement));
+    }, { rootMargin: '0px 0px -35% 0px' }).observe(fd);
 
     bar.addEventListener('click', function (e) {
       var btn = e.target.closest('[data-choice]');
