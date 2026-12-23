@@ -163,11 +163,11 @@
     if (!type || !inv || !nom || !grid) return;
     var X = en ? {
       type: 'What are you planning? (optional)', inv: 'How many guests? (optional)', next: 'Continue', edit: 'Edit',
-      s1: 'Step 1 of 2: your event', s2: 'Step 2 of 2: how to reach you', none: 'Your event',
+      s1: 'Step 1 of 2: your event', s2: 'Step 2 of 2: how to reach you', none: 'Event type and guests: not specified yet',
       note: 'Not sure yet? Just continue. We reply within 24 hours.', guests: ' guests'
     } : {
       type: 'Quel événement préparez-vous ? (facultatif)', inv: 'Combien d’invités ? (facultatif)', next: 'Continuer', edit: 'Modifier',
-      s1: 'Étape 1 sur 2 : votre événement', s2: 'Étape 2 sur 2 : où vous répondre', none: 'Votre événement',
+      s1: 'Étape 1 sur 2 : votre événement', s2: 'Étape 2 sur 2 : où vous répondre', none: 'Type d’événement et nombre d’invités : à préciser',
       note: 'Vous ne savez pas encore ? Continuez, tout simplement. Nous répondons sous 24 h.', guests: ' invités'
     };
     var css = document.createElement('style');
@@ -243,6 +243,7 @@
       titre.textContent = n === 1 ? X.s1 : X.s2;
       if (n === 2) {
         var g = inv.value;
+        sur.hidden = !/surprise/i.test(type.value);
         rt.textContent = [joli(type.value), /\d/.test(g) ? g.replace(/^- de /, en ? 'Under ' : 'Moins de ').replace(/^\+ de /, en ? 'Over ' : 'Plus de ') + X.guests : ''].filter(Boolean).join(' · ') || X.none;
       }
       if (!focus) return;
@@ -250,6 +251,11 @@
       if (top < 80 || top > innerHeight * .6) window.scrollTo({ top: top + pageYOffset - 110, behavior: 'auto' });
       (n === 2 ? nom : un.querySelector('input:checked') || un.querySelector('input')).focus({ preventScroll: true });
     }
+    /* Fête surprise : rappeler, sous le téléphone, de préciser quand appeler */
+    var telL = form.elements.tel && form.elements.tel.closest('label');
+    var sur = document.createElement('span'); sur.className = 'dv-note'; sur.style.cssText = 'display:block;margin-top:8px;letter-spacing:0;text-transform:none'; sur.hidden = true;
+    sur.textContent = en ? 'Is it a surprise? Tell us in your message when we can call you.' : 'C’est une surprise ? Dites-nous dans votre message quand vous appeler.';
+    if (telL) telL.appendChild(sur);
     form.ddEtape = function () { return etape; };
     form.ddVa = va;
     next.addEventListener('click', function () {
