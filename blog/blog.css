@@ -498,7 +498,7 @@ body{background:var(--dd-paper);color:var(--dd-ink);font-weight:400}
 .article__cta-btn:hover{background:var(--dd-rose);opacity:1}
 .article__cta-wa,.article__cta-more{color:var(--dd-paper)}
 .article__table th{border-bottom-color:var(--dd-ink)}
-.blog-hero{background:var(--dd-ink);color:var(--dd-paper);padding-bottom:70px}
+.blog-hero{max-width:none;background:var(--dd-ink);color:var(--dd-paper);padding-bottom:70px}
 .blog-hero__title{font-family:var(--dd-serif);font-weight:400;font-size:clamp(56px,9vw,130px);letter-spacing:-.01em;color:var(--dd-paper)}
 .blog-hero__title .lt{font-family:Manrope,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:.78em}
 .blog-hero__subtitle{color:rgba(255,255,255,.8)}

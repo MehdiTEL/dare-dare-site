@@ -26,7 +26,7 @@
     function va() { if (!id) id = requestAnimationFrame(boucle); }
     function choisir(i) {
       act = ((i % n) + n) % n; cible = Math.round(pos + ecart(act - pos));
-      cs.forEach(function (el, k) { el.setAttribute('aria-current', k === act); el.tabIndex = k === act ? 0 : -1; var im = el.querySelector('img'); if (Math.abs(ecart(k - act)) < 5) im.loading = 'eager'; });
+      cs.forEach(function (el, k) { el.setAttribute('aria-current', k === act); el.tabIndex = k === act ? 0 : -1; var im = el.querySelector('img'); if (Math.abs(ecart(k - act)) < (innerWidth < 769 ? 3 : 5)) im.loading = 'eager'; });
       var k = cs[act]; nom.textContent = txt(k, 'h3,.pf__t'); det.textContent = [txt(k, '.card__meta span'), txt(k, '.card__type')].filter(Boolean).join(' · '); q.textContent = txt(k, '.card__q2');
       c.textContent = (act + 1) + ' / ' + n; va();
     }
