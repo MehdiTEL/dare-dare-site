@@ -868,7 +868,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-team-building.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/team-building-agency.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-team-building.html"/>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.agence-dare-dare.fr/en/team-building-agency.html</loc>
@@ -1763,6 +1763,24 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/showroom-fashion-week-paris-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/paris-fashion-week-showroom-2027.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/showroom-fashion-week-paris-2027.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/seminaire-taghazout-agadir-essaouira.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/seminaire-taghazout-agadir-essaouira.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/corporate-retreat-taghazout-essaouira.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/seminaire-taghazout-agadir-essaouira.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/corporate-retreat-taghazout-essaouira.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/seminaire-taghazout-agadir-essaouira.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/corporate-retreat-taghazout-essaouira.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/seminaire-taghazout-agadir-essaouira.html"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
