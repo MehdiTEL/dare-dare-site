@@ -492,7 +492,8 @@ button,input,select,textarea{font-family:inherit}
 
 /* Parcours téléphone : rien ne cache le bouton de devis (audit du 23/12/2026) */
 .fab:not(.on){visibility:hidden}
-@media(max-width:600px){body:has(.dd-cookie.dd-show) .fabs{bottom:176px}}
+@media(max-width:600px) and (max-height:720px){.pghero .hero__sig{display:none}.pghero__in,.svc-hero__content{padding-top:76px!important}}
+@media(max-width:600px) and (max-height:650px){.pghero__in .sur{display:none}.pghero .hero__lead{margin-top:16px}.pghero .hero__cta{margin-top:16px}}
 @media(max-width:900px){.nav__burger{width:44px;height:44px;padding:0 5px;margin-right:-5px}.dv-recap button{min-height:44px;min-width:44px}.devis__more summary{padding:12px 0}.contact__coords a{display:inline-block;padding:10px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
 /* Un seul bouton de devis à la fois : dès que celui de l'en-tête est visible, le bouton flottant s'efface */

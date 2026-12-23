@@ -114,6 +114,8 @@
     // Téléphone : le bandeau s'efface tant que le formulaire de devis est à l'écran, puis revient (rien n'est déposé sans choix)
     + '@media(max-width:600px){.dd-cookie.dd-cache{transform:translateY(160%);opacity:0;pointer-events:none;visibility:hidden;}}'
     + '@media(min-width:1000px){.dd-cookie{left:auto;right:24px;margin:0;width:560px;}}'
+    // Les boutons flottants (devis, WhatsApp) se placent au-dessus du bandeau, quelle que soit sa hauteur
+    + 'body:has(.dd-cookie.dd-show:not(.dd-cache)) :is(.fabs,.dd-sticky-devis){bottom:calc(var(--dd-ck,136px) + 32px)!important;}'
     + '.dd-cookie__txt{font-size:13px;line-height:1.55;flex:1 1 300px;color:#E6E6E6;margin:0;}'
     + '.dd-cookie__txt a{color:#fff;text-decoration:underline;text-underline-offset:2px;}'
     + '.dd-cookie__btns{display:flex;gap:8px;flex:0 0 auto;flex-wrap:wrap;}'
@@ -161,6 +163,9 @@
     var b0 = bar, show = function () { b0.classList.add('dd-show'); };
     requestAnimationFrame(function () { requestAnimationFrame(show); });
     setTimeout(show, 120);
+    var haut = function () { document.documentElement.style.setProperty('--dd-ck', b0.offsetHeight + 'px'); };
+    haut();
+    if ('ResizeObserver' in window) new ResizeObserver(haut).observe(b0);
     var fd = document.getElementById('devis-form');
     if (fd && 'IntersectionObserver' in window) new IntersectionObserver(function (es) {
       b0.classList.toggle('dd-cache', es[es.length - 1].isIntersecting && !b0.contains(document.activeElement));
