@@ -393,7 +393,12 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 /* ========== Responsive ========== */
 @media (max-width: 768px) {
   .blog-nav__inner { padding: 0 20px; }
-  .blog-nav__links { display: none; }
+  .blog-nav__links { display: flex; }
+  .blog-nav__links li { display: none; }
+  .blog-nav__links li:nth-child(2), .blog-nav__links li:nth-child(3) { display: block; }
+  .blog-nav .blog-nav__cta { display: none; }
+  .blog-nav__links { gap: 20px; }
+  .blog-nav__link { white-space: nowrap; display: inline-block; padding: 10px 0; }
   .blog-nav__cta { font-size: 10px; padding: 8px 20px; }
 
   .breadcrumb { padding-top: calc(var(--nav-height) + 32px); font-size: 10px; }
@@ -466,6 +471,13 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 /* Mention sanitaire loi Evin (articles qui parlent d'alcool) */
 .article__evin { margin: 28px 0 0; font-size: 12px; line-height: 1.5; opacity: .6; text-align: center; }
 
+
+@media (max-width: 400px) {
+  .blog-nav__inner { padding: 0 16px; }
+  .blog-nav__logo-svg { height: 22px; }
+  .blog-nav__links { gap: 14px; }
+  .blog-nav__link { font-size: 10px; letter-spacing: 0.08em; }
+}
 
 /* ===================== Dare-Dare 2026 : le Journal dans le design du site ===================== */
 :root{--dd-ink:#0A0A0A;--dd-paper:#FFFFFF;--dd-rose:#FFFFFF;--dd-rose-text:#0A0A0A;--dd-mute:#6B645F;--dd-serif:Manrope,sans-serif}

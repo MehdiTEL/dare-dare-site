@@ -33,9 +33,9 @@ a{color:inherit;text-decoration:none}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.15) 40%,rgba(10,10,10,.85) 100%)}
 .hero__txt{position:absolute;z-index:2;left:clamp(20px,5vw,72px);right:clamp(20px,5vw,72px);bottom:clamp(40px,9vh,96px)}
 .hero h1{font-size:clamp(64px,12.5vw,210px);line-height:.86;letter-spacing:-.02em}
-.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.24em;margin-bottom:-.24em}
 .hero h1 .logo-type{font-family:Manrope,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:.82em;line-height:.95}
-.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:up 1.3s var(--ease) forwards}
+.hero h1 .ln>span{display:inline-block;transform:translateY(130%);animation:up 1.3s var(--ease) forwards}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
 @keyframes up{to{transform:none}}
 .hero__row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:34px;opacity:0;animation:fade 1s .9s forwards}
