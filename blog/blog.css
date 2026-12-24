@@ -181,7 +181,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   filter: saturate(0.85);
 }
 .article__img-caption {
-  font-size: 12px; color: var(--grey-text); font-style: italic;
+  font-size: 12px; color: var(--grey-text);
   margin-top: 10px; padding: 0 60px;
 }
 
@@ -581,3 +581,10 @@ h1,.pghero h1,.hero h1{font-weight:800}
 .article__body h2,.article__body h3{font-weight:700;letter-spacing:-.025em}
 /* Un seul bouton de devis à la fois au téléphone */
 @media(max-width:768px){body:has(.dd-sticky-devis:not(.dd-hide)) .blog-nav__cta{visibility:hidden}}
+
+/* Légende collée à sa photo, puis un vrai espace avant le texte */
+.article__img-wrap+.article__img-caption{margin:-36px 0 40px}
+.article__img-wrap--full+.article__img-caption{padding:0}
+@media (max-width:900px){.article__img-wrap+.article__img-caption{margin:-22px 0 32px;padding:0}}
+.article__duo .article__img-wrap+.article__img-caption{margin:8px 0 0}
+.article__pin+.article__img-caption{margin-bottom:32px}

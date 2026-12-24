@@ -366,6 +366,7 @@ details.svc:hover{padding-left:0}
 .devis select option{background:var(--ink);color:var(--paper)}
 .devis input:focus,.devis select:focus,.devis textarea:focus{outline:none;border-bottom-color:#fff;box-shadow:0 2px 0 #fff}
 .dl-form :is(input,select,textarea):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.devis textarea::placeholder{color:rgba(255,255,255,.62);opacity:1}
 .devis__more{margin-top:28px}
 .devis__more summary{cursor:pointer;font-size:13px;color:rgba(255,255,255,.75);list-style:none}
 .devis__more summary::-webkit-details-marker{display:none}
