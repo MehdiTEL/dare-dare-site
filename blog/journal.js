@@ -6,9 +6,9 @@
   /* Le thème se lit dans l'adresse de l'article : un nouveau guide se range tout seul. */
   var THEMES = {
     marques: /lancement|marque|boutique|pop-up|joaillerie|jewellery|showroom|fashion|scenographi|exposition|exhibition|brand|launch|store|top-client|meilleurs-clients|instagrammable|tendances|trends/,
-    presse: /press|influen|retombees|journalis/,
+    presse: /press|photograph|influen|retombees|journalis/,
     seminaires: /seminaire|seminar|retreat|offsite|incentive|kick-off|comite|convention|conference-paris/,
-    soirees: /soiree|diner|dinner|dining|voeux|new-year|party|anniversaire-entreprise|anniversary|remise-de-prix|awards|familles|family|inauguration|opening|table|seating|rsvp|traiteur|caterer|mipim|bourget|air-show|salon|side-event|rooftop/,
+    soirees: /soiree|diner|dinner|dining|voeux|new-year|party|anniversaire-entreprise|anniversary|remise-de-prix|awards|familles|family|inauguration|opening|table|seating|rsvp|traiteur|caterer|mipim|bourget|air-show|salon|side-event|rooftop|noel|christmas/,
     maroc: /maroc|morocco|marrakech|casablanca|taghazout|riad/,
     cannes: /cannes|cote-azur|riviera|mipim/,
     outils: /budget|calcul|checklist|retroplanning|timeline|modele|template|kit|guide-seminaire-maroc|morocco-seminar-guide|calendrier|calendar|devis|quote|autorisations|permits/,
