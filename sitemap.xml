@@ -54,7 +54,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-evenementielle-paris.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/event-agency-paris.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-evenementielle-paris.html"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -247,7 +247,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -830,7 +830,7 @@
   </url>
   <url>
     <loc>https://www.agence-dare-dare.fr/en/new-year-corporate-event.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/agence-voeux-entreprise.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/new-year-corporate-event.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/agence-voeux-entreprise.html"/>
@@ -1495,7 +1495,7 @@
     <loc>https://www.agence-dare-dare.fr/en/event-production-partner-paris.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/en/event-production-partner-paris.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/en/event-production-partner-paris.html"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2188,5 +2188,67 @@
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/team-building-paris-entreprise.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/team-building-paris-entreprise.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/team-building-paris-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/team-building-paris-entreprise.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/team-building-paris-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/team-building-paris-entreprise.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/team-building-paris-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/team-building-paris-entreprise.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/team-building-maroc-marrakech.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/team-building-maroc-marrakech.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/team-building-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/team-building-maroc-marrakech.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/team-building-morocco.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/team-building-maroc-marrakech.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/team-building-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/team-building-maroc-marrakech.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/cocktail-dinatoire-nombre-pieces.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/cocktail-dinatoire-nombre-pieces.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/cocktail-reception-how-many-canapes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/cocktail-dinatoire-nombre-pieces.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/cocktail-reception-how-many-canapes.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.agence-dare-dare.fr/blog/cocktail-dinatoire-nombre-pieces.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/cocktail-reception-how-many-canapes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/cocktail-dinatoire-nombre-pieces.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.agence-dare-dare.fr/blog/en/hire-paris-event-agency-from-abroad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.agence-dare-dare.fr/blog/en/hire-paris-event-agency-from-abroad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agence-dare-dare.fr/blog/en/hire-paris-event-agency-from-abroad.html"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

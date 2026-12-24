@@ -7,11 +7,11 @@
   var THEMES = {
     marques: /lancement|marque|boutique|pop-up|joaillerie|jewellery|showroom|fashion|scenographi|exposition|exhibition|brand|launch|store|top-client|meilleurs-clients|instagrammable|tendances|trends/,
     presse: /press|photograph|influen|retombees|journalis/,
-    seminaires: /seminaire|seminar|retreat|offsite|incentive|kick-off|comite|convention|conference-paris/,
-    soirees: /soiree|diner|dinner|dining|voeux|new-year|party|anniversaire-entreprise|anniversary|remise-de-prix|awards|familles|family|inauguration|opening|table|seating|rsvp|traiteur|caterer|mipim|bourget|air-show|salon|side-event|rooftop|noel|christmas/,
+    seminaires: /team-building|seminaire|seminar|retreat|offsite|incentive|kick-off|comite|convention|conference-paris/,
+    soirees: /soiree|diner|dinner|dining|voeux|new-year|party|anniversaire-entreprise|anniversary|remise-de-prix|awards|familles|family|inauguration|opening|table|seating|rsvp|traiteur|caterer|mipim|bourget|air-show|salon|side-event|rooftop|noel|christmas|cocktail/,
     maroc: /maroc|morocco|marrakech|casablanca|taghazout|riad/,
     cannes: /cannes|cote-azur|riviera|mipim/,
-    outils: /budget|calcul|checklist|retroplanning|timeline|modele|template|kit|guide-seminaire-maroc|morocco-seminar-guide|calendrier|calendar|devis|quote|autorisations|permits/,
+    outils: /budget|calcul|checklist|retroplanning|timeline|modele|template|kit|guide-seminaire-maroc|morocco-seminar-guide|calendrier|calendar|devis|quote|autorisations|permits|hire-paris/,
     prives: /mariage|wedding|anniversaire-40|milestone|villa/
   };
   var cartes = [].slice.call(liste.querySelectorAll('.blog-card')).map(function (el) {
