@@ -43,7 +43,7 @@
       var i = cs.indexOf(k); if (i !== act) { e.stopPropagation(); e.preventDefault(); choisir(i); }
     }, true);
     pf.addEventListener('keydown', function (e) {
-      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
       e.preventDefault(); var f = document.activeElement; choisir(act + d); if (cs.indexOf(f) > -1) cs[act].focus({ preventScroll: true });
     });
     s.addEventListener('dragstart', function (e) { e.preventDefault(); });

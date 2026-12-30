@@ -40,3 +40,22 @@
 .pf__b button{position:absolute;z-index:200;top:var(--m,50%);width:56px;height:56px;margin-top:-28px;background:#0A0A0A;border-color:rgba(255,255,255,.55)}
 .pf__b button:first-child{left:clamp(16px,5vw,72px)}.pf__b button:last-child{right:clamp(16px,5vw,72px)}
 @media (max-width:768px){.pf.on .pf__l{justify-items:center}.pf__b button{width:48px;height:48px;margin-top:-24px}.pf__b button:first-child{left:10px}.pf__b button:last-child{right:10px}.pf__note{padding-bottom:20px}}
+/* Accueil : idées signatures (même carrousel, plus petit) et défi réunis dans un seul bloc */
+.pf--idees{--h:clamp(210px,31svh,300px);border-top:1px solid rgba(255,255,255,.18)}
+.pf--idees .pf__s,.pf--idees.on .pf__s{height:var(--h)}
+.pf--idees.on .card{margin-left:calc(var(--h)*-.4)}
+.pf--idees .card{text-decoration:none}.pf--idees .card__more{display:none}
+.pf--idees .card__meta{padding:44px 14px 12px}.pf--idees .card__meta h3{font-size:17px}
+.pf--idees .sec-title{margin-top:14px}
+.pf__lead{margin:18px 0 0;max-width:46ch;font-size:16px;line-height:1.5;color:rgba(255,255,255,.75)}
+.pf--idees.on .pf__l{min-height:190px}
+.pf--idees .pf__note p{margin:0}.pf--idees details{margin-top:8px}.pf--idees summary{cursor:pointer;display:inline-block;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+.pf--idees details p{max-width:980px;margin:10px auto 0;line-height:1.7}.pf--idees details a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.pf--idees .defi--cta{display:grid;grid-template-columns:5fr 7fr;gap:28px 72px;align-items:end;border:0;padding-top:0;padding-bottom:0;margin-top:clamp(48px,7vh,80px)}
+.pf--idees .defi__q{font-size:clamp(38px,4.6vw,72px);line-height:.98;letter-spacing:-.035em;margin-top:14px}
+.pf--idees .defi__row{margin-top:0;max-width:none}
+.pf--idees .defi__row input{font-size:clamp(19px,1.5vw,22px);font-style:normal}
+.pf--idees .defi__out{grid-column:1/-1;margin-top:12px}.pf--idees .defi__out:empty{display:none}
+@media (max-width:1100px){.pf--idees .defi__row{flex-direction:column;align-items:stretch}}
+@media (max-width:900px){.pf--idees .defi--cta{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:768px){.pf--idees{--h:min(68vw,300px)}.pf--idees.on .pf__l{min-height:230px}}

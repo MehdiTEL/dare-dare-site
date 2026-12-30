@@ -294,7 +294,10 @@
   }
 }
   </script>
-<style>.pin-embed{display:flex;justify-content:center;margin:0 0 10px;min-height:200px}</style>
+<style>.pin-embed{display:flex;justify-content:center;margin:0 0 10px;min-height:200px}
+/* Toutes les photos au même format 4:5, recadrées sans déformation */
+.idee .pin-embed>[class*="_embed_pin"]{width:100%;max-width:none}.idee [class$="_pages"]{padding-bottom:125%!important}
+.idee{display:flex;flex-direction:column}.idee .lnk{align-self:flex-start;margin-top:auto}</style>
 </head>
 <body class="dark">
 <a href="#main" class="skip-link">Skip to main content</a>
