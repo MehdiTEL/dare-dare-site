@@ -976,23 +976,32 @@ h1,.pghero h1,.hero h1{font-weight:800}
 #expertises,#idees,#faq{background:#161616;box-shadow:0 0 0 100vmax #161616;clip-path:inset(0 -100vmax)}
 
 button,input,select,textarea{font-family:inherit}
-/* Bloc unique : Le défi + Nos idées signatures */
-.tour{padding-top:clamp(56px,9vw,110px);padding-bottom:clamp(40px,7vw,90px)}
-.tour__top{display:grid;grid-template-columns:5fr 7fr;gap:44px 72px;align-items:start;margin-top:22px}
-.tour .defi__q{font-size:clamp(34px,4vw,64px);line-height:1;letter-spacing:-.035em;margin:0}
-.tour .defi,.tour .detourne{border:0;padding:0}
-.tour .defi__row{margin-top:0;max-width:none}
-.tour .defi__row input{font-size:clamp(19px,1.7vw,25px);font-style:normal}
-.tour .defi__out:empty{display:none}
+/* Idées signatures sous les expertises */
+#idees{background:none;box-shadow:none;clip-path:none}
+#idees .detourne__grid{margin-top:36px}
+/* Le défi : appel à l'action, bloc blanc pleine largeur */
+.defi--cta{background:#fff;color:#0a0a0a;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax);border:0;padding-block:clamp(64px,9vw,120px)}
+.defi--cta .eyebrow{color:#595959}
+.defi--cta .defi__q{font-size:clamp(48px,8.4vw,132px);line-height:.92;letter-spacing:-.04em;margin-top:18px}
+.defi--cta .defi__row{max-width:none;border-bottom:2px solid #0a0a0a;margin-top:clamp(28px,3.4vw,48px);padding-bottom:14px}
+.defi--cta .defi__row:focus-within{border-bottom-color:#0a0a0a;box-shadow:0 2px 0 #0a0a0a}
+.defi--cta .defi__row input{color:#0a0a0a;font-style:normal}
+.defi--cta .defi__row input::placeholder{color:#6b6b6b;opacity:1}
+.defi--cta .btn{border-color:#0a0a0a;color:#0a0a0a}
+.defi--cta .btn--fill{background:#0a0a0a;color:#fff;padding:19px 34px;font-weight:600}
+.defi--cta .btn:hover{background:#0a0a0a;color:#fff}
+.defi--cta .btn--fill:hover{background:#fff;color:#0a0a0a;border-color:#0a0a0a}
+.defi--cta .defi__sugg button{border-color:#8a8a8a;color:#0a0a0a}
+.defi--cta .defi__sugg button:hover{background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+.defi--cta .defi__card p{color:#3d3d3d}
+.defi--cta .defi__cap{color:#595959}
+.defi--cta :focus-visible{outline-color:#0a0a0a}
+.defi--cta .defi__out:empty{display:none}
+@media (max-width:560px){.defi--cta .defi__row input{font-size:19px}}
+/* Dernier mot avant le pied de page */
 .band--fin{padding-block:clamp(56px,9vw,110px);border-bottom:0}
 .band--fin .band__l{font-size:clamp(34px,4vw,64px);text-wrap:balance}
 @media (min-width:901px){.band--fin{grid-template-columns:2fr 1fr}}
-.tour .detourne{margin-top:clamp(56px,7vw,88px)}
-.tour #idees{background:none;box-shadow:none;clip-path:none}
-.tour .detourne .sec-title{font-size:clamp(34px,4vw,64px)}
-.tour .detourne__grid{margin-top:36px}
-@media (max-width:1100px){.tour .defi__row{flex-direction:column;align-items:stretch}}
-@media (max-width:900px){.tour__top{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="stylesheet" href="/faq.css?v=20261223">
 <link rel="stylesheet" href="/portfolio.css?v=20261223">
@@ -1104,15 +1113,7 @@ el.addEventListener('click',done);setTimeout(done,1320)})();</script>
  <p class="below">Need advice first? Read <a class="lnk" href="../blog/en/organise-press-trip.html">how to organise a press trip</a>, or visit our <a class="lnk" href="press-trip-agency.html">press trip agency</a> page. Based in New York or London? See <a class="lnk" href="events-in-france-for-international-brands.html">how we produce your event in France</a>. An agency with a client who wants Paris? We can be your <a class="lnk" href="event-production-partner-paris.html">production partner</a>. For private clients: <a class="lnk" href="private-event-planner.html">birthdays and private parties</a>, <a class="lnk" href="wedding-planner.html">weddings</a>.</p>
 </section>
 
-<section class="tour wrap">
- <div class="eyebrow">The challenge</div>
-<section class="defi tour__top" id="defi">
- <label class="defi__q" for="defi-in"><span class="lt">I dare you</span><br><span class="it">to…</span></label>
- <div><form class="defi__row" id="defi-form" autocomplete="off"><input id="defi-in" name="defi" type="text" maxlength="160" placeholder="launch a perfume in a launderette"><button class="btn btn--fill" type="submit" data-cur="Dare">Take it on</button></form>
- <div class="defi__sugg" aria-label="Examples"><button type="button">launch a perfume in a launderette</button><button type="button">bring 300 employees together for the end of year</button><button type="button">take our teams on a retreat in Marrakech</button><button type="button">launch a jewellery collection</button><button type="button">invite journalists to Cannes</button></div></div>
-</section>
- <div class="defi__out" id="defi-out" aria-live="polite"></div>
-<section class="detourne" id="idees">
+<section class="detourne wrap" id="idees">
  <div class="detourne__lead">
   <div><div class="eyebrow">The unexpected launch</div><h2 class="sec-title serif rv" style="margin-top:18px"><span class="lt">Our signature</span><br><span class="it">ideas.</span></h2></div>
   <p class="rv">A product, a venue nobody expected, one common thread from the invitation to the morning after. Priced on request.</p>
@@ -1123,7 +1124,6 @@ el.addEventListener('click',done);setTimeout(done,1320)})();</script>
 <figure class="dt dt--pin"><div class="dt__pin"><a data-pin-do="embedPin" data-pin-width="medium" href="https://www.pinterest.com/pin/646688827785185529/">Rings slipped between slices of a baguette</a></div><p>… a jewellery brand? We'd launch the collection in a bakery.</p><div class="cap">Image via Pinterest.</div><a class="lnk dt__more" href="../blog/en/jewellery-launch-bakery.html">Read the idea</a></figure>
  </div>
  <p class="below"><a class="lnk" href="ideas.html">See all our ideas</a></p>
-</section>
 </section>
 
 <section id="territoires">
@@ -1136,6 +1136,13 @@ el.addEventListener('click',done);setTimeout(done,1320)})();</script>
  <div class="wrap method"><p class="below" style="margin-top:28px">Four steps, a dedicated project lead, no surprises: <a class="lnk" href="how-we-produce.html">how we produce</a>.</p></div>
 </section>
 
+<section class="defi defi--cta wrap" id="defi">
+ <div class="eyebrow">The challenge</div>
+ <label class="defi__q" for="defi-in"><span class="lt">I dare you</span><br><span class="it">to…</span></label>
+ <form class="defi__row" id="defi-form" autocomplete="off"><input id="defi-in" name="defi" type="text" maxlength="160" placeholder="launch a perfume in a launderette"><button class="btn btn--fill" type="submit" data-cur="Dare">Take it on</button></form>
+ <div class="defi__sugg" aria-label="Examples"><button type="button">launch a perfume in a launderette</button><button type="button">bring 300 employees together for the end of year</button><button type="button">take our teams on a retreat in Marrakech</button><button type="button">launch a jewellery collection</button><button type="button">invite journalists to Cannes</button></div>
+ <div class="defi__out" id="defi-out" aria-live="polite"></div>
+</section>
 
 <section class="fq" id="faq" aria-labelledby="faq-t">
 <div class="fq__t"><p class="fq__s">Frequently asked questions</p><h2 id="faq-t"><span class="lt">Everything</span><br><span class="it">before you dare.</span></h2><p class="fq__p">Can't find your answer? <a href="#contact">Ask us your question</a>, we reply within 24 hours.</p></div>
