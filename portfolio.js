@@ -4,7 +4,7 @@
   'use strict';
   var calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('.pf').forEach(function (pf) {
-    var s = pf.querySelector('.pf__s'), cs = [].slice.call(s.querySelectorAll('.card')), n = cs.length;
+    var s = pf.querySelector('.pf__s'), cs = [].slice.call(s.querySelectorAll('.card')), n = cs.length, duo = !!pf.querySelector('.duo');
     if (!n) return;
     var L = pf.querySelector('.pf__l'), nom = L.querySelector('.pf__n'), det = L.querySelector('.pf__d'), q = L.querySelector('.pf__q'), v = L.querySelector('.pf__v'),
       b = L.querySelectorAll('.pf__b button'), c = L.querySelector('.pf__b span'), act = 0, pos = 0, cible = 0, id = 0, pas = 300, tire = null, bouge = false;
@@ -14,7 +14,7 @@
     function ecart(d) { d = ((d % n) + n) % n; return d > n / 2 ? d - n : d; }
     function poser() {
       /* fiches hors champ retirées de l'affichage : leur photo n'est pas téléchargée (seulement masquée, elle l'était) */
-      var bord = innerWidth < 769 ? 2.4 : 4.4;
+      var bord = duo ? 1.45 : innerWidth < 769 ? 2.4 : 4.4;
       cs.forEach(function (el, i) {
         var d = ecart(i - pos), a = Math.min(Math.abs(d), 4), loin = Math.abs(d) > bord && i !== act;
         el.style.display = loin ? 'none' : '';
@@ -35,7 +35,7 @@
     }
     pf.classList.add('on'); taille(); choisir(0);
     b[0].addEventListener('click', function () { choisir(act - 1); }); b[1].addEventListener('click', function () { choisir(act + 1); });
-    v.addEventListener('click', function () { cs[act].click(); });
+    v.addEventListener('click', function () { (cs[act].querySelector('.card__lien') || cs[act]).click(); });
     /* clic sur une fiche de côté : elle vient au centre ; sur la fiche du centre : elle s'ouvre */
     s.addEventListener('click', function (e) {
       var k = e.target.closest('.card'); if (!k) return;

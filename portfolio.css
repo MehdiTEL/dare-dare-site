@@ -59,3 +59,46 @@
 @media (max-width:1100px){.pf--idees .defi__row{flex-direction:column;align-items:stretch}}
 @media (max-width:900px){.pf--idees .defi--cta{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:768px){.pf--idees{--h:min(68vw,300px)}.pf--idees.on .pf__l{min-height:230px}}
+/* Idées signatures à gauche (3 visuels qui tournent), défi à droite */
+.pf--idees{--w:clamp(250px,23vw,350px);--h:calc(var(--w)*1.25 + 94px)}
+.pf--idees .duo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto auto;padding:0 clamp(20px,5vw,72px)}
+.duo__g,.pf--idees .duo__d{display:grid;grid-row:1/-1;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);min-width:0}
+.duo__g{position:relative;overflow:hidden;padding-right:clamp(28px,4vw,64px)}
+.pf--idees .duo .pf__h{padding:0;align-items:flex-end}
+.pf--idees .duo__d{gap:0;align-items:start;border:0;border-left:1px solid rgba(255,255,255,.18);margin:0;padding:0 0 0 clamp(28px,4vw,64px)}
+.pf--idees .duo .pf__s,.pf--idees.on .duo .pf__s{height:var(--h);padding:0}
+.pf--idees .duo .card{width:var(--w);aspect-ratio:auto;height:100%;background:#fff;cursor:pointer}
+.pf--idees.on .duo .card{margin-left:calc(var(--w)*-.5)}
+.pf--idees .duo .pin-embed{position:absolute;inset:0;display:block;margin:0;min-height:0}
+.pf--idees .duo .pin-embed>[class*="_embed_pin"]{width:100%!important;max-width:none!important;min-width:0!important;border-radius:0!important;box-shadow:none!important}
+.pf--idees .duo .pin-embed [class$="_pages"]{padding-bottom:125%!important}
+.pf--idees .duo .pin-embed>a{display:none}
+.pf--idees .duo .card:has([class*="_embed_pin"]) .card__meta,.pf--idees .duo .card:has([class*="_embed_pin"]) .card__img{display:none}
+/* sans accord Pinterest : la photo libre reste, avec un lien discret vers l'épingle */
+.pf--idees .duo .dd-pin-ph.dd-pin-mot{container-type:normal;overflow:visible;aspect-ratio:auto;border:0;background:none}
+.pf--idees .duo .dd-pin-ph{position:absolute;inset:0 0 auto auto;width:auto;min-width:0;aspect-ratio:auto;background:none;border:0;padding:0;display:none}
+.pf--idees .duo .card[aria-current=true] .dd-pin-ph{display:block}
+.pf--idees .duo .dd-pin-ph strong,.pf--idees .duo .dd-pin-ph span,.pf--idees .duo .dd-pin-ph small{display:none}
+.pf--idees .duo .dd-pin-ph button{width:auto;min-height:44px;padding:0 16px;background:#0A0A0A;text-decoration:none;font-size:12px}
+.pf--idees.on .duo .pf__l{width:100%;min-height:0;margin:22px 0 0;gap:0}
+.pf--idees .duo .pf__q{display:none}.pf--idees .duo .pf__n{font-size:clamp(26px,2.2vw,34px)}
+.pf--idees .duo .pf__b button:first-child{left:0}.pf--idees .duo .pf__b button:last-child{right:clamp(28px,4vw,64px)}
+.pf--idees .duo__d .defi__row{flex-direction:column;align-items:stretch;gap:22px;border:0;padding:0;margin:0;box-shadow:none}
+.pf--idees .duo__d .defi__row input{flex:none;border-bottom:1px solid rgba(255,255,255,.55);padding:10px 0 16px;font-size:clamp(20px,1.7vw,26px)}
+.pf--idees .duo__d .defi__row input:focus{border-bottom-color:#fff;box-shadow:0 1px 0 #fff}
+.pf--idees .duo__d .defi__row .btn{justify-content:center;text-align:center;padding-block:20px}
+.pf--idees .duo__d .defi__sugg{margin-top:32px}.pf--idees .duo__d .defi__sugg button{text-align:left}
+.pf--idees .duo__d .defi__sugg button:nth-child(n+4){display:none}
+.pf--idees .duo__d .defi__out{margin-top:28px}.pf--idees .duo__d .defi__card{grid-template-columns:minmax(0,1fr);gap:18px}.pf--idees .duo__d .defi__card h3{font-size:clamp(24px,2.2vw,34px)}
+.pf--idees .duo__d>div:last-child{grid-row:2/-1}.pf--idees .duo__d .defi__sugg:has(+.defi__out:not(:empty)){display:none}
+.pf--idees.on .duo .pf__l{align-items:start;align-content:start}
+@media (max-width:1000px){
+.pf--idees .duo__d>div:last-child{grid-row:auto}.pf--idees .duo .pf__h .lnk{margin-left:0;align-self:flex-start}}
+@media (max-width:768px){.pf--idees .duo .pf__h{align-items:flex-start}}
+@media (max-width:1000px){
+.pf--idees{--w:min(62vw,340px)}
+.pf--idees .duo{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+.duo__g,.pf--idees .duo__d{grid-row:auto;grid-template-rows:none}
+.duo__g{padding-right:0}.pf--idees .duo .pf__b button:last-child{right:0}
+.pf--idees .duo__d{border-left:0;border-top:1px solid rgba(255,255,255,.18);padding:48px 0 0;margin-top:56px;gap:28px}
+}
